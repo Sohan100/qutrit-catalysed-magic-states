@@ -38,7 +38,8 @@ REMOTE_TOOLS = qcat_files.REPO + '/tools/remote'
 PUSH_TEXT = ('.py', '.sh', '.json', '.pir', '.md', '.txt', '.stim')
 PULL_TEXT = ('.json', '.log', '.txt', '.md')
 PULL_TEXT_MAX = 50_000_000
-INPUT_DIR_MAX = 20_000_000   # a job argument naming a folder or a file prefix uploads it only up to this size
+INPUT_DIR_MAX = 100_000_000   # a job argument naming a folder or a file prefix uploads it only up to this size
+                              # (push --max-input-mb); R10A growth reruns read about 34 MB of pass outputs per seed
 ENGINE_DIR = 'root/home/claude/work/protosim/engine'
 ENGINE_SMOKE = 'root/home/claude/work/protosim/runs/pir/dev22q_SD6_0.001.pir'
 # Cluster-only copies of files that live under data/ORCH/cluster/ on the laptop.
@@ -106,7 +107,8 @@ def local_path(arg):
 
 def job_inputs(job):
     """Files under C:/qcat that a job's steps read: arguments naming an existing file, a small folder, or a file prefix
-    (like rt_outer.py's circuit prefix). Arguments inside folders the job creates, and redirect targets, are outputs."""
+    (like rt_outer.py's circuit prefix). Arguments inside folders the job creates, and redirect targets, are outputs.
+    An argument SRC::DST (stage.py's input and output stems) counts as two arguments."""
     made, args = [], []
     for step in job.get('steps', []):
         if step[:2] == ['tool', 'mkdir'] and len(step) > 2:
@@ -114,7 +116,8 @@ def job_inputs(job):
         for i, a in enumerate(step):
             if i > 0 and step[i - 1] == '>':
                 continue
-            args.append(a.split('=', 1)[1] if re.match(r'^[A-Za-z_]+=', a) else a)
+            a = a.split('=', 1)[1] if re.match(r'^[A-Za-z_]+=', a) else a
+            args += a.split('::')
     files, notes = set(), []
     for a in args:
         p = local_path(a)
@@ -133,7 +136,8 @@ def job_inputs(job):
             continue
         size = sum(os.path.getsize(x) for x in cand)
         if size > INPUT_DIR_MAX:
-            notes.append('%s: %.0f MB, not uploaded (over %d MB)' % (a, size / 1e6, INPUT_DIR_MAX // 1e6))
+            notes.append('%s: %.0f MB, not uploaded (over %d MB; see --max-input-mb)'
+                         % (a, size / 1e6, INPUT_DIR_MAX // 1e6))
         else:
             files.update(cand)
     return files, notes
@@ -417,10 +421,13 @@ def settle_jobs():
 
 
 def main():
+    global INPUT_DIR_MAX
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     sub = ap.add_subparsers(dest='cmd', required=True)
     p = sub.add_parser('push')
     p.add_argument('sources', nargs='*', help='job files or folders (default jobs/to_cluster)')
+    p.add_argument('--max-input-mb', type=float, default=INPUT_DIR_MAX / 1e6,
+                   help='largest folder or file prefix a job argument may upload (default %(default).0f)')
     p.add_argument('--dry-run', action='store_true')
     p = sub.add_parser('start')
     p.add_argument('--nodes', default=NODES.replace(' ', ','))
@@ -432,6 +439,7 @@ def main():
     p.add_argument('--dry-run', action='store_true')
     a = ap.parse_args()
     if a.cmd == 'push':
+        INPUT_DIR_MAX = int(a.max_input_mb * 1e6)
         push(a.sources, a.dry_run)
     elif a.cmd == 'start':
         start(a.nodes.replace(',', ' ').split(), a.threads, a.idle_exit, a.dry_run)
