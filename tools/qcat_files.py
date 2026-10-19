@@ -1,5 +1,5 @@
-"""Which files of the live qcat tree (C:/qcat) count as code: the set that sync_live.py mirrors into live/ and that
-qcat_cluster.py push uploads to the cluster. Outputs (tables, samples, .npz/.npy, job queues, venvs) stay out.
+"""Which files of the qcat tree count as code: the set that track_code.py keeps in git and that qcat_cluster.py push
+uploads to the cluster. Outputs (tables, samples, .npz/.npy, job queues, venvs) stay out.
 
 The rules follow what the orchestrator put in the first cluster bundle, extended to every study:
 - top-level worker.py, install.py, README.md, requirements.txt;
@@ -11,7 +11,8 @@ The rules follow what the orchestrator put in the first cluster bundle, extended
 """
 import os
 
-LIVE = os.environ.get('QCAT_LIVE', 'C:/qcat')
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__))).replace('\\', '/')
+LIVE = os.environ.get('QCAT_LIVE', REPO)   # this folder is the live tree; C:/qcat is a junction to it
 
 TOP_FILES = ('worker.py', 'install.py', 'README.md', 'requirements.txt')
 SKIP_DIRS = {'__pycache__', '.git', 'venv', 'venv313', 'jobs', '.pytest_cache', '.mypy_cache', 'node_modules'}

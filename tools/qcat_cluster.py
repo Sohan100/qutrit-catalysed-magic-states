@@ -5,10 +5,10 @@
     py -3 tools/qcat_cluster.py status
     py -3 tools/qcat_cluster.py pull [--dry-run]
 
-push   Syncs live/ from C:/qcat, uploads the code that changed to BASE on the cluster's shared home (rewriting C:/qcat
-       to BASE in text files, as setup_cluster.sh does), rebuilds the engine when its source changed, uploads the input
-       files the jobs read, and queues the jobs. Jobs come from C:/qcat/jobs/to_cluster/ unless files or folders are
-       given. Each queued job moves to C:/qcat/jobs/on_cluster/, so the laptop worker never runs it as well.
+push   Uploads the code that changed (tools/qcat_files.py decides what is code) to BASE on the cluster's shared home,
+       rewriting C:/qcat to BASE in text files as setup_cluster.sh does. Rebuilds the engine when its source changed,
+       uploads the input files the jobs read, and queues the jobs. Jobs come from jobs/to_cluster/ unless files or
+       folders are given. Each queued job moves to jobs/on_cluster/, so the laptop worker never runs it as well.
 start  Starts one worker on every usable node that has none, with one thread per idle core.
 status Queue counts, live workers and runtimes on the cluster, and what the laptop has waiting or out.
 pull   Downloads every file the cluster wrote under BASE since the last pull (outputs, finished job files, logs) into
@@ -22,7 +22,7 @@ import argparse, glob, hashlib, io, json, os, re, subprocess, sys, tarfile, time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import qcat_files  # noqa: E402
-import sync_live  # noqa: E402
+import track_code  # noqa: E402
 
 SSH = r'C:\Windows\System32\OpenSSH\ssh.exe'
 SSH_OPTS = ['-o', 'BatchMode=yes', '-o', 'LogLevel=ERROR']
@@ -32,9 +32,7 @@ BASE = '/nfs/home/sohan100/LBL/qcat'   # exists on every node and on physauth; /
 STATE = BASE + '/.bridge'
 LIVE = qcat_files.LIVE
 LOCAL_JOBS = LIVE + '/jobs'
-REPO = sync_live.REPO
-MIRROR = sync_live.MIRROR
-REMOTE_TOOLS = REPO + '/tools/remote'
+REMOTE_TOOLS = qcat_files.REPO + '/tools/remote'
 
 # Text files get C:/qcat rewritten to BASE on the way up and back on the way down (setup_cluster.sh's list).
 PUSH_TEXT = ('.py', '.sh', '.json', '.pir', '.md', '.txt', '.stim')
@@ -93,15 +91,6 @@ def to_cluster_bytes(rel, data):
     if rel.lower().endswith(PUSH_TEXT) and b'C:/qcat' in data:
         data = data.replace(b'C:/qcat', BASE.encode())
     return data
-
-
-def git_state():
-    try:
-        head = sync_live.git('rev-parse', '--short', 'HEAD')
-    except subprocess.CalledProcessError:
-        head = 'no-commit'
-    dirty = bool(sync_live.git('status', '--porcelain', 'live', check=False))
-    return head + ('+dirty' if dirty else '')
 
 
 def local_path(arg):
@@ -171,13 +160,10 @@ def ensure_remote_tools():
 # ---------------------------------------------------------------- push
 
 def push(sources, dry_run):
-    sync_live.sync(LIVE, dry_run=False, quiet=True)
-    commit = git_state()
+    commit = track_code.head()
 
-    # Code: everything in live/, plus the cluster copies of the worker scripts at BASE's top level.
-    code = {}
-    for rel in sorted(sync_live.mirror_files()):
-        code[rel] = MIRROR + '/' + rel
+    # Code, plus the cluster copies of the worker scripts at BASE's top level.
+    code = qcat_files.select(LIVE)
     for top, rel in BASE_FILES.items():
         if rel in code:
             code[top] = code[rel]
@@ -434,7 +420,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     sub = ap.add_subparsers(dest='cmd', required=True)
     p = sub.add_parser('push')
-    p.add_argument('sources', nargs='*', help='job files or folders (default C:/qcat/jobs/to_cluster)')
+    p.add_argument('sources', nargs='*', help='job files or folders (default jobs/to_cluster)')
     p.add_argument('--dry-run', action='store_true')
     p = sub.add_parser('start')
     p.add_argument('--nodes', default=NODES.replace(' ', ','))

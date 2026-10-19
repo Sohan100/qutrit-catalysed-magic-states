@@ -1,2 +1,8 @@
+# This folder is the live qcat tree: code, about 80 GB of outputs, venvs and job queues. Git tracks only the code,
+# which tools/track_code.py adds file by file (rules in tools/qcat_files.py), so everything else stays out of sight.
+/*
+!/.gitignore
+!/.gitattributes
+!/tools/
 __pycache__/
 *.pyc
