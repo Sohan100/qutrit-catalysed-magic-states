@@ -1,0 +1,64 @@
+--- catalyst.py
++++ catalyst10.py
+@@ -41,7 +41,7 @@
+ 
+ import numpy as np
+ 
+-HERE = os.path.dirname(os.path.abspath(__file__))
++HERE = '/home/claude/work/protosim/gadgets'   # R10A copy: imports resolve in the protosim tree
+ ROOT = os.path.normpath(os.path.join(HERE, '..'))
+ sys.path.insert(0, os.path.join(ROOT, 'codes'))
+ sys.path.insert(0, HERE)
+@@ -144,6 +144,7 @@
+                                       for ci, ch in enumerate(self.checks)])
+             self.cur_set = 0
+             self.last_mtick = None
++            self.sync_reset = None    # R10A cat_sync: reset tick of the next cycle's ancillas (outer round reset tick)
+             # check index of every H_X / H_Z row
+             self.xrow = {ch['row']: ci for ci, ch in enumerate(self.checks) if ch['type'] == 'X'}
+             self.zrow = {ch['row']: ci for ci, ch in enumerate(self.checks) if ch['type'] == 'Z'}
+@@ -295,8 +296,19 @@
+         xanc = [anc[ci] for ci, ch in enumerate(self.checks) if ch['type'] == 'X' and 'X' in types]
+         early = self.anc_sets == 2 and self.last_mtick is not None and not data_reset
+         tr = self.last_mtick if early else t0          # reset tick of this cycle's ancillas
++        td = t0                                         # reset tick of the data (first preparation cycle)
++        if getattr(self, 'sync_reset', None) is not None:
++            # R10A cat_sync: the ancillas (and, in the first preparation cycle, the data) are reset in the reset tick
++            # of the outer round this cycle runs beside
++            if data_reset:
++                assert self.sync_reset <= t0, (self.sync_reset, t0)
++                td = self.sync_reset
++            else:
++                assert early and self.sync_reset < t0, (self.sync_reset, t0)
++            tr = self.sync_reset
++            self.sync_reset = None
+         if data_reset:
+-            c.op(t0, 'TRX', self.data)
++            c.op(td, 'TRX', self.data)
+         if zanc:
+             c.op(tr, 'TR', zanc)
+         if xanc:
+@@ -356,7 +368,23 @@
+             t = tick0
+             lay = {}
+             prev = None
++            sync = getattr(self, 'prep_sync', None)
+             for k in range(K):
++                if sync is not None and k > 0:
++                    # R10A cat_sync: reset with outer prep round k, gates in its CX ticks, measure with it
++                    Rk, Mk = sync[k]
++                    assert self.anc_sets == 2 and Mk - 4 > Rk >= self.last_mtick, (Rk, Mk, self.last_mtick)
++                    self.sync_reset = Rk
++                    t = Mk - 4
++                elif sync is not None and getattr(self, 'prep_mode', 'A') == 'B':
++                    # R10A prep B: resets in outer round 0's reset tick, gates one tick later, measurement in the reset
++                    # tick of outer round 1 (s7f's timing with its reset tick merged into tick 0)
++                    R0, M0 = sync[0]
++                    assert len(sync) > 1 and sync[1][0] == R0 + 6, sync
++                    self.sync_reset = R0
++                    t = R0 + 1
++                elif sync is not None:
++                    assert sync[0][1] == t + 5 and sync[0][0] == t, (sync, t)
+                 t1, recs = self._qsurf_cycle(t, data_reset=(k == 0))
+                 lay[t] = ('TRX data + ' if k == 0 else '') + 'reset ancillas [data idle if not reset]'
+                 for kk in range(4):

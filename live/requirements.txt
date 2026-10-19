@@ -1,0 +1,7 @@
+numpy>=2.0
+scipy>=1.14
+stim==1.16.0
+pymatching==2.4.0
+ldpc==2.4.1
+highspy
+numba

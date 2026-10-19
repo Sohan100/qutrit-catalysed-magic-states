@@ -1,0 +1,129 @@
+--- ../../R7D_design/code/build7.py	2026-10-12 03:46:47.240377128 -0700
++++ build8.py	2026-10-12 10:08:57.130726208 -0700
+@@ -102,6 +102,15 @@
+     alap_resets=False,      # SD6 redesign (c22): move every ancilla reset to the tick before its first gate (core/alap.py),
+                             # so no live qudit waits at the full SD6 idle rate between its reset and its first gate
+     copy_reset_tick=0,      # R7D: tick of the single reset of reused copies (strip unfan:reuse)
++    cat_gate_align=False,   # R8S: catalyst cycles after layer r of each gate when (r+1) % cat_every == 0 and after the last
++                            # layer of each gate (cycles line up with the zevery rounds in both gates, and the cycle after
++                            # the last layer of gate 1 runs while the catalyst waits for the mid round)
++    round_early=False,      # R8S: zevery and mid rounds put their reset tick one tick before the columns are free, so
++                            # their first CX is in the first free tick (the round ends one tick earlier)
++    fo_early=False,         # R8S: a column's fan-out may start right after its last CX of the preceding round (not only in
++                            # the round's measurement tick); its CC layer still starts after the round's measurement tick
++    shift_meas=False,       # R8S: the shift (TX/TXI on supp x_L) goes into the measurement tick of the cycle before it
++                            # (the data are idle there; X_L commutes with every check) instead of a tick of its own
+     keep_copy=False,        # main session (strip='unfan:reuse', seq:3): copy 1 of column r is fanned out at its gate-1
+                             # layer and kept until its gate-2 layer, where it controls the same catalyst group again.
+                             # A change of the column value between the gates then makes the gate-2 controls disagree
+@@ -503,6 +512,8 @@
+             npool = int(k.get('npool') or 1)
+         elif strip == 'unfan' and k.get('npool_unfan'):
+             npool = int(k['npool_unfan'])      # c22: fresh copies per layer with more pools (pipelined layers)
++        elif strip == 'mx' and k.get('npool_unfan'):
++            npool = int(k['npool_unfan'])      # R8S: MX strip of fresh copies with several pools (pipelined layers)
+         self.pools = []
+         self.keep = None
+         if k.get('keep_copy'):
+@@ -553,7 +564,11 @@
+         # column qubit free?
+         t_col = self.col_free.get(r, 0)
+         reset_tick = 0 if getattr(self, 'reuse', False) else 1
+-        t_cc = max(t_need, (pool['free'] + D + reset_tick) if D > 0 else pool['free'], t_col + D)
++        if self.k.get('fo_early') and r in getattr(self, 'col_fo', {}):
++            # fan-out from the tick after the column's last CX of the round, CC after the round's measurement tick
++            t_cc = max(t_need, (pool['free'] + D + reset_tick) if D > 0 else pool['free'], self.col_fo[r] + D, t_col + 1)
++        else:
++            t_cc = max(t_need, (pool['free'] + D + reset_tick) if D > 0 else pool['free'], t_col + D)
+         return b, pool, t_cc
+ 
+     # ---------------------------------------------------------------- gates
+@@ -627,10 +642,14 @@
+                         self.rej_windows[r][1] = int(self.col_free[r])
+                 is_last = (g == 1 and r == w - 1)
+                 L += 1
++                if k.get('cat_gate_align'):
++                    cyc = ((r + 1) % every == 0) or (r == w - 1)
++                else:
++                    cyc = (L % every == 0)
+                 if is_last:
+                     t_ready = cat.ec_round(t_cat_free) if k['last_ec'] else t_cat_free
+                     t_cat_free = t_ready
+-                elif L % every == 0:
++                elif cyc:
+                     t_ready = cat.ec_round(t_cat_free)
+                     if double:
+                         t_ready = cat.ec_round(t_ready)
+@@ -643,9 +662,14 @@
+                 if self.oec.get('zmid'):
+                     self.zmid_rounds(last_cc + 1, jit)
+                 t0s = max(t_ready, t_cat_free)
+-                t_ready = cat.shift(t0s)
++                if k.get('shift_meas') and getattr(cat, 'last_mtick', None) is not None and cat.last_mtick == t0s - 1:
++                    cat.shift(t0s - 1)
++                    self.ph('shift', t0s - 1, t0s, in_meas_tick=True)
++                    t_ready = t0s
++                else:
++                    t_ready = cat.shift(t0s)
++                    self.ph('shift', t0s, t_ready)
+                 t_cat_free = t_ready
+-                self.ph('shift', t0s, t_ready)
+         end = k.get('cat_end', 'none')
+         if end in ('z', 'full'):
+             t0e = t_ready
+@@ -776,7 +800,8 @@
+         elif L and (r + 1) % L == 0:
+             if self.k.get('zskip_end') and g == 0 and r == self.w - 1 and self.oec.get('zmid'):
+                 return
+-            tq0 = max(self._round_start(t_after, jit), getattr(self, '_last_round_end', 0))
++            tq0 = max(self._round_start(t_after, jit) - (1 if self.k.get('round_early') else 0),
++                      getattr(self, '_last_round_end', 0))
+             tight = bool(self.k.get('tight')) and jit
+             rt = None
+             if tight:
+@@ -799,10 +824,11 @@
+                 t = self.expanded_round(tq0, 'PASS', self.blocks)
+             self._last_round_end = t
+             self._round_done(t - 1 if tight else t, jit)
++            self._note_col_fo(tq0, t)
+             self.ph('zevery_round', tq0, t, gate=g, after_layer=r, reset_tick=rt)
+ 
+     def zmid_rounds(self, t0, jit):
+-        t = max(self._round_start(t0, jit), getattr(self, '_last_round_end', 0))
++        t = max(self._round_start(t0, jit) - (1 if self.k.get('round_early') else 0), getattr(self, '_last_round_end', 0))
+         t_start = t
+         tight = bool(self.k.get('tight')) and jit
+         for _ in range(self.oec['zmid']):
+@@ -816,9 +842,32 @@
+                 t = self.expanded_round(t, 'PASS', self.blocks)
+         self._last_round_end = t
+         self._round_done(t - 1 if tight else t, jit)
++        self._note_col_fo(t_start, t)
+         self.ph('zmid_rounds', t_start, t, rounds=self.oec['zmid'])
+         return t
+ 
++    def _note_col_fo(self, t0, t1):
++        """R8S fo_early: first tick after the last CX of each column qubit in the round ticks [t0, t1)."""
++        if not self.k.get('fo_early'):
++            return
++        if not hasattr(self, 'col_fo'):
++            self.col_fo = {}
++        data = self.oc['data_ids']
++        colq = {data[q]: r for r, q in enumerate(self.oc['column'])}
++        last = {}
++        for tt in range(t0, t1):
++            for o in self.c._ticks.get(tt, []):
++                if o.name != 'CX':
++                    continue
++                for m_, a in o.qudits():
++                    if m_ == 'Q' and a in colq:
++                        last[colq[a]] = max(last.get(colq[a], -1), tt)
++        for r in range(self.w):
++            if r in last:
++                self.col_fo[r] = last[r] + 1
++            else:
++                self.col_fo[r] = t0
++
+     # ---------------------------------------------------------------- strip and outer EC
+     def finish_qubits(self, t_last_cc, t_after_final=0):
+         c, k = self.c, self.k
