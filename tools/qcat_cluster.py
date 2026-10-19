@@ -214,6 +214,12 @@ def push(sources, dry_run):
         if rel in code:
             data = to_cluster_bytes(rel, open(path, 'rb').read())
             key = sha(data)
+        elif rel.lower().endswith(PUSH_TEXT) and os.path.getsize(path) <= PULL_TEXT_MAX:
+            # Text inputs (circuit metadata, specs) name files by C:/qcat path too, so they get the same rewrite as
+            # code. The "input2" key re-sends text inputs that earlier pushes uploaded unrewritten.
+            st = os.stat(path)
+            data = to_cluster_bytes(rel, open(path, 'rb').read())
+            key = 'input2:%d:%d' % (st.st_size, int(st.st_mtime))
         else:
             st = os.stat(path)
             key, data = 'input:%d:%d' % (st.st_size, int(st.st_mtime)), None
