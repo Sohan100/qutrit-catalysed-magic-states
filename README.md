@@ -70,8 +70,11 @@ every uploaded file), `pushes.log` (time, commit, file and job counts), `workers
 - One-time setup (venv without `python3-venv`, engine built with g++ 13.3, Python 3.12.3) and measured runtimes are in
   `/nfs/home/sohan100/LBL/qcat/CLUSTER_NOTES.md`. `tools/remote/` holds `labrun`, `qcat-status` and
   `qcat-node-usage`; the bridge keeps copies in `~/bin` on the cluster.
-- As of 2026-10-19 only hertz and glaser accept the SSH key. Ten nodes refuse it after a reinstall, which needs physics
-  IT, and three are down. `start` picks nodes up as they come back.
+- As of 2026-10-19 only hertz and glaser accept the SSH key. Ten nodes refuse it after a reinstall: they no longer read
+  `~/.ssh/authorized_keys` from the shared home, and three are down. Physics IT's documented fix is to put the public
+  key on each machine. `~/bin/lab-add-keys` on physauth (source in `tools/remote/`) does that with one campus
+  passphrase login per node and reports whether each node can see the shared home. Run it in your own terminal:
+  `ssh physauth`, then `~/bin/lab-add-keys`. `start` picks nodes up as they come back.
 
 ## Requirements on the laptop
 
