@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# qcat-node-usage: CPU and memory of this node's qcat worker and its job processes. Read-only.
+echo "$(hostname): load $(cut -d' ' -f1-3 /proc/loadavg), $(free -m | awk '/Mem:/{print $7}') MB available"
+for w in $(pgrep -u "$USER" -f 'worker_cluster.py run'); do
+  sid=$(ps -o sid= -p "$w" | tr -d ' ')
+  echo "  worker pid $w (session $sid)"
+  for p in $(ps -o pid= --sid "$sid"); do
+    [ "$p" = "$w" ] && continue
+    [ -r /proc/$p/status ] || continue
+    rss=$(awk '/^VmRSS/{print int($2/1024)}' /proc/$p/status)
+    peak=$(awk '/^VmHWM/{print int($2/1024)}' /proc/$p/status)
+    [ -n "$rss" ] || continue
+    printf '    pid %-7s cpu %5s%%  rss %6s MB  peak %6s MB  %s\n' "$p" "$(ps -o pcpu= -p "$p" | tr -d ' ')" \
+      "$rss" "$peak" "$(tr '\0' ' ' < /proc/$p/cmdline | sed 's|/nfs/home/sohan100/LBL/qcat/||g' | cut -c1-90)"
+  done
+done

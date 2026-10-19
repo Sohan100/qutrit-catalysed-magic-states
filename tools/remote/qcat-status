@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# qcat-status: queue counts, live workers and mean runtimes of the qcat batch. Read-only.
+#   qcat-status [QCAT_DIR]      (default ~/LBL/qcat)
+cd "${1:-$HOME/LBL/qcat}/jobs" || exit 1
+python3 - <<'EOF'
+import glob, json, os, re, time
+from collections import defaultdict
+
+def jobs(d):
+    return [f for f in glob.glob(d + '/*.json') if not f.endswith('.result.json')]
+
+print('queue %d  running %d  done %d  failed %d' % tuple(len(jobs(d)) for d in ('queue', 'running', 'done', 'failed')))
+
+now = time.time()
+for hb in sorted(glob.glob('worker_*.json')):
+    try:
+        h = json.load(open(hb))
+    except Exception:
+        continue
+    age = now - os.path.getmtime(hb)
+    state = 'live' if age < 120 else 'silent for %d min' % (age // 60)
+    print('  worker %s: %s, %d threads, %d active, %d done, %d failed, up %d min'
+          % (h['host'], state, h['threads'], len(h['active']), h['done'], h['failed'], h['uptime_s'] // 60))
+
+def kind(job_id):
+    if '_CULT_' in job_id:
+        return 'cultivation'
+    if '_s8f_' in job_id:
+        m = re.search(r'_p([0-9.eE-]+)', job_id)
+        return 's8f p=' + m.group(1) if m else 's8f'
+    rest = job_id.split('_', 1)[1] if '_' in job_id else job_id
+    return '_'.join(rest.split('_')[:2])
+
+secs = defaultdict(list)
+for r in glob.glob('done/*.result.json'):
+    try:
+        j = json.load(open(r))
+    except Exception:
+        continue
+    secs[kind(j['id'])].append(j['seconds'])
+for k in sorted(secs):
+    v = secs[k]
+    print('  %-16s %3d done, mean %5.1f min, max %5.1f min' % (k, len(v), sum(v) / len(v) / 60, max(v) / 60))
+
+failed = sorted(os.path.basename(f) for f in jobs('failed'))
+if failed:
+    print('  failed:', ' '.join(failed))
+EOF
