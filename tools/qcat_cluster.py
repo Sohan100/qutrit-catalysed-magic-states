@@ -40,6 +40,7 @@ PULL_TEXT = ('.json', '.log', '.txt', '.md')
 PULL_TEXT_MAX = 50_000_000
 INPUT_DIR_MAX = 100_000_000   # a job argument naming a folder or a file prefix uploads it only up to this size
                               # (push --max-input-mb); R10A growth reruns read about 34 MB of pass outputs per seed
+SIBLING_FOLDER_MAX = 5_000_000   # a named file brings its whole folder up to this size (a pir_s* folder is ~1 MB)
 ENGINE_DIR = 'root/home/claude/work/protosim/engine'
 ENGINE_SMOKE = 'root/home/claude/work/protosim/runs/pir/dev22q_SD6_0.001.pir'
 # Cluster-only copies of files that live under data/ORCH/cluster/ on the laptop.
@@ -108,7 +109,10 @@ def local_path(arg):
 def job_inputs(job):
     """Files under C:/qcat that a job's steps read: arguments naming an existing file, a small folder, or a file prefix
     (like rt_outer.py's circuit prefix). Arguments inside folders the job creates, and redirect targets, are outputs.
-    An argument SRC::DST (stage.py's input and output stems) counts as two arguments."""
+    An argument SRC::DST (stage.py's input and output stems) counts as two arguments.
+
+    A named file brings its neighbours: code finds companions from a file's path (X.pir -> X.outer.json, the
+    rtx_*.lut2.json tables next to it), so the whole folder comes along when it is small, else the files sharing X."""
     made, args = [], []
     for step in job.get('steps', []):
         if step[:2] == ['tool', 'mkdir'] and len(step) > 2:
@@ -124,6 +128,12 @@ def job_inputs(job):
         if not p or any(m and (p == m or p.startswith(m + '/')) for m in made):
             continue
         if os.path.isfile(p):
+            d = os.path.dirname(p)
+            folder = [x.replace('\\', '/') for x in glob.glob(glob.escape(d) + '/*') if os.path.isfile(x)]
+            if sum(os.path.getsize(x) for x in folder) <= SIBLING_FOLDER_MAX:
+                files.update(folder)
+            else:
+                files.update(x.replace('\\', '/') for x in glob.glob(glob.escape(os.path.splitext(p)[0]) + '.*'))
             files.add(p)
             continue
         if os.path.isdir(p):
@@ -183,18 +193,19 @@ def push(sources, dry_run):
                            'sed "s/^.*__//"; true' % BASE).split())
     jobs, skipped, inputs, notes = [], [], {}, []
     for jf in job_files:
+        # Inputs go up even for jobs already on the cluster (a requeued job may need what an earlier push missed);
+        # the job itself is never queued twice.
         name = os.path.basename(jf)
-        if name in remote_jobs:
-            skipped.append(name)
-            continue
-        job = json.load(open(jf))
-        files, n = job_inputs(job)
+        files, n = job_inputs(json.load(open(jf)))
         notes += ['%s: %s' % (name, x) for x in n]
         for f in files:
             rel = rel_of(f)
             if not rel.startswith('..') and rel not in code:
                 inputs[rel] = f
-        jobs.append(jf)
+        if name in remote_jobs:
+            skipped.append(name)
+        else:
+            jobs.append(jf)
 
     manifest = json.loads(ssh('cat %s/manifest.json 2>/dev/null || echo "{}"' % STATE) or '{}')
     new_manifest = dict(manifest)
