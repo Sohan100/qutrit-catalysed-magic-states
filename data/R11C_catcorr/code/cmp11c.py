@@ -1,6 +1,6 @@
 """Pass-arm comparison of the correction-mode catalyst (s8c) with s8f (R11C_catcorr).
 
-    python cmp11c.py '<s8c stem glob>' '<s8f stem glob>' [out.json]
+    python cmp11c.py '<s8c stem glob>[;<s8L stem glob>...]' '<s8f stem glob>' [out.json]
 
 A stem is a chunk path without extension, e.g. C:/qcat/data/R11C_catcorr/out/s8c_0.001/s8crx.SD6.0.001.s111001.
 Arms, all per attempt (every engine abort counted, as R9V's rules ask), scored by the decoder's own estimate
@@ -94,9 +94,13 @@ def y_at(score, bad, nt, P):
 
 res = {}
 rows = []
-c_arms, c_nt, c_v, c_n = load_s8c(sys.argv[1])
-for k in ('corr', 'corr0'):
-    rows.append(('s8c ' + k, c_arms[k], c_nt, c_v, c_n))
+for pat in sys.argv[1].split(';'):
+    # one or more correction-mode designs, ';'-separated globs; label from the chunk stem (s8crx -> s8c)
+    st0 = stems(pat)
+    lab = os.path.basename(st0[0]).split('.')[0][:-2] if st0 else 'corr'
+    c_arms, c_nt, c_v, c_n = load_s8c(pat)
+    for k in ('corr', 'corr0'):
+        rows.append(('%s %s' % (lab, k), c_arms[k], c_nt, c_v, c_n))
 f_arms, f_nt, f_v, f_n = load_s8f(sys.argv[2])
 for k in ('rule', 'rule+C'):
     rows.append(('s8f ' + k, f_arms[k], f_nt, f_v[k], f_n))

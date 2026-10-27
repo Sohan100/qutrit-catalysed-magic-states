@@ -1,6 +1,6 @@
 """Cluster job files for the correction-mode catalyst (R11C_catcorr), one chunk per job.
 
-    python mkjobs11c.py OUTDIR [design] [p] [nchunks] [first_seed] [shots] [lam_q]
+    python mkjobs11c.py OUTDIR [design] [p] [nchunks] [first_seed] [shots] [lam_q] [id_base]
 
 Defaults: s8c 0.001 40 111001 200000 9e-05 (lam_q = the catalyst-verdict error prior that s8f's chunks used at this
 p). Steps per chunk, as the s8f chunks of R8S/CL1 up to the pass decoding: rt_outer (column-flip lookup tables),
@@ -17,6 +17,7 @@ n = int(sys.argv[4]) if len(sys.argv) > 4 else 40
 s0 = int(sys.argv[5]) if len(sys.argv) > 5 else 111001
 shots = int(sys.argv[6]) if len(sys.argv) > 6 else 200000
 q = sys.argv[7] if len(sys.argv) > 7 else '9e-05'
+base = int(sys.argv[8]) if len(sys.argv) > 8 else 1960000000   # job id numbers, one range per design
 os.makedirs(OUT, exist_ok=True)
 pir = '{DATA}/R11C_catcorr/pir/%s_SD6_%s' % (design, p)
 od = '{DATA}/R11C_catcorr/out/%s_%s' % (design, p)
@@ -26,7 +27,7 @@ for i in range(n):
     pd = '%s/pir_s%d' % (od, s)
     rx = '%s/%srx_SD6_%s' % (pd, design, p)
     stem = '%s/%srx.SD6.%s.s%d' % (od, design, p, s)
-    jid = '%d_R11C_%s_p%s_s%d' % (1960000000 + i, design, p.replace('0.', ''), s)
+    jid = '%d_R11C_%s_p%s_s%d' % (base + i, design, p.replace('0.', ''), s)
     steps = [
         ['tool', 'mkdir', od],
         ['tool', 'mkdir', pd],
