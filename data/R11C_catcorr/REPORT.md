@@ -2,7 +2,8 @@
 
 Question: would correcting the qutrit catalyst, instead of only detecting its errors, raise s8f's yield at SD6
 p = 1e-3? Answer: no. Correction keeps far more attempts through the catalyst side (0.69 against 0.41), but at every
-fidelity target the yield falls, from 0.39 to 0.12 at P <= 1e-5 and from 0.33 to 0.05 at 1e-6.
+fidelity target the yield falls, from 0.39 to 0.12 at P <= 1e-5 and from 0.33 to 0.05 at 1e-6. s8L, which corrects
+after every layer as in Lemma 1 of arXiv 2411.09697, does worse still: Y = 0.0012 at every target (last section).
 
 Related, more refined work: R12R_rtcorr in the cluster's handoff tree (`~/LBL/handoff/qcat/data/R12R_rtcorr`) ruled
 out X-type catalyst correction and uses Z-type correction (RC-A, 33 dB one-check cap) only at 5e-4. This study
@@ -56,3 +57,43 @@ but not the other two:
 
 A correction design that could win needs what R12R built: Z-type correction only, and a score that reads the
 catalyst's correction history (posterior of a full-column outcome) rather than the outer gaps alone.
+
+## s8L: correction after every layer (run Oct 27, scored Nov 16)
+
+Design (commit 0e8f43b): the schedule of Lemma 1 in arXiv 2411.09697. A catalyst cycle follows each of the 14 CC
+layers, the lookup correction is confirmed up to sign (`repeat_pm`), and a correction tick follows, so the circuit has
+154 ticks against s8f's 89. s8Ln corrects from each single cycle. It fails the single-fault test (452 logical X
+failures above 60 dB), so it was never run.
+
+Run: 20 chunks of 200,000 attempts, seeds 111101-111120, 4.0M attempts on glaser and hertz on Oct 27, with the same
+t60c decoding and q = 9e-5 as s8c. The outputs came back on Nov 16. The bridge's `pull` timed out on its whole-tree
+`find`, so only `out/s8L_0.001` and the 20 job results were fetched. Table:
+`out/cmp_s8c_s8L_vs_s8f_0.001.json` (`code/cmp11c.py`).
+
+| arm | Ymax | P <= 1e-4 | P <= 1e-5 | P <= 1e-6 | qudit-rounds per attempt |
+|---|---|---|---|---|---|
+| s8L, corrected lambda + transients | 0.6343 | 0.0012 (0, 5.0e-4) | 0.0012 (0, 5.0e-4) | 0.0012 (0, 5.0e-4) | 1,584 |
+| s8c, corrected lambda + transients | 0.6927 | 0.3322 (386, 1.6e-4) | 0.1198 (16, 2.3e-5) | 0.0504 (0, 5.7e-6) | 1,030 |
+| s8f, two-strikes rule | 0.4056 | 0.4021 (184, 1.2e-4) | 0.3933 (19, 1.6e-5) | 0.3301 (1, 2.8e-6) | 929 |
+
+Cells give Y (failures, P90). s8L's best 4,604 shots hold no failure, and the next one in the ranking is a logical X
+error, which ends every cut there. 4,604 clean shots certify only P90 = 5.0e-4.
+
+Failure breakdown of the shots the catalyst side keeps (`code/fails11c.py`):
+
+| | s8c | s8L |
+|---|---|---|
+| kept by the catalyst side | 5.54M of 8.0M (0.693) | 2.54M of 4.0M (0.634) |
+| logical X (F = 1/4), share of kept | 27,127 (0.49%) | 33,982 (1.34%) |
+| logical Z (F = 0) | 232,031 (4.2%) | 78,654 (3.1%) |
+| leak damage | 116,327 (2.1%) | 5,331 (0.21%) |
+| of which F = 1/2 | 109,383 (1.97%) | 1,946 (0.08%) |
+| first logical X failure at kept-rank yield | 0.050 | 0.0012 |
+
+Correcting after every layer does what Lemma 1 is for. The revealed-parity damage (F = 1/2) falls about 25 times per
+kept shot. The cost is that 14 corrections over 65 extra ticks give the lookup many more chances to complete a catalyst
+X logical from two faults. Logical X errors rise 2.7 times per kept shot. The outer syndrome stays clean on these
+shots, so the decoders put them at the top of the ranking, and the first one sits at Y = 0.0012.
+
+So X-sector catalyst correction loses to s8f at SD6 1e-3 at both cadences we tried. The way forward is still R12R's:
+Z-type correction only, and a score that reads the catalyst's correction history. s8L closes this study.
