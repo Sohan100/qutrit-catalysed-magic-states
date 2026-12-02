@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite the repository."
+title: "qutrit-catalysed-magic-states: exact circuit-level simulation of a qutrit-catalysed magic state factory against magic state cultivation"
+type: software
+authors:
+  - family-names: Ghosh
+    given-names: Sohan
+    affiliation: "University of California, Davis"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/Sohan100/qutrit-catalysed-magic-states"
+keywords:
+  - magic state preparation
+  - qutrits
+  - hybrid qubit-qutrit circuits
+  - magic state cultivation
+  - surface code
+  - circuit-level simulation
+references:
+  - type: article
+    title: "Magic state cultivation: growing T states as cheap as CNOT gates"
+    authors:
+      - family-names: Gidney
+        given-names: Craig
+      - family-names: Shutty
+        given-names: Noah
+      - family-names: Jones
+        given-names: Cody
+    year: 2024
+    identifiers:
+      - type: other
+        value: "arXiv:2409.17595"

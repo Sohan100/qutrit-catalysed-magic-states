@@ -1,0 +1,21 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  install-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # builds both engines and a venv, then rebuilds the four final circuits byte for byte,
+      # runs the engine's zero mode on them and reproduces the four final boards of notes/HANDOFF.md
+      - name: install
+        run: PY=python bash scripts/install.sh "$RUNNER_TEMP/run" --archive "$RUNNER_TEMP/archive"
+      - name: check
+        run: bash "$RUNNER_TEMP/run/tests/check_install.sh" "$RUNNER_TEMP/run"
