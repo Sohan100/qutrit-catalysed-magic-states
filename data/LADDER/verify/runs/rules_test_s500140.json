@@ -1,0 +1,34 @@
+{
+ "npairs": 20000,
+ "per": 8,
+ "span": 12,
+ "seed": 500140,
+ "n_qtouch": 22252,
+ "sum_r_over_p": 964.7142857142859,
+ "all": {
+  "sampled": 20000,
+  "discarded": 18406,
+  "frac_discarded": 0.9203,
+  "W_pop_over_p2": 465081.03196303267,
+  "shots": 147248,
+  "accepted_shots": 0,
+  "accepted_sets": 0,
+  "failing_shots": 0,
+  "failing_sets": [],
+  "A_discarded_est_or_95up": 8.720269349306863,
+  "accepted_examples": []
+ },
+ "close": {
+  "sampled": 20000,
+  "discarded": 18005,
+  "frac_discarded": 0.90025,
+  "W_pop_over_p2": 147740.0471570665,
+  "shots": 144040,
+  "accepted_shots": 0,
+  "accepted_sets": 0,
+  "failing_shots": 0,
+  "failing_sets": [],
+  "A_discarded_est_or_95up": 2.770125884194996,
+  "accepted_examples": []
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "family": "sd6P",
+ "p": "0.001",
+ "phase": "done",
+ "seeds": [
+  140011,
+  140012,
+  140013,
+  140014,
+  140015
+ ],
+ "q0": "9e-05",
+ "pick": "9e-05",
+ "decided": false,
+ "archive": "@QCAT_ARCHIVE@/sw_train/sd6P_0.001.tar.zst"
+}

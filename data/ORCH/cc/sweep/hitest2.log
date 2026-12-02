@@ -1,0 +1,11 @@
+sd6P p=0.01: 33 s, split [base 3248 flagged 16752], pass [], err 0
+sd6P p=0.02: 30 s, split [base 541 flagged 19459], pass [], err 2
+sd6P p=0.03: 37 s, split [base 105 flagged 19895], pass [], err 2
+sd6P p=0.05: 40 s, split [base 0 flagged 20000], pass [], err 2
+sd6P p=0.1: 46 s, split [base 0 flagged 20000], pass [], err 2
+siP p=0.01: 38 s, split [base 2715 flagged 17285], pass [], err 0
+siP p=0.02: 38 s, split [base 821 flagged 19179], pass [], err 2
+siP p=0.03: 46 s, split [base 467 flagged 19533], pass [], err 2
+siP p=0.05: 51 s, split [base 337 flagged 19663], pass [], err 2
+siP p=0.1: 64 s, split [base 292 flagged 19708], pass [], err 2
+HITEST2 DONE

@@ -14,7 +14,7 @@ import sys, json, gzip, time, math, tempfile, shutil
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-PROTO = os.environ.get('PROTOSIM') or next(p for p in ('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim') if os.path.isdir(p))
+PROTO = os.environ.get('PROTOSIM') or next(p for p in ('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim') if os.path.isdir(p))
 os.environ['PROTOSIM'] = PROTO
 sys.path.insert(0, PROTO)
 os.chdir(PROTO)

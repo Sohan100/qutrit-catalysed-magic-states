@@ -1,6 +1,6 @@
 ## Hidden catalyst transients in dev18j, SI1000 (R7H_transients)
 
-I couldn't write REPORT.md from this agent, so the report text is below. The full step log is in `/tmp/claude-0/decstudy/R7H_transients/NOTES.md`.
+I couldn't write REPORT.md from this agent, so the report text is below. The full step log is in `@QCAT_ROOT@/data/R7H_transients/NOTES.md`.
 
 **Mechanism.** The low-est H and HX failures are one class, which we call P. A transient starts on a catalyst qutrit that sits in a single check of the detecting type, after the check before a gate. Most often the 2p resonator idle of that check's measurement tick creates it. A second fault ends it after the gate, so both in-gate check points see it. One ancilla fault hides one of the two detections: readout makes up 62% of the mask rate, reset 28% and other ancilla faults 10%. TL2 accepts the other detection as a single deviation. The three revealed segments dephase all of Zbar, so F = 1/2 whatever the outer syndrome. Three faults reach est 1.3e-9. R7F's families missed that creation tick and the non-readout masks, so its dev18j tables are about 2x low at strict cuts.
 
@@ -35,10 +35,10 @@ The 90% limits come from the zero-event limits of the broad H, HX and XA familie
 
 **dev22j SD6.** dh costs 3% of yield at 5e-4 and cuts family P from 8.7e-7 to 1.6e-9 per attempt. R7F has dev22j reaching 3.6e-10 only at Y 0.244, far from uniform cultivation, so we stopped at yields.
 
-**Files**, all in `/tmp/claude-0/decstudy/R7H_transients`:
+**Files**, all in `@QCAT_ROOT@/data/R7H_transients`:
 - `code/mkpir.py` and `build_r7h.py` build dh (knobs `cat_double_ingate`, `cat_double_L [6, 15]`, 10 checks).
 - `code/fams.py` (family S), `dec_s.py`, `final2.sh`, `ptable3.py`.
 - Final tables are `ana/PT_*.json`.
-- Laptop outputs are in `C:/qcat/data/R7H_transients`.
+- Laptop outputs are in `@QCAT_ROOT@/data/R7H_transients`.
 
 A cleanup loop of mine wrongly deleted the cloud chunks' `fails.jsonl` files after the final pooling. The tables stand, because `ana/F_*.json` keeps the pooled events. The cloud chunks just can't be re-pooled under a different class rule.

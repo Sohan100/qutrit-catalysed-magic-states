@@ -27,7 +27,7 @@ def _first(*ps):
     return None
 
 
-DMC = _first('/tmp/claude-0/scratch/c25/dmc', 'C:/qcat/root/tmp/claude-0/scratch/c25/dmc',
+DMC = _first('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc',
              os.path.expanduser('~/mnt/qcat/root/tmp/claude-0/scratch/c25/dmc'))
 sys.path.insert(0, DMC)
 from dmc_lib import Point  # noqa: E402

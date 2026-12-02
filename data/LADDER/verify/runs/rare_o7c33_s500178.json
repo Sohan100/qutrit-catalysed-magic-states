@@ -1,0 +1,511 @@
+{
+ "design": "o7c33",
+ "per": 4096,
+ "seed": 500178,
+ "lists": [
+  {
+   "gate": 0,
+   "r": 0,
+   "col": 3,
+   "copy": 97,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 11,
+   "sil_tick": 18,
+   "faults": [
+    "@878 0 0 1 0",
+    "@1292 1 0"
+   ],
+   "n": 4096,
+   "accepted": 47,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 0,
+   "r": 0,
+   "col": 3,
+   "copy": 97,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 11,
+   "sil_tick": 16,
+   "faults": [
+    "@878 0 0 1 0",
+    "@1170 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 0,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 0,
+   "col": 3,
+   "copy": 99,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 47,
+   "sil_tick": 54,
+   "faults": [
+    "@3374 0 0 1 0",
+    "@3788 1 0"
+   ],
+   "n": 4096,
+   "accepted": 50,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 0,
+   "col": 3,
+   "copy": 99,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 47,
+   "sil_tick": 52,
+   "faults": [
+    "@3374 0 0 1 0",
+    "@3666 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 43,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 0,
+   "r": 1,
+   "col": 10,
+   "copy": 99,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 12,
+   "sil_tick": 19,
+   "faults": [
+    "@948 0 0 1 0",
+    "@1354 1 0"
+   ],
+   "n": 4096,
+   "accepted": 40,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 0,
+   "r": 1,
+   "col": 10,
+   "copy": 99,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 12,
+   "sil_tick": 17,
+   "faults": [
+    "@948 0 0 1 0",
+    "@1228 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 0,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 1,
+   "col": 10,
+   "copy": 101,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 48,
+   "sil_tick": 55,
+   "faults": [
+    "@3435 0 0 1 0",
+    "@3850 1 0"
+   ],
+   "n": 4096,
+   "accepted": 45,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 1,
+   "col": 10,
+   "copy": 101,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 48,
+   "sil_tick": 53,
+   "faults": [
+    "@3435 0 0 1 0",
+    "@3724 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 55,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 0,
+   "r": 2,
+   "col": 17,
+   "copy": 101,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 13,
+   "sil_tick": 20,
+   "faults": [
+    "@1003 0 0 1 0",
+    "@1458 1 0"
+   ],
+   "n": 4096,
+   "accepted": 45,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 0,
+   "r": 2,
+   "col": 17,
+   "copy": 101,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 13,
+   "sil_tick": 18,
+   "faults": [
+    "@1003 0 0 1 0",
+    "@1295 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 0,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 2,
+   "col": 17,
+   "copy": 97,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 49,
+   "sil_tick": 56,
+   "faults": [
+    "@3499 0 0 1 0",
+    "@3954 1 0"
+   ],
+   "n": 4096,
+   "accepted": 47,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 2,
+   "col": 17,
+   "copy": 97,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 49,
+   "sil_tick": 54,
+   "faults": [
+    "@3499 0 0 1 0",
+    "@3791 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 53,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 0,
+   "r": 3,
+   "col": 24,
+   "copy": 97,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 23,
+   "sil_tick": 30,
+   "faults": [
+    "@1700 0 0 1 0",
+    "@2126 1 0"
+   ],
+   "n": 4096,
+   "accepted": 58,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 0,
+   "r": 3,
+   "col": 24,
+   "copy": 97,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 23,
+   "sil_tick": 28,
+   "faults": [
+    "@1700 0 0 1 0",
+    "@2004 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 0,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 3,
+   "col": 24,
+   "copy": 99,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 59,
+   "sil_tick": 66,
+   "faults": [
+    "@4196 0 0 1 0",
+    "@4622 1 0"
+   ],
+   "n": 4096,
+   "accepted": 46,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 3,
+   "col": 24,
+   "copy": 99,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 59,
+   "sil_tick": 64,
+   "faults": [
+    "@4196 0 0 1 0",
+    "@4500 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 48,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 0,
+   "r": 4,
+   "col": 31,
+   "copy": 99,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 24,
+   "sil_tick": 31,
+   "faults": [
+    "@1773 0 0 1 0",
+    "@2188 1 0"
+   ],
+   "n": 4096,
+   "accepted": 64,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 0,
+   "r": 4,
+   "col": 31,
+   "copy": 99,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 24,
+   "sil_tick": 29,
+   "faults": [
+    "@1773 0 0 1 0",
+    "@2062 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 0,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 4,
+   "col": 31,
+   "copy": 101,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 60,
+   "sil_tick": 67,
+   "faults": [
+    "@4269 0 0 1 0",
+    "@4684 1 0"
+   ],
+   "n": 4096,
+   "accepted": 41,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 4,
+   "col": 31,
+   "copy": 101,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 60,
+   "sil_tick": 65,
+   "faults": [
+    "@4269 0 0 1 0",
+    "@4558 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 40,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 0,
+   "r": 5,
+   "col": 38,
+   "copy": 101,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 25,
+   "sil_tick": 32,
+   "faults": [
+    "@1837 0 0 1 0",
+    "@2292 1 0"
+   ],
+   "n": 4096,
+   "accepted": 45,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 0,
+   "r": 5,
+   "col": 38,
+   "copy": 101,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 25,
+   "sil_tick": 30,
+   "faults": [
+    "@1837 0 0 1 0",
+    "@2129 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 0,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 5,
+   "col": 38,
+   "copy": 97,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 61,
+   "sil_tick": 68,
+   "faults": [
+    "@4333 0 0 1 0",
+    "@4788 1 0"
+   ],
+   "n": 4096,
+   "accepted": 62,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 5,
+   "col": 38,
+   "copy": 97,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 61,
+   "sil_tick": 66,
+   "faults": [
+    "@4333 0 0 1 0",
+    "@4625 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 49,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 0,
+   "r": 6,
+   "col": 45,
+   "copy": 97,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 36,
+   "sil_tick": 43,
+   "faults": [
+    "@2604 0 0 1 0",
+    "@3061 1 0"
+   ],
+   "n": 4096,
+   "accepted": 59,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 0,
+   "r": 6,
+   "col": 45,
+   "copy": 97,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 36,
+   "sil_tick": 41,
+   "faults": [
+    "@2604 0 0 1 0",
+    "@2899 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 0,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 6,
+   "col": 45,
+   "copy": 99,
+   "silencer": "A meas error on flag",
+   "stuck_tick": 72,
+   "sil_tick": 79,
+   "faults": [
+    "@5100 0 0 1 0",
+    "@5515 1 0"
+   ],
+   "n": 4096,
+   "accepted": 436,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  },
+  {
+   "gate": 1,
+   "r": 6,
+   "col": 45,
+   "copy": 99,
+   "silencer": "B X on column between unfans",
+   "stuck_tick": 72,
+   "sil_tick": 77,
+   "faults": [
+    "@5100 0 0 1 0",
+    "@5395 1 0 0 0"
+   ],
+   "n": 4096,
+   "accepted": 459,
+   "acc_fail": 0,
+   "F": [],
+   "g": []
+  }
+ ]
+}

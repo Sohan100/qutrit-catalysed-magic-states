@@ -42,7 +42,7 @@ import sys
 
 import numpy as np
 
-HERE = '/home/claude/work/protosim/gadgets'          # agent R7H copy: resolve the production modules
+HERE = '@QCAT_ROOT@/root/home/claude/work/protosim/gadgets'          # agent R7H copy: resolve the production modules
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 sys.path.insert(0, os.path.join(ROOT, 'codes'))
 sys.path.insert(0, HERE)

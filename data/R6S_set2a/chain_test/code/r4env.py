@@ -5,7 +5,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROTOSIM = None
-for _p in (os.environ.get('PROTOSIM'), '/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim',
+for _p in (os.environ.get('PROTOSIM'), '@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim',
            os.getcwd()):
     if _p and os.path.isdir(os.path.join(_p, 'post')):
         PROTOSIM = _p.replace('\\', '/')

@@ -18,7 +18,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-for _p in ('/tmp/claude-0/decstudy/R4S_set2a/code', os.path.join(HERE, '..', '..', 'R4S_set2a', 'code'),
+for _p in ('@QCAT_ROOT@/data/R4S_set2a/code', os.path.join(HERE, '..', '..', 'R4S_set2a', 'code'),
            os.path.join(HERE, '..', '..', 'R5F_fix', 'r4s_code')):
     if os.path.isdir(_p) and os.path.exists(os.path.join(_p, 'steanepost2.py')):
         sys.path.insert(1, _p)

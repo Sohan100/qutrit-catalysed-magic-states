@@ -10,7 +10,7 @@ import os
 import re
 import sys
 
-Q = 'C:/qcat'
+Q = '@QCAT_ROOT@'
 ROOT = Q + '/root/home/claude/work/protosim'
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
@@ -27,7 +27,7 @@ os.chdir(ROOT)
 c, meta = build_protocol(3, k, noise, float(p), path=out)
 os.chdir(cwd)
 w = meta['written']
-# Windows writes CRLF and backslash paths; the cluster bridge only rewrites 'C:/qcat', so normalize both
+# Windows writes CRLF and backslash paths; the cluster bridge only rewrites '@QCAT_ROOT@', so normalize both
 for f in glob.glob(out[:-4] + '.*.json') + [out]:
     s = open(f, newline='').read()
     s2 = re.sub(r'C:(?:\\\\|\\|/)qcat[^\s"\']*', lambda m: m.group(0).replace('\\\\', '/').replace('\\', '/'),

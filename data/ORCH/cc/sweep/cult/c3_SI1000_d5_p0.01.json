@@ -1,0 +1,1 @@
+{"meta": {"noise": "SI1000", "d1": 5, "p": 0.01}, "W": 0.02, "n_total": 174129152, "n_acc": 0, "files": [["cloud/SI1000_d5_p0.01_s160069.npz", 87031808, 0], ["cloud/SI1000_d5_p0.01_s160070.npz", 87097344, 0]], "EV": null, "EV_src": null, "bins": [], "fails": []}

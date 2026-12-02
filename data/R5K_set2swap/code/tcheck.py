@@ -1,7 +1,7 @@
 """Quick check of hand-off npz files (agent R5K): fields, n_total, r, rules K0 and K1 at W 20 (summ_r5h)."""
 import os, sys, json
 import numpy as np
-for c in ('C:/qcat/data/R5H_handoff2/code3', os.path.expanduser('~/mnt/qcat/data/R5H_handoff2/code3')):
+for c in ('@QCAT_ROOT@/data/R5H_handoff2/code3', os.path.expanduser('~/mnt/qcat/data/R5H_handoff2/code3')):
     if os.path.isdir(c):
         sys.path.insert(0, c); D = os.path.dirname(os.path.dirname(c))
 import summ_r5h as SR

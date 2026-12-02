@@ -69,7 +69,7 @@ The port lifts Ymax from 0.487 to 0.514. Failures at fixed yield don't differ ($
 - One laptop s7f chunk (s88547) was still running at the end and is not in the pool.
 - No R8S jobs are queued and no cloud process is running. Parked jobs are in data/R8S_sd6/jobs/held.
 
-Files are in /tmp/claude-0/decstudy/R8S_sd6 (cloud) and C:/qcat/data/R8S_sd6 (laptop):
+Files are in @QCAT_ROOT@/data/R8S_sd6 (cloud) and @QCAT_ROOT@/data/R8S_sd6 (laptop):
 - NOTES.md (milestones 22 and 23 hold the final numbers)
 - data/merge_s8f_all.json
 - data/merge_s7f_all.json

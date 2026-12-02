@@ -1,6 +1,6 @@
 """R8C laptop sandbox builder: knobs from a protocol.json plus overrides, built at any p with build8l.
     python3 mk8cl.py <src protocol.json> <noise> <p> <out name> '<json overrides>'
-writes $HOME/mnt/qcat/data/R8C_confirm/pir/<name>_<noise>_<p>.* and rewrites sandbox paths to C:/qcat."""
+writes $HOME/mnt/qcat/data/R8C_confirm/pir/<name>_<noise>_<p>.* and rewrites sandbox paths to @QCAT_ROOT@."""
 import sys, json, os, glob
 H = os.path.expanduser('~/mnt/qcat')
 ROOT = H + '/root/home/claude/work/protosim'
@@ -19,7 +19,7 @@ os.chdir(cwd)
 w = meta['written']
 for f in glob.glob(out[:-4] + '.*.json') + [out]:
     s = open(f).read()
-    s2 = s.replace(H + '/root/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim').replace(H, 'C:/qcat')
+    s2 = s.replace(H + '/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim').replace(H, '@QCAT_ROOT@')
     if s2 != s:
         open(f, 'w').write(s2)
 print(name, noise, p, 'ticks', w['ntick'], 'nloc', w['nloc'], 'peak', w['peak_qubits'], w['peak_qutrits'])

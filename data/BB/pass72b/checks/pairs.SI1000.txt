@@ -1,0 +1,3 @@
+window test {"lists": 0}
+random pairs {"lists": 20000, "shots": 40000, "rows": 27182, "ok": 2931, "wrong": 2, "pairs_accepted": 1468, "pairs_wrong": 1, "wrong_gaps_dB": [0.0, 0.0]}
+exit 0

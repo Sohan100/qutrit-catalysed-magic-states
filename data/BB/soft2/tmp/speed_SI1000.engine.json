@@ -1,0 +1,2 @@
+{"agg":{"mode":"direct","shots":20000,"counts":{"accepted":20,"completed":8918,"aborted":11062,"unsupported":0,"offline_fail":0},"seconds":1.605,"shots_per_s":12457.8,"abort_hist":{"26":2023,"36":4084,"203":4955},"unsupported":{},"n_F":20,"sum_infid":4.4408920985006262e-15,"sum_infid2":9.8607613152626476e-31,"nfired_total":105613,"offline_attempts":0,"lut_miss":0,"q_expansions":0,"q_lazy_resolved":6731}
+,"k":-1,"nloc_main":18241,"rate_hist":[[0.0001,15183],[0.001,1832],[0.002,883],[0.0050000000000000001,343]]}

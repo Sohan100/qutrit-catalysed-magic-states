@@ -3,7 +3,7 @@ pass alone (stored decode, ideal final round) also fails on that shot, the pass 
 the pass was re-decoded.    python3 failures.py [glob]"""
 import glob, os, sys
 import numpy as np
-OUT = 'C:/qcat/root/tmp/claude-0/scratch/c25/handoff'
+OUT = '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff'
 pat = sys.argv[1] if len(sys.argv) > 1 else '%s/s2*.npz' % OUT
 tot = {}
 for f in sorted(glob.glob(pat)):

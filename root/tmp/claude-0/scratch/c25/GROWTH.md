@@ -59,7 +59,7 @@ runs/escape_results.jsonl: acceptance and failures per gap cut) for the same noi
 
 Points: p in {5e-4, 1e-3, 2e-3} (all existing pass chunks of those designs, c17/prod, c23/prod and c25/prod). The
 growth part is a stim simulation, so process every existing chunk. Output per chunk:
-C:/qcat/root/tmp/claude-0/scratch/c25/growth3/<design>.<noise>.<p>.s<seed>.npz with n_total and, for shots that pass the
+@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/<design>.<noise>.<p>.s<seed>.npz with n_total and, for shots that pass the
 catalyst-side checks, the joint gap, F, and the pass-only gap for reference.
 
 ## Agent G12: fault tolerant hand-off for sets 1 and 2
@@ -92,4 +92,4 @@ Validation: (a) the hand-off with all noise off maps the source logical state ex
 psi, including the Pauli frame, (b) single faults anywhere in the hand-off are either rejected or corrected (exhaustive
 single-fault test with stim), (c) the F identity on the no-growth case.
 
-Output per chunk: C:/qcat/root/tmp/claude-0/scratch/c25/handoff/<design>.<noise>.<p>.s<seed>.npz as for G3.
+Output per chunk: @QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/<design>.<noise>.<p>.s<seed>.npz as for G3.

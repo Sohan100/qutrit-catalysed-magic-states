@@ -669,7 +669,7 @@ def _stem(path):
 # ----------------------------------------------------------------------------------------------
 _CODE_PATHS = [
     os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'codes'),
-    'C:/qcat/root/home/claude/work/thresh/codes/codes.json',
+    '@QCAT_ROOT@/root/home/claude/work/thresh/codes/codes.json',
 ]
 
 

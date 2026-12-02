@@ -413,7 +413,7 @@ DET 80 CAT,XS,CPI T 1:108 2:52
 DET 81 CAT,ZS,CPI T 1:109 2:53
 DET 82 CAT,XS,CPI T 1:110 2:54
 DET 83 CAT,ZS,CPI T 1:111 2:55
-RTDEC LUT3 0 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r104 L1 1 r106 L1 1 r109 L1 1 r111
+RTDEC LUT3 0 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r104 L1 1 r106 L1 1 r109 L1 1 r111
 TICK  # 12 (orig 12 main)
 TZ 0 6
 TZI 3

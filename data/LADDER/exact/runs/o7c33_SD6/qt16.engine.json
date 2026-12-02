@@ -1,0 +1,1 @@
+{"mode":"multi","shots":356032,"counts":{"accepted":4016,"completed":352016,"aborted":0,"unsupported":0,"offline_fail":0},"seconds":39.943,"shots_per_s":8913.4,"abort_hist":{},"unsupported":{},"n_F":4016,"sum_infid":4.4586556668946287e-13,"sum_infid2":4.9501021802618491e-29,"nfired_total":356032,"offline_attempts":0,"lut_miss":0,"q_expansions":0,"q_lazy_resolved":29568}

@@ -1,6 +1,6 @@
 """R10A laptop sandbox builder: python3 mk10l.py <base protocol.json> <out name> '<json overrides>' [global|module] [p]
 Builds with build10l (build10 with sandbox paths), writes ~/mnt/qcat/data/R10A_si1000g/pir/<name>_SI1000_<p>.* and
-rewrites the sandbox prefixes to the paths the Windows worker reads (C:/qcat/...), as R8S's mk8l.py does."""
+rewrites the sandbox prefixes to the paths the Windows worker reads (@QCAT_ROOT@/...), as R8S's mk8l.py does."""
 import sys, json, os, glob
 H = os.path.expanduser('~/mnt/qcat')
 ROOT = H + '/root/home/claude/work/protosim'
@@ -22,7 +22,7 @@ os.chdir(cwd)
 w = meta['written']
 for f in glob.glob(out[:-4] + '.*.json') + [out]:
     s = open(f).read()
-    s2 = s.replace(ROOT, 'C:/qcat/root/home/claude/work/protosim').replace(H, 'C:/qcat')
+    s2 = s.replace(ROOT, '@QCAT_ROOT@/root/home/claude/work/protosim').replace(H, '@QCAT_ROOT@')
     if s2 != s:
         open(f, 'w').write(s2)
 print(name, res, 'ticks', w['ntick'], 'nloc', w['nloc'], 'peak', w['peak_qubits'], w['peak_qutrits'])

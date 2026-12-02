@@ -18,7 +18,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-sys.path.insert(0, '/tmp/claude-0/decstudy/R4S_set2a/code')
+sys.path.insert(0, '@QCAT_ROOT@/data/R4S_set2a/code')
 import r4env  # noqa: E402,F401
 from slots import Slots  # noqa: E402
 from locmap import LocMap  # noqa: E402

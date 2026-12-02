@@ -19,7 +19,7 @@ import hbuild
 
 def main():
     pir, ntr = sys.argv[1], int(sys.argv[2])
-    H = hbuild.build_handoff(pir, os.environ.get('HANDOFF_CIRC', 'C:/qcat/root/tmp/claude-0/scratch/c25/handoff/circ'))
+    H = hbuild.build_handoff(pir, os.environ.get('HANDOFF_CIRC', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/circ'))
     full, npre, seg = H['noiseless']
     m = H['meta']; src = H['src']; tgt = H['tgt']
     sd = m['sd']; RQ = m['RQ']

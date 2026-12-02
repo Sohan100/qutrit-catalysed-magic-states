@@ -2,7 +2,7 @@
 yield whose counted-failure P is at or below the target) for each candidate."""
 import numpy as np, glob, sys, os, json, argparse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, next(p for p in ('/tmp/claude-0/scratch/c25/dmc', 'C:/qcat/root/tmp/claude-0/scratch/c25/dmc', os.path.expandvars('$HOME/mnt/qcat/root/tmp/claude-0/scratch/c25/dmc')) if os.path.isdir(p)))
+sys.path.insert(0, next(p for p in ('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc', os.path.expandvars('$HOME/mnt/qcat/root/tmp/claude-0/scratch/c25/dmc')) if os.path.isdir(p)))
 from dmc_lib import Point, fmt
 import anam
 def y_at_p(pt, target):

@@ -1,0 +1,19 @@
+locations 25425, faults expected 159333, in files 159333, shots 477999 (3 draws each)
+B = 1911.3  ->  exp(-B p) = 0.1479 at p = 0.001; faults whose verdict depends on the draw: 0
+  catalyst data                            B   724.1  (37.9%)   of rate-weight 751.1
+  catalyst cycles (data-ancilla gates)     B   435.7  (22.8%)   of rate-weight 484.0
+  copies and flags                         B   350.1  (18.3%)   of rate-weight 482.8
+  CC gates                                 B   173.1  ( 9.1%)   of rate-weight 180.0
+  column qubits                            B   127.4  ( 6.7%)   of rate-weight 525.1
+  catalyst ancillas                        B    88.4  ( 4.6%)   of rate-weight 1457.8
+  outer ancillas                           B    12.4  ( 0.6%)   of rate-weight 3765.9
+  outer data                               B     0.0  ( 0.0%)   of rate-weight 4889.7
+  stage gates                              B  1609.0  (84.2%)
+  stage catalyst preparation               B   199.8  (10.5%)
+  stage final check and after              B   102.5  ( 5.4%)
+  stage outer preparation                  B     0.0  ( 0.0%)
+  reason post-selected detector (catalyst preparation, copy flags)      445.4 (23.3%)
+  reason catalyst rule tl2s                                            1215.3 (63.6%)
+  reason final catalyst X syndrome                                      113.4 ( 5.9%)
+  reason lambda                                                         137.1 ( 7.2%)
+accepted shots 283023, accepted and wrong after decoding 0 (faults 0)

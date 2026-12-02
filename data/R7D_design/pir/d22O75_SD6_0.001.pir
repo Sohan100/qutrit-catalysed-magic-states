@@ -357,7 +357,7 @@ DET 60 PS,CAT,XS,CPREP T 1:80 2:38
 DET 61 PS,CAT,ZS,CPREP T 1:81 2:39
 DET 62 PS,CAT,XS,CPREP T 1:82 2:40
 DET 63 PS,CAT,ZS,CPREP T 1:83 2:41
-RTDEC LUT3 0 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r76 L1 1 r78 L1 1 r81 L1 1 r83
+RTDEC LUT3 0 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r76 L1 1 r78 L1 1 r81 L1 1 r83
 TICK  # 12 (orig 12 main)
 TZ 0 6
 TZI 3

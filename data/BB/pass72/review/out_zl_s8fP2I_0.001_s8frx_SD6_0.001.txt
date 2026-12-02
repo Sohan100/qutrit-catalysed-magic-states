@@ -1,0 +1,12 @@
+PIR @QCAT_ROOT@/data/R12R_rtcorr/pir/s8fP2I_0.001/s8frx_SD6_0.001.pir catalyst qsurf_3x3 dZ 3 lightest Z_L weight 3 support [0, 3, 6] exponents [1, 2, 1]
+gate 1 starts at tick 13 last catalyst measurement before it 11 Z_L fault ticks [12, 12, 13]
+  Z_L^1                              completed lam=2 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  Z_L^1 + X1 X2 (gate-1 flip)        accepted lam=1 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 16
+  Z_L^1 + X3 X4 (gate-2 flip)        accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  Z_L^1 + X2 (stays)                 completed lam=1 dets=2 flips=12 rtcorr=0 F=1.0 off=0: 16
+  Z_L^2                              completed lam=0 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  Z_L^2 + X1 X2 (gate-1 flip)        completed lam=0 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  Z_L^2 + X3 X4 (gate-2 flip)        completed lam=0 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  Z_L^2 + X2 (stays)                 completed lam=0 dets=2 flips=12 rtcorr=0 F=0.25 off=0: 16
+  X2 alone (stays)                   completed lam=2 dets=2 flips=12 rtcorr=0 F=0.25 off=0: 16
+  X1 alone (stays)                   completed lam=1 dets=2 flips=12 rtcorr=0 F=1.0 off=0: 16

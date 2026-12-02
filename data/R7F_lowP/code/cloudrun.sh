@@ -1,7 +1,7 @@
 # cloud batch of forced-core IS chunks (agent R7F_lowP): cloudrun.sh <tag> <pir> <key> <q> <n per chunk> <seed0> <nchunks> <beta>
 set -u
 tag=$1; pir=$2; key=$3; q=$4; n=$5; s0=$6; nc=$7; beta=$8
-R=/tmp/claude-0/decstudy/R7F_lowP; E=/home/claude/work/protosim/engine/protosim_v9
+R=@QCAT_ROOT@/data/R7F_lowP; E=@QCAT_ROOT@/root/home/claude/work/protosim/engine/protosim_v9
 mkdir -p $R/cout
 for i in $(seq 0 $((nc - 1))); do
   s=$((s0 + i)); pre=$R/cout/${tag}_s$s

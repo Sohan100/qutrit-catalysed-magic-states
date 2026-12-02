@@ -24,7 +24,7 @@ import sys
 
 import numpy as np
 
-HERE = '/home/claude/work/protosim/protocols'
+HERE = '@QCAT_ROOT@/root/home/claude/work/protosim/protocols'
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
@@ -32,7 +32,7 @@ if ROOT not in sys.path:
 from core.ir import Circuit, NoiseModel  # noqa: E402
 from gadgets import outer as O  # noqa: E402
 from gadgets import blocks as B  # noqa: E402
-sys.path.insert(0, '/tmp/claude-0/decstudy/R9D_deep/code')
+sys.path.insert(0, '@QCAT_ROOT@/data/R9D_deep/code')
 from catalyst_r7h import Catalyst  # noqa: E402  (agent R7H copy with check subsets)
 
 TABLES = os.path.join(HERE, 'tables')

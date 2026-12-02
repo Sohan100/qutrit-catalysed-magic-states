@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import r5lib as L  # noqa: E402
 
 HOME = os.path.expanduser('~')
-R2J = next(p for p in ('/tmp/claude-0/decstudy/R2J_steane/code', 'C:/qcat/data/R2J_steane/code', HOME + '/mnt/qcat/data/R2J_steane/code')
+R2J = next(p for p in ('@QCAT_ROOT@/data/R2J_steane/code', '@QCAT_ROOT@/data/R2J_steane/code', HOME + '/mnt/qcat/data/R2J_steane/code')
            if os.path.isdir(p))
 CAP5 = 0.02
 

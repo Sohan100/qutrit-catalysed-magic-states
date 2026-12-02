@@ -69,7 +69,7 @@ For SD6 it is dev22q with the same restart and the same growth.
 
 Two W2L6 chunks are still running on the laptop and aren't needed. Unqueued jobs are parked in hold2, hold3, hold5 and hold6.
 
-Files are in /tmp/claude-0/decstudy/R7D_design (cloud) and C:/qcat/data/R7D_design (laptop):
+Files are in @QCAT_ROOT@/data/R7D_design (cloud) and @QCAT_ROOT@/data/R7D_design (laptop):
 - NOTES.md
 - out/plmix.json
 - out/rmix17.json

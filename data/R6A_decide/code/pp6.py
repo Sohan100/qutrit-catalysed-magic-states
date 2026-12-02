@@ -41,10 +41,10 @@ def _first(*ps):
 
 
 _H = os.path.expanduser('~/mnt/qcat')
-G3SRC = _first('/tmp/claude-0/scratch/c25/growth3/src', 'C:/qcat/root/tmp/claude-0/scratch/c25/growth3/src', _H + '/root/tmp/claude-0/scratch/c25/growth3/src')
-PROTO = _first('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim', _H + '/root/home/claude/work/protosim')
-CCODE = _first('/tmp/claude-0/decstudy/C_catrule/code', 'C:/qcat/data/C_catrule/code', _H + '/data/C_catrule/code')
-ACODE = _first('/tmp/claude-0/decstudy/A_growth3/code', 'C:/qcat/data/A_growth3/code', _H + '/data/A_growth3/code')
+G3SRC = _first('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src', _H + '/root/tmp/claude-0/scratch/c25/growth3/src')
+PROTO = _first('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim', _H + '/root/home/claude/work/protosim')
+CCODE = _first('@QCAT_ROOT@/data/C_catrule/code', '@QCAT_ROOT@/data/C_catrule/code', _H + '/data/C_catrule/code')
+ACODE = _first('@QCAT_ROOT@/data/A_growth3/code', '@QCAT_ROOT@/data/A_growth3/code', _H + '/data/A_growth3/code')
 for _p in (PROTO, G3SRC, ACODE, CCODE):
     if _p not in sys.path:
         sys.path.insert(0, _p)
@@ -160,7 +160,7 @@ class Models:
             self.Gs = (growth.Growth(self.oi.R, self.oi.C, 15, 5, noise, float(p), zero_noise=True) if zero else self.G)
         else:
             # R6A: the campaign's growth placement (R4V stack/stage_impl.py GrowthModels, R2L's growthv.GrowthV)
-            r2l = _first('/tmp/claude-0/decstudy/R2L_growth/code', 'C:/qcat/data/R2L_growth/code',
+            r2l = _first('@QCAT_ROOT@/data/R2L_growth/code', '@QCAT_ROOT@/data/R2L_growth/code',
                          os.path.expanduser('~/mnt/qcat/data/R2L_growth/code'))
             if r2l not in sys.path:
                 sys.path.insert(0, r2l)

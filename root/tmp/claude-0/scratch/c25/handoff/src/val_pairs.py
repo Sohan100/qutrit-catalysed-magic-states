@@ -72,7 +72,7 @@ def main():
     nnear = int(sys.argv[sys.argv.index('--near') + 1]) if '--near' in sys.argv else 1000000
     nsample = int(sys.argv[sys.argv.index('--far') + 1]) if '--far' in sys.argv else 100000
     t0 = time.time()
-    H = hsim.Handoff(pir, os.environ.get('HANDOFF_CIRC', 'C:/qcat/root/tmp/claude-0/scratch/c25/handoff/circ'), verbose=False)
+    H = hsim.Handoff(pir, os.environ.get('HANDOFF_CIRC', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/circ'), verbose=False)
     cls = H.cls; sec = np.array(H.meta['det_sector']); nd = len(cls)
     tgt = hcodes.target_code(15)
     THZ = np.array(tgt['HZ'], dtype=np.uint8)

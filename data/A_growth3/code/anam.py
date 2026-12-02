@@ -2,7 +2,7 @@
 Z: prod (joint matching), ZT (split + transients, overflow -> prod), ZM (per-class min of the two).
 X (files with WX/WXh/psi): prod (XSplit), XH (JHyb), XM (per-class min of XSplit and JHyb)."""
 import numpy as np, glob, sys, os, argparse
-sys.path.insert(0, next(p for p in ('/tmp/claude-0/scratch/c25/dmc', 'C:/qcat/root/tmp/claude-0/scratch/c25/dmc', os.path.expandvars('$HOME/mnt/qcat/root/tmp/claude-0/scratch/c25/dmc')) if os.path.isdir(p)))
+sys.path.insert(0, next(p for p in ('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc', os.path.expandvars('$HOME/mnt/qcat/root/tmp/claude-0/scratch/c25/dmc')) if os.path.isdir(p)))
 from dmc_lib import Point, fmt
 LN10 = np.log(10.0)
 INF = 1e300
@@ -29,7 +29,7 @@ def wdec(W):
     gap = np.where(lo >= INF / 2, 0.0, np.where(hi >= INF / 2, 999.0, (hi - lo) * 10.0 / LN10))
     return pred, gap
 def fid(psi, a, b):
-    sys.path.insert(0, next(p for p in ('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim', os.path.expandvars('$HOME/mnt/qcat/root/home/claude/work/protosim')) if os.path.isdir(p)))
+    sys.path.insert(0, next(p for p in ('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim', os.path.expandvars('$HOME/mnt/qcat/root/home/claude/work/protosim')) if os.path.isdir(p)))
     from post.decoders import fidelity
     return fidelity(psi, a.astype(np.uint8), b.astype(np.uint8))
 def cands(d):

@@ -33,10 +33,10 @@ def _first(*ps):
 
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROTO = _first('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim')
-G3SRC = _first('/tmp/claude-0/scratch/c25/growth3/src', 'C:/qcat/root/tmp/claude-0/scratch/c25/growth3/src')
-CCODE = _first('/tmp/claude-0/decstudy/C_catrule/code', 'C:/qcat/data/C_catrule/code')
-ACODE = _first('/tmp/claude-0/decstudy/A_growth3/code', 'C:/qcat/data/A_growth3/code')
+PROTO = _first('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim')
+G3SRC = _first('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src')
+CCODE = _first('@QCAT_ROOT@/data/C_catrule/code', '@QCAT_ROOT@/data/C_catrule/code')
+ACODE = _first('@QCAT_ROOT@/data/A_growth3/code', '@QCAT_ROOT@/data/A_growth3/code')
 QREC = 2e-2
 CAP = 1e-2
 for _p in (PROTO, G3SRC, ACODE, CCODE):

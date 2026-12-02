@@ -1,0 +1,7 @@
+locs 0-2500 done, 905s, totals {"rows": 180849, "strict": 137694, "strict_bad": 0, "aborted": 3, "completed": 43152, "catrule": 3192, "lam": 0, "decoded": 39960, "wrong": 0}
+locs 2500-5000 done, 1063s, totals {"rows": 383265, "strict": 316680, "strict_bad": 0, "aborted": 1269, "completed": 65316, "catrule": 19134, "lam": 0, "decoded": 46182, "wrong": 0}
+locs 5000-7500 done, 1254s, totals {"rows": 606762, "strict": 510348, "strict_bad": 0, "aborted": 2955, "completed": 93459, "catrule": 39672, "lam": 36, "decoded": 53751, "wrong": 0}
+locs 7500-10000 done, 1415s, totals {"rows": 829131, "strict": 710031, "strict_bad": 0, "aborted": 4464, "completed": 114636, "catrule": 54720, "lam": 108, "decoded": 59808, "wrong": 0}
+locs 10000-12500 done, 1948s, totals {"rows": 959913, "strict": 798306, "strict_bad": 0, "aborted": 5895, "completed": 155712, "catrule": 69084, "lam": 834, "decoded": 85794, "wrong": 0}
+locs 12500-15000 done, 2126s, totals {"rows": 1173906, "strict": 982260, "strict_bad": 0, "aborted": 7581, "completed": 184065, "catrule": 89832, "lam": 996, "decoded": 93237, "wrong": 0}
+locs 15000-17500 done, 2275s, totals {"rows": 1405563, "strict": 1191231, "strict_bad": 0, "aborted": 9090, "completed": 205242, "catrule": 104880, "lam": 1176, "decoded": 99186, "wrong": 0}

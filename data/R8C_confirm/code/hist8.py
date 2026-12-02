@@ -6,8 +6,8 @@ binned in log10, growth scores in dB, bin width W.
     STACK_GROWTH_D=11 python hist8.py <out.json> <stem glob> ...   (run where the R7D stack7 code is)"""
 import sys, os, json, glob
 import numpy as np
-for p in ('/tmp/claude-0/decstudy/R7D_design/code/stack7', os.path.expanduser('~/mnt/qcat/data/R7D_design/code/stack7'),
-          'C:/qcat/data/R7D_design/code/stack7'):
+for p in ('@QCAT_ROOT@/data/R7D_design/code/stack7', os.path.expanduser('~/mnt/qcat/data/R7D_design/code/stack7'),
+          '@QCAT_ROOT@/data/R7D_design/code/stack7'):
     if os.path.isdir(p):
         sys.path.insert(0, p); break
 import points as P

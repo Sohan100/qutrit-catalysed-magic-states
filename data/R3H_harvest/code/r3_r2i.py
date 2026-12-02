@@ -8,7 +8,7 @@ import json
 import os
 import sys
 
-for d in ('C:/qcat/data/R2I_compact/code', '/tmp/claude-0/decstudy/R2I_compact/code'):
+for d in ('@QCAT_ROOT@/data/R2I_compact/code', '@QCAT_ROOT@/data/R2I_compact/code'):
     if os.path.isdir(d):
         sys.path.insert(0, d)
 import numpy as np

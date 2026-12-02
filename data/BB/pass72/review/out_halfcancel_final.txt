@@ -1,0 +1,8 @@
+qutrit  0: accepted 0 of 40, wrong 0, F = 1/2 in 0
+qutrit  3: accepted 0 of 40, wrong 0, F = 1/2 in 0
+qutrit  6: accepted 0 of 40, wrong 0, F = 1/2 in 0
+qutrit  9: accepted 0 of 40, wrong 0, F = 1/2 in 0
+qutrit 12: accepted 0 of 40, wrong 0, F = 1/2 in 0
+qutrit 15: accepted 0 of 40, wrong 0, F = 1/2 in 0
+qutrit 18: accepted 0 of 40, wrong 0, F = 1/2 in 0
+TOTAL {"sets": 7, "ok": 0, "wrong": 0, "half": 0}

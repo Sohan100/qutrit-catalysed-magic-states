@@ -1,6 +1,6 @@
 """Final laptop tables of agent R2I (worker job).  Waits until no R2I_rx job is queued or running (at most 10 h), then
 builds the config (cfg_laptop2.py), the tables (r2i_table.py), the compact export (r2i_pool.py export) and the pooled
-table together with the cloud groups (r2i_pool.py pool, r2i_bunp.py).  All outputs go to C:/qcat/data/R2I_compact/tab:
+table together with the cloud groups (r2i_pool.py pool, r2i_bunp.py).  All outputs go to @QCAT_ROOT@/data/R2I_compact/tab:
 cfg_final.json, table_final.json/.txt, compact_final.json, pool_final.md (pooled table and paired tests),
 bunp_final.txt (unpaired B1 vs B0 tests), final.log.
     python final_laptop.py
@@ -10,8 +10,8 @@ import subprocess
 import sys
 import time
 
-J = 'C:/qcat/jobs'
-R = 'C:/qcat/data/R2I_compact'
+J = '@QCAT_ROOT@/jobs'
+R = '@QCAT_ROOT@/data/R2I_compact'
 C = R + '/code'
 T = R + '/tab'
 LOG = open(T + '/final.log', 'a')

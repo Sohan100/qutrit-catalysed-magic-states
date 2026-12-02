@@ -11,7 +11,7 @@
 #   python t60c.py <pir> <shots.jsonl[.gz]> <n_total> [rejw] [lam_q] [tag] [kappa] [scale]
 import sys, os, json, gzip, time
 import numpy as np
-for _p in ('C:/qcat/root/home/claude/work/protosim', '/home/claude/work/protosim', '.'):
+for _p in ('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim', '.'):
     if os.path.isdir(_p) and _p not in sys.path:
         sys.path.insert(0, _p)
 from post.soft import SoftAnalyzer

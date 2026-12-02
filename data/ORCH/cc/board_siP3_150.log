@@ -1,0 +1,45 @@
+== assemble3_cc siP3 Tue Oct 20 10:16:07 AM PDT 2026
+chunks: 150
+chunks 150 attempts 30000000 cprep 0 {'pass:C': (13653698, 12406), 'grow:ZM+C': (13653698, 18572)}
+added 383175 failures among added 635 top [53.0, 50.7, 43.9, 43.5, 43.4]
+== SI1000 1e-3 siP3, SF0 capped at 53 dB
+grow:ZM+C N 30000000 Ymax 0.4679 k_all 19207
+  Y@1e-05 0.4275 (k146, P 9.98e-06, P90 1.27e-05, V/out 4687)
+  Y@3e-06 0.3932 (k42, P 2.97e-06, P90 4.37e-06, V/out 5095)
+  Y@1e-06 0.3367 (k12, P 9.41e-07, P90 1.76e-06, V/out 5951)
+  P(Y=0.200) = 1.67e-07 [90% 6.48e-07] (k1 in 6000026 kept)
+  P(Y=0.250) = 4.67e-07 [90% 1.07e-06] (k4 in 7502536 kept)
+  P(Y=0.258) = 4.52e-07 [90% 1.03e-06] (k4 in 7742127 kept)
+  P(Y=0.292) = 7.13e-07 [90% 1.34e-06] (k7 in 8767040 kept)
+  P(Y=0.297) = 7.01e-07 [90% 1.32e-06] (k7 in 8917941 kept)
+  P(Y=0.300) = 6.94e-07 [90% 1.31e-06] (k7 in 9001751 kept)
+  P(Y=0.350) = 1.24e-06 [90% 2.25e-06] (k17 in 10500504 kept)
+  P(Y=0.400) = 3.71e-06 [90% 5.21e-06] (k52 in 12001237 kept)
+  P(Y=0.411) = 5.35e-06 [90% 7.26e-06] (k77 in 12330358 kept)
+  P(Y=0.420) = 7.26e-06 [90% 9.48e-06] (k105 in 12600396 kept)
+  vs s7fg at Y 0.297 (5 in 178k): ours k7 in 8917941, one-sided conditional binomial p = 2.03e-06
+ours: chunks 1, attempts 30M, f_cprep 0.0000, Ymax 0.4679, k_all 19207, min P 3.41e-19 at Y 0.0586 (k0)
+   Y@1e-05  0.4275 (k146 of 12823547, P 9.98e-06, P90 1.3e-05, V/out 4687) restart 0.4275 (V/out 4687)
+   Y@3e-06  0.3932 (k42 of 11797250, P 2.97e-06, P90 4.4e-06, V/out 5095) restart 0.3932 (V/out 5095)
+   Y@1e-06  0.3367 (k12 of 10100896, P 9.41e-07, P90 1.8e-06, V/out 5951) restart 0.3367 (V/out 5951)
+== pooled with @QCAT_ROOT@/data/R12R_rtcorr/data/histSF0cap53_P_1e3.json
+grow:ZM+C N 35000000 Ymax 0.4679 k_all 22349
+  Y@1e-05 0.4286 (k171, P 1.00e-05, P90 1.26e-05, V/out 4674)
+  Y@3e-06 0.3920 (k49, P 2.97e-06, P90 4.32e-06, V/out 5111)
+  Y@1e-06 0.3441 (k15, P 9.76e-07, P90 1.77e-06, V/out 5823)
+  P(Y=0.200) = 1.43e-07 [90% 5.56e-07] (k1 in 7000251 kept)
+  P(Y=0.250) = 4.00e-07 [90% 9.13e-07] (k4 in 8753269 kept)
+  P(Y=0.258) = 3.87e-07 [90% 8.85e-07] (k4 in 9032650 kept)
+  P(Y=0.292) = 6.11e-07 [90% 1.15e-06] (k7 in 10227827 kept)
+  P(Y=0.297) = 6.01e-07 [90% 1.13e-06] (k7 in 10404558 kept)
+  P(Y=0.300) = 5.95e-07 [90% 1.12e-06] (k7 in 10501759 kept)
+  P(Y=0.350) = 1.20e-06 [90% 2.11e-06] (k19 in 12251811 kept)
+  P(Y=0.400) = 3.66e-06 [90% 5.09e-06] (k60 in 14000864 kept)
+  P(Y=0.411) = 5.13e-06 [90% 6.89e-06] (k86 in 14387138 kept)
+  P(Y=0.420) = 7.01e-06 [90% 9.06e-06] (k118 in 14700656 kept)
+  vs s7fg at Y 0.297 (5 in 178k): ours k7 in 10404558, one-sided conditional binomial p = 9.66e-07
+ours: chunks 2, attempts 35M, f_cprep 0.0000, Ymax 0.4679, k_all 22349, min P 3.43e-19 at Y 0.0586 (k0)
+   Y@1e-05  0.4286 (k171 of 15002686, P 1.00e-05, P90 1.3e-05, V/out 4674) restart 0.4286 (V/out 4674)
+   Y@3e-06  0.3920 (k49 of 13719277, P 2.97e-06, P90 4.3e-06, V/out 5111) restart 0.3920 (V/out 5111)
+   Y@1e-06  0.3441 (k15 of 12043218, P 9.76e-07, P90 1.8e-06, V/out 5823) restart 0.3441 (V/out 5823)
+BOARD DONE Tue Oct 20 10:20:51 AM PDT 2026

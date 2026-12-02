@@ -4,7 +4,7 @@ pass:prod (t60t accepted), pass:C (recovered), pass:D (r2iD), grow:prod and grow
     python census_check.py <tag> <noise>"""
 import sys, os, json, glob
 import numpy as np
-for p in ('/tmp/claude-0/decstudy/R2I_compact/code', 'C:/qcat/data/R2I_compact/code'):
+for p in ('@QCAT_ROOT@/data/R2I_compact/code', '@QCAT_ROOT@/data/R2I_compact/code'):
     if os.path.isdir(p):
         sys.path.insert(0, p)
 import r2i_table as T

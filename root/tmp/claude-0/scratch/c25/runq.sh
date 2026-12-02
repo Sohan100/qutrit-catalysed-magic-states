@@ -7,6 +7,6 @@ while true; do
   [ -z "$line" ] && { sleep 60; line=$(sed -n "$((i+1))p" $Q); [ -z "$line" ] && break; }
   i=$((i+1))
   [[ "$line" =~ ^# ]] && continue
-  nice -n 19 bash C:/qcat/root/tmp/claude-0/scratch/c25/runjob.sh $line
+  nice -n 19 bash @QCAT_ROOT@/root/tmp/claude-0/scratch/c25/runjob.sh $line
 done
 echo "QUEUE $Q DONE $(date +%H:%M:%S)"

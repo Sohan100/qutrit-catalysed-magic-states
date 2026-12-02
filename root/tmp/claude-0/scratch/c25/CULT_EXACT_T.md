@@ -6,7 +6,7 @@ gap, and the exact output fidelity with the ideal T state.
 
 ## Circuits
 ```
-import sys; sys.path.insert(0, 'C:/qcat/root/tmp/claude-0/scratch/gsj/magic-state-cultivation/src')
+import sys; sys.path.insert(0, '@QCAT_ROOT@/root/tmp/claude-0/scratch/gsj/magic-state-cultivation/src')
 import cultiv, gen
 c = cultiv.make_end2end_cultivation_circuit(dcolor=d1, dsurface=15, basis='Y', r_growing=d1, r_end=5,
                                              inject_style='unitary')
@@ -118,6 +118,6 @@ are rejected with certainty.
 
 ## Production (deliver scripts, do not run them at scale)
 Points: d1 in {3, 5}, noise in {uniform, SI1000}, p in {5e-4, 1e-3, 2e-3, 3e-3}. Output per chunk, as npz in
-C:/qcat/root/tmp/claude-0/scratch/c25/cult_exact/<noise>_d<d1>_p<p>_s<seed>.npz with n_total (attempts), and for accepted shots
+@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/cult_exact/<noise>_d<d1>_p<p>_s<seed>.npz with n_total (attempts), and for accepted shots
 gap (dB), F, n_tau (size of tau), exact (bool, shot went through the exact simulator). Report the speed per core and
 how many shots per point the 2-core machine can afford in about 6 hours per point at p = 1e-3.

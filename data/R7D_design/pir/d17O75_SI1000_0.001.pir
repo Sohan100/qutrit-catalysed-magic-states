@@ -465,7 +465,7 @@ QDEP1 0.0001 69
 TDEP1 0.0001 10 12 13 15
 QDEP1 0.0001 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 70 71 72 73 74
 TDEP1 0.0001 0 1 2 3 4 5 6 7 8 9 11 14 16
-RTDEC LUT3 0 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r76 L1 1 r78 L1 1 r81 L1 1 r83
+RTDEC LUT3 0 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r76 L1 1 r78 L1 1 r81 L1 1 r83
 TICK  # 25 (orig 12 pre)
 H 70 71
 QDEP1 0.0001 70 71

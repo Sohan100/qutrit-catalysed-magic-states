@@ -23,7 +23,7 @@ Spec: `../protosim_spec.md` Sec. 1, 2, 4.3, 4.6, 4.7, 7. Codes: `../codes/README
 ## API
 
 ```python
-import sys; sys.path.insert(0, 'C:/qcat/root/home/claude/work/protosim'); sys.path.insert(0, 'C:/qcat/root/home/claude/work/protosim/gadgets')
+import sys; sys.path.insert(0, '@QCAT_ROOT@/root/home/claude/work/protosim'); sys.path.insert(0, '@QCAT_ROOT@/root/home/claude/work/protosim/gadgets')
 from core.ir import Circuit, NoiseModel
 from catalyst import Catalyst
 

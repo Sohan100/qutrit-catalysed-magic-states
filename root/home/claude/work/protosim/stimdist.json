@@ -1,0 +1,114 @@
+{
+ "X": {
+  "distance": 3,
+  "errors": [
+   {
+    "tick": 11,
+    "gate": "DEPOLARIZE2",
+    "targets": [
+     "stim.GateTarget(3)",
+     "stim.GateTarget(50)"
+    ],
+    "paulis": [
+     "stim.target_x(3)"
+    ]
+   },
+   {
+    "tick": 18,
+    "gate": "DEPOLARIZE2",
+    "targets": [
+     "stim.GateTarget(3)",
+     "stim.GateTarget(97)"
+    ],
+    "paulis": [
+     "stim.target_x(3)"
+    ]
+   },
+   {
+    "tick": 89,
+    "gate": "X_ERROR",
+    "targets": [
+     "stim.GateTarget(110)"
+    ],
+    "paulis": [
+     "stim.target_x(110)"
+    ]
+   }
+  ]
+ },
+ "Z": {
+  "distance": 7,
+  "errors": [
+   {
+    "tick": 1,
+    "gate": "Z_ERROR",
+    "targets": [
+     "stim.GateTarget(7)"
+    ],
+    "paulis": [
+     "stim.target_z(7)"
+    ]
+   },
+   {
+    "tick": 1,
+    "gate": "Z_ERROR",
+    "targets": [
+     "stim.GateTarget(0)"
+    ],
+    "paulis": [
+     "stim.target_z(0)"
+    ]
+   },
+   {
+    "tick": 1,
+    "gate": "Z_ERROR",
+    "targets": [
+     "stim.GateTarget(14)"
+    ],
+    "paulis": [
+     "stim.target_z(14)"
+    ]
+   },
+   {
+    "tick": 1,
+    "gate": "Z_ERROR",
+    "targets": [
+     "stim.GateTarget(21)"
+    ],
+    "paulis": [
+     "stim.target_z(21)"
+    ]
+   },
+   {
+    "tick": 1,
+    "gate": "Z_ERROR",
+    "targets": [
+     "stim.GateTarget(28)"
+    ],
+    "paulis": [
+     "stim.target_z(28)"
+    ]
+   },
+   {
+    "tick": 1,
+    "gate": "Z_ERROR",
+    "targets": [
+     "stim.GateTarget(35)"
+    ],
+    "paulis": [
+     "stim.target_z(35)"
+    ]
+   },
+   {
+    "tick": 3,
+    "gate": "Z_ERROR",
+    "targets": [
+     "stim.GateTarget(42)"
+    ],
+    "paulis": [
+     "stim.target_z(42)"
+    ]
+   }
+  ]
+ }
+}

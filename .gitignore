@@ -1,8 +1,30 @@
-# This folder is the live qcat tree: code, about 80 GB of outputs, venvs and job queues. Git tracks only the code,
-# which tools/track_code.py adds file by file (rules in tools/qcat_files.py), so everything else stays out of sight.
-/*
-!/.gitignore
-!/.gitattributes
-!/tools/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+venv/
+venv*/
+*.egg-info/
+.pytest_cache/
+
+# Builds: scripts/install.sh rebuilds the engines and the third-party decoders
+bin/
+**/engine/protosim
+**/engine/protosim_v9
+**/engine/protosim_r12
+*.so
+*.o
+*.exe
+
+# Run outputs and job queues live in the run tree that install.sh makes, not here
+out/
+jobs/
+*.npz
+*.npy
+*.pkl
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

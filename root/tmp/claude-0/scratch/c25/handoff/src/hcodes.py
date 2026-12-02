@@ -8,12 +8,12 @@ Target: 15 x 15 rotated surface code (gadgets.outer.surface_code(15)), Zbar = Z 
 import json, os, sys
 import numpy as np
 import stim
-PROTOSIM = 'C:/qcat/root/home/claude/work/protosim'
+PROTOSIM = '@QCAT_ROOT@/root/home/claude/work/protosim'
 if PROTOSIM not in sys.path:
     sys.path.insert(0, PROTOSIM)
 from gadgets import outer as O  # noqa: E402
 
-BB42_JSON = 'C:/qcat/root/home/claude/work/bb42_data.json'
+BB42_JSON = '@QCAT_ROOT@/root/home/claude/work/bb42_data.json'
 
 
 def source_code(pir_path):

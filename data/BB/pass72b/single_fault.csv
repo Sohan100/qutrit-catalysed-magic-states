@@ -1,0 +1,3 @@
+noise,p,draws_per_fault,faults,shots,accepted_shots,rejected_post_selected,rejected_tl2s,rejected_final_syndrome,rejected_lambda,accepted_and_wrong_shots,faults_wrong,B,exp_minus_Bp
+SD6,0.001,3,96238,288714,142728,13896,126018,2934,3138,0,0,1703.5,0.1820
+SI1000,0.001,3,159333,477999,283023,19980,166074,4176,4746,0,0,1911.3,0.1479

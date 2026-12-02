@@ -41,7 +41,7 @@ import sys
 
 import numpy as np
 
-HERE = '/home/claude/work/protosim/gadgets'   # R10A copy: imports resolve in the protosim tree
+HERE = '@QCAT_ROOT@/root/home/claude/work/protosim/gadgets'   # R10A copy: imports resolve in the protosim tree
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 sys.path.insert(0, os.path.join(ROOT, 'codes'))
 sys.path.insert(0, HERE)

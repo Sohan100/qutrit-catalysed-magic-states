@@ -1,0 +1,25 @@
+{
+ "family": "siP",
+ "p": "0.01",
+ "phase": "done",
+ "seeds": [
+  140176,
+  140177,
+  140178,
+  140179,
+  140180
+ ],
+ "q0": "0.00014",
+ "q0_score": {
+  "Y": 0.0,
+  "k": 0,
+  "n": 0,
+  "P": null,
+  "P90": null,
+  "nt": 200000,
+  "Ymax": 0.000105
+ },
+ "pick": "0.00014",
+ "decided": false,
+ "archive": "@QCAT_ARCHIVE@/sw_train/siP_0.01.tar.zst"
+}

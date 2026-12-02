@@ -1,6 +1,6 @@
 """Evaluate BB interleaved schedules: determinism and circuit distance of a d-round memory in stim (SD6)."""
 import sys, os, time, json
-sys.path.insert(0, 'C:/qcat/root/home/claude/work/protosim')
+sys.path.insert(0, '@QCAT_ROOT@/root/home/claude/work/protosim')
 import numpy as np
 import stim
 from gadgets import outer

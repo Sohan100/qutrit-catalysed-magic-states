@@ -1,0 +1,12 @@
+lightest X_L weight 6 number of supports 42
+g_X = 5 -> stuck-control class t = 2 + d_X - g_X = 3
+largest overlaps: [(5, (1, 5, 29), 'o_d29', [0, 2, 3, 4, 10, 12, 14]), (5, (1, 5, 10), 'o_d10', [0, 2, 3, 4, 10, 12, 14]), (5, (1, 5, 9), 'o_d9', [0, 2, 3, 4, 10, 12, 14]), (5, (1, 4, 10), 'o_d10', [0, 2, 3, 4, 10, 12, 14]), (5, (1, 4, 9), 'o_d9', [0, 2, 3, 4, 10, 12, 14]), (5, (1, 3, 9), 'o_d9', [0, 2, 3, 4, 10, 12, 14])]
+control p11_c2 (qubit 167), gate 1 layer 5, group [1, 6, 9, 11, 13, 15], overlap 4; X at tick 216 (QDEP2), flag measurement tick [259]
+   stuck copy                   {"shots": 800, "rows": 800, "ps": 0, "catrule": 0, "lam": 0, "ok": 800, "wrong": 0, "F_of_wrong": []}
+   stuck copy + flag silenced   {"shots": 800, "rows": 0, "ps": 0, "catrule": 0, "lam": 0, "ok": 0}
+control p11_c1 (qubit 166), gate 1 layer 5, group [5, 7, 8, 16, 17, 18], overlap 4; X at tick 214 (QDEP2), flag measurement tick [259]
+   stuck copy                   {"shots": 800, "rows": 800, "ps": 0, "catrule": 0, "lam": 0, "ok": 800, "wrong": 0, "F_of_wrong": []}
+   stuck copy + flag silenced   {"shots": 800, "rows": 0, "ps": 0, "catrule": 0, "lam": 0, "ok": 0}
+control p10_c2 (qubit 165), gate 1 layer 5, group [1, 6, 9, 11, 13, 15], overlap 4; X at tick 216 (QDEP2), flag measurement tick [245]
+   stuck copy                   {"shots": 800, "rows": 800, "ps": 0, "catrule": 0, "lam": 0, "ok": 800, "wrong": 0, "F_of_wrong": []}
+   stuck copy + flag silenced   {"shots": 800, "rows": 0, "ps": 0, "catrule": 0, "lam": 0, "ok": 0}

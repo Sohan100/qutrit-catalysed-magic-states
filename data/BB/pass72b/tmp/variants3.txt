@@ -1,0 +1,16 @@
+P5a|{"cat_pattern": [0, 1, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "cat_prep_soft": true, "colz_slack": 3}|SD6@0.001
+P5b|{"cat_pattern": [0, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "cat_prep_soft": true, "colz_slack": 3}|SD6@0.001
+P5c|{"cat_pattern": [0, 1, 2, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "cat_prep_soft": true, "colz_slack": 3}|SD6@0.001
+P4a|{"cat_pattern": [0, 2, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "cat_prep_soft": true, "colz_slack": 3}|SD6@0.001
+P4d|{"cat_pattern": [0, 1, 3, 4], "cat_end": "none", "cat_prep_cycles": 1, "cat_prep_soft": true, "colz_slack": 3}|SD6@0.001
+P6|{"cat_pattern": [0, 1, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "cat_prep_soft": true, "colz_slack": 3}|SD6@0.001
+P5a_si|{"cat_pattern": [0, 1, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3}|SI1000@0.001
+P5b_si|{"cat_pattern": [0, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3}|SI1000@0.001
+P5c_si|{"cat_pattern": [0, 1, 2, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3}|SI1000@0.001
+P4a_si|{"cat_pattern": [0, 2, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3}|SI1000@0.001
+P4d_si|{"cat_pattern": [0, 1, 3, 4], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3}|SI1000@0.001
+P6_si|{"cat_pattern": [0, 1, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3}|SI1000@0.001
+P6_np3_si|{"cat_pattern": [0, 1, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 3, "copy_reset": "late", "colz_slack": 3}|SI1000@0.001
+P5a_nocolz|{"cat_pattern": [0, 1, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "cat_prep_soft": true, "colz": false}|SD6@0.001
+P5a_nocolz_si|{"cat_pattern": [0, 1, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz": false}|SI1000@0.001
+P6_nocolz|{"cat_pattern": [0, 1, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "cat_prep_soft": true, "colz": false}|SD6@0.001

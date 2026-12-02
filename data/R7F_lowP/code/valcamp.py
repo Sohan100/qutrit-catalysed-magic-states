@@ -3,15 +3,15 @@
 #   python3 valcamp.py <list.json> <out.json>
 import sys, json, os, subprocess
 import numpy as np
-sys.path.insert(0, '/tmp/claude-0/decstudy/R7F_lowP/code'); sys.path.insert(0, '/home/claude/work/protosim')
+sys.path.insert(0, '@QCAT_ROOT@/data/R7F_lowP/code'); sys.path.insert(0, '@QCAT_ROOT@/root/home/claude/work/protosim')
 from fam import Families, locmap
 from post.soft import SoftAnalyzer
-R = '/tmp/claude-0/decstudy/R7F_lowP'
-E = '/home/claude/work/protosim/engine/protosim_v9'
-PIR = {'dev18j_SI1000_0.001': '/tmp/claude-0/decstudy/R2M_deep/pir/dev18jrx_SI1000_0.001.pir',
-       'dev22j_SD6_0.001': '/tmp/claude-0/decstudy/R2M_deep/pir/dev22jrx_SD6_0.001.pir',
-       'dev17l_SI1000_0.001': '/tmp/claude-0/decstudy/R2I_compact/pir/dev17lrx_SI1000_0.001.pir',
-       'dev22q_SD6_0.001': '/tmp/claude-0/decstudy/R2I_compact/pir/dev22qrx_SD6_0.001.pir'}
+R = '@QCAT_ROOT@/data/R7F_lowP'
+E = '@QCAT_ROOT@/root/home/claude/work/protosim/engine/protosim_v9'
+PIR = {'dev18j_SI1000_0.001': '@QCAT_ROOT@/data/R2M_deep/pir/dev18jrx_SI1000_0.001.pir',
+       'dev22j_SD6_0.001': '@QCAT_ROOT@/data/R2M_deep/pir/dev22jrx_SD6_0.001.pir',
+       'dev17l_SI1000_0.001': '@QCAT_ROOT@/data/R2I_compact/pir/dev17lrx_SI1000_0.001.pir',
+       'dev22q_SD6_0.001': '@QCAT_ROOT@/data/R2I_compact/pir/dev22qrx_SD6_0.001.pir'}
 for d, b in (('dev18j_SI1000', 'dev18jrx_SI1000'), ('dev22j_SD6', 'dev22jrx_SD6'), ('dev17l_SI1000', 'dev17lrx_SI1000'), ('dev22q_SD6', 'dev22qrx_SD6')):
     PIR[d + '_0.0005'] = R + '/pir5/%s_0.0005.pir' % b
 lst = json.load(open(sys.argv[1])); outp = sys.argv[2]

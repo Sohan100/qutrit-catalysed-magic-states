@@ -1,0 +1,27 @@
+== hist_hoR2_PCL.json
+ours: chunks 1, attempts 6M, f_cprep 0.0454, Ymax 0.7005, k_all 994, min P 3.50e-19 at Y 0.4086 (k0)
+   Y@1e-05  0.6721 (k51 of 4032705, P 9.92e-06, P90 1.5e-05, V/out 3086) restart 0.7041 (V/out 3100)
+   Y@3e-06  0.6665 (k14 of 3998912, P 2.94e-06, P90 5.0e-06, V/out 3112) restart 0.6982 (V/out 3126)
+   Y@1e-06  0.6572 (k4 of 3943447, P 7.61e-07, P90 2.0e-06, V/out 3156) restart 0.6885 (V/out 3170)
+cult d1=3: files 48, attempts 82.7M, Ymax 0.7336, k_all 36911, EV 5247, min P 4.65e-07 at Y 0.4943 (k33)
+   Y@1e-05  0.7126 (k633 of 58935154, P 8.35e-06, P90 1.1e-05, V/out 7364) folded 0.7860
+   Y@3e-06  0.6752 (k206 of 55846398, P 2.97e-06, P90 4.0e-06, V/out 7771) folded 0.7448
+   Y@1e-06  0.6424 (k68 of 53133720, P 8.28e-07, P90 1.5e-06, V/out 8168) folded 0.7086
+   at Y 0.4943: ours P 4.32e-19 (k0 of 2966213, P90 7.8e-07) | cult P 4.65e-07 (k33 of 40882759, P90 1.0e-06) | p(ours<=) 0.0991
+   at Y 0.6424: ours P 6.49e-07 (k3 of 3854435, P90 1.7e-06) | cult P 8.28e-07 (k68 of 53131111, P90 1.5e-06) | p(ours<=) 0.284
+   at Y 0.6539: ours P 6.37e-07 (k3 of 3923615, P90 1.7e-06) | cult P 2.09e-06 (k141 of 54132792, P90 2.9e-06) | p(ours<=) 0.0106
+   at Y 0.6561: ours P 7.62e-07 (k4 of 3936642, P90 2.0e-06) | cult P 2.14e-06 (k147 of 54341365, P90 3.0e-06) | p(ours<=) 0.0222
+added 113758 failures among added 79 top [28.3, 25.8, 24.5, 23.0, 22.8]
+== hist_hoR2_PCL_SF0c53.json
+ours: chunks 1, attempts 6M, f_cprep 0.0454, Ymax 0.7195, k_all 1073, min P 3.50e-19 at Y 0.4086 (k0)
+   Y@1e-05  0.6909 (k52 of 4145458, P 9.89e-06, P90 1.5e-05, V/out 3036) restart 0.7238 (V/out 3049)
+   Y@3e-06  0.6853 (k14 of 4111676, P 2.86e-06, P90 4.9e-06, V/out 3060) restart 0.7179 (V/out 3074)
+   Y@1e-06  0.6784 (k5 of 4070602, P 9.83e-07, P90 2.3e-06, V/out 3091) restart 0.7107 (V/out 3105)
+cult d1=3: files 48, attempts 82.7M, Ymax 0.7336, k_all 36911, EV 5247, min P 4.65e-07 at Y 0.4943 (k33)
+   Y@1e-05  0.7126 (k633 of 58935154, P 8.35e-06, P90 1.1e-05, V/out 7364) folded 0.7860
+   Y@3e-06  0.6752 (k206 of 55846398, P 2.97e-06, P90 4.0e-06, V/out 7771) folded 0.7448
+   Y@1e-06  0.6424 (k68 of 53133720, P 8.28e-07, P90 1.5e-06, V/out 8168) folded 0.7086
+   at Y 0.4943: ours P 4.32e-19 (k0 of 2966213, P90 7.8e-07) | cult P 4.65e-07 (k33 of 40882759, P90 1.0e-06) | p(ours<=) 0.0991
+   at Y 0.6424: ours P 6.49e-07 (k3 of 3854435, P90 1.7e-06) | cult P 8.28e-07 (k68 of 53131111, P90 1.5e-06) | p(ours<=) 0.284
+   at Y 0.6539: ours P 6.26e-07 (k3 of 3992773, P90 1.7e-06) | cult P 2.09e-06 (k141 of 54132792, P90 2.9e-06) | p(ours<=) 0.00933
+   at Y 0.6561: ours P 6.26e-07 (k3 of 3992773, P90 1.7e-06) | cult P 2.14e-06 (k147 of 54341365, P90 3.0e-06) | p(ours<=) 0.007

@@ -1,6 +1,6 @@
 # count shots that pass every check except lambda (zero final X syndrome, TL2, no PS detector) in a filtered shots file
 import sys, json, numpy as np
-sys.path.insert(0, 'C:/qcat/root/home/claude/work/protosim')
+sys.path.insert(0, '@QCAT_ROOT@/root/home/claude/work/protosim')
 from post.soft import SoftAnalyzer
 pir, shots = sys.argv[1], sys.argv[2]
 A = SoftAnalyzer(pir, policy='tl2s', rejw='layers', xdec='match', tref='g1', lam_soft=1e-6)

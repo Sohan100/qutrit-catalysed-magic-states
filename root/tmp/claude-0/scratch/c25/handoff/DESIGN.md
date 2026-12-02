@@ -1,6 +1,6 @@
 # Fault tolerant hand-off of sets 1 and 2 into a 15 x 15 surface code, agent G12
 
-The code lives in `C:/qcat/root/tmp/claude-0/scratch/c25/handoff/src`, the circuits in `circ/`, the validation logs in
+The code lives in `@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/src`, the circuits in `circ/`, the validation logs in
 `validate/` and the outputs `<design>.<noise>.<p>.s<seed>.npz` in this folder. The outputs of the first decoder stay in
 `old_decoder/` for the record.
 
@@ -411,9 +411,9 @@ rules.
 
 Queue and runner, one job per line, idempotent, run at nice 19:
 
-    nice -n 19 bash C:/qcat/root/tmp/claude-0/scratch/c25/handoff/drivers/handoff_runq.sh C:/qcat/root/tmp/claude-0/scratch/c25/handoff/drivers/handoff_queue.txt
-    bash C:/qcat/root/tmp/claude-0/scratch/c25/handoff/drivers/handoff_job.sh set2 s2k SI1000 0.0005 7102
-    bash C:/qcat/root/tmp/claude-0/scratch/c25/handoff/drivers/handoff_job.sh set1 set1_baseline SI1000 0.0001 9105 4000000
+    nice -n 19 bash @QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/drivers/handoff_runq.sh @QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/drivers/handoff_queue.txt
+    bash @QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/drivers/handoff_job.sh set2 s2k SI1000 0.0005 7102
+    bash @QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/drivers/handoff_job.sh set1 set1_baseline SI1000 0.0001 9105 4000000
 
 The queue holds the 24 decoded set-2 chunks of s2/prod and the six set-1 runs of $4\times10^6$ shots at
 $p = 10^{-5}$, $10^{-4}$ and $3\times10^{-4}$. A set-1 job pipes the engine through src/set1_filter.py, which keeps

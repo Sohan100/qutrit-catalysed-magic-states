@@ -1,0 +1,16 @@
+{
+ "family": "siR2",
+ "p": "0.0005",
+ "phase": "done",
+ "seeds": [
+  140006,
+  140007,
+  140008,
+  140009,
+  140010
+ ],
+ "q0": "7e-06",
+ "pick": "7e-06",
+ "decided": false,
+ "archive": "@QCAT_ARCHIVE@/sw_train/siR2_0.0005.tar.zst"
+}

@@ -2,10 +2,10 @@
 counted failures with the 90% Poisson limits of dmc_lib, plus the paired change on the same pass shots.
     python3 cmp_ho.py --base 'A/*.cand.npz' --var 'out/*.center.r0.npz' [--name center]"""
 import numpy as np, glob, sys, os, argparse, json, re
-for _p in ('/tmp/claude-0/decstudy/A_growth3/code', 'C:/qcat/data/A_growth3/code'):
+for _p in ('@QCAT_ROOT@/data/A_growth3/code', '@QCAT_ROOT@/data/A_growth3/code'):
     if os.path.isdir(_p):
         sys.path.insert(0, _p)
-for _p in ('/tmp/claude-0/scratch/c25/dmc', 'C:/qcat/root/tmp/claude-0/scratch/c25/dmc'):
+for _p in ('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc'):
     if os.path.isdir(_p):
         sys.path.insert(0, _p)
 from dmc_lib import Point

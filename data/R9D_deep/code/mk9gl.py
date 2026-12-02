@@ -1,5 +1,5 @@
 """Agent R9D2_deep, laptop sandbox: rebuild a design from the knobs in its protocol.json with a chosen resonator rule
-(build9l = build9 with sandbox paths), then rewrite the sandbox prefix to C:/qcat as mk9l.py does.
+(build9l = build9 with sandbox paths), then rewrite the sandbox prefix to @QCAT_ROOT@ as mk9l.py does.
     python3 mk9gl.py <protocol.json> <noise> <p> <out name> <module|global>"""
 import sys, json, os, glob
 H = os.path.expanduser('~/mnt/qcat')
@@ -18,7 +18,7 @@ os.chdir(cwd)
 w = meta['written']
 for f in glob.glob(out[:-4] + '.*.json') + [out]:
     s = open(f).read()
-    s2 = s.replace(H + '/root/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim').replace(H, 'C:/qcat')
+    s2 = s.replace(H + '/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim').replace(H, '@QCAT_ROOT@')
     if s2 != s:
         open(f, 'w').write(s2)
 print(name, noise, p, res, 'ticks', w['ntick'], 'nloc', w['nloc'], 'peak', w['peak_qubits'], w['peak_qutrits'])

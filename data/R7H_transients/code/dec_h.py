@@ -8,8 +8,8 @@
 #   line (index into the jsonl), s (engine shot id), ok (tl2s acceptance), and for the ok rows: est, F, gX, gZ, pwX, pwZ
 import sys, json, time, os
 import numpy as np
-PROTOSIM = os.environ.get('PROTOSIM_ROOT', '/home/claude/work/protosim')
-for cand in (PROTOSIM, 'C:/qcat/root/home/claude/work/protosim'):
+PROTOSIM = os.environ.get('PROTOSIM_ROOT', '@QCAT_ROOT@/root/home/claude/work/protosim')
+for cand in (PROTOSIM, '@QCAT_ROOT@/root/home/claude/work/protosim'):
     if os.path.isdir(cand):
         sys.path.insert(0, cand); break
 from post.soft import SoftAnalyzer

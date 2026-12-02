@@ -3,7 +3,7 @@
     python3 summarize.py <design> <noise> <p> [rule ...]        design: s2k | s2qj | set1_baseline
     python3 summarize.py --all [out.json]                       every point with hand-off chunks, both rules
 
-Collects C:/qcat/root/tmp/claude-0/scratch/c25/handoff/<design>.<noise>.<p>.s<seed>.npz and builds dmc_lib.Point objects with
+Collects @QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/<design>.<noise>.<p>.s<seed>.npz and builds dmc_lib.Point objects with
 est = <rule>_est (pass score + target score), bad = 1 - F and N_total = the sum of the chunks' pass attempts.  It
 prints the all-accepted point (the loosest cut), the points at yields 10% and 1% where the protocol reaches them, the
 pass alone on the same chunks ('pass'), the hand-off rejection by component and the volume per accepted output:
@@ -13,11 +13,11 @@ included for 2a, c25/prod set1.<noise>.<p>.s<seed>.vol.json for set 1) and the h
 rejecting event."""
 import glob, json, os, re, sys
 import numpy as np
-sys.path.insert(0, 'C:/qcat/root/tmp/claude-0/scratch/c25/dmc')
+sys.path.insert(0, '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc')
 from dmc_lib import Point, fmt
 
-OUT = os.environ.get('HANDOFF_OUT', 'C:/qcat/root/tmp/claude-0/scratch/c25/handoff')
-S = 'C:/qcat/root/tmp/claude-0/scratch'
+OUT = os.environ.get('HANDOFF_OUT', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff')
+S = '@QCAT_ROOT@/root/tmp/claude-0/scratch'
 
 
 def pass_ev(design, noise, p, seed):

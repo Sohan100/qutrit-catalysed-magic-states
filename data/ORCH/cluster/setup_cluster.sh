@@ -7,7 +7,7 @@ BASE=$(pwd)
 PY=${PY:-python3}
 echo "== qcat setup in $BASE with $($PY --version 2>&1)"
 
-echo "== rewrite the laptop paths (C:/qcat) to $BASE"
+echo "== rewrite the laptop paths (@QCAT_ROOT@) to $BASE"
 $PY - "$BASE" <<'EOF'
 import os, sys
 base = sys.argv[1]
@@ -23,8 +23,8 @@ for top in ('root', 'data'):
                 s = open(p, encoding='utf-8').read()
             except Exception:
                 continue
-            if 'C:/qcat' in s:
-                open(p, 'w', encoding='utf-8', newline='\n').write(s.replace('C:/qcat', base))
+            if '@QCAT_ROOT@' in s:
+                open(p, 'w', encoding='utf-8', newline='\n').write(s.replace('@QCAT_ROOT@', base))
                 n += 1
 print('rewrote', n, 'files')
 EOF

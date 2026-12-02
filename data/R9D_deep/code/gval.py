@@ -8,7 +8,7 @@
 import sys
 import numpy as np
 from scipy.stats import chi2
-sys.path.insert(0, '/home/claude/work/protosim')
+sys.path.insert(0, '@QCAT_ROOT@/root/home/claude/work/protosim')
 from post.decoders import OMEGA2, fidelity
 lo90 = lambda k: 0.5 * chi2.ppf(0.05, 2 * k) if k else 0.0
 hi90 = lambda k: 0.5 * chi2.ppf(0.95, 2 * (k + 1))

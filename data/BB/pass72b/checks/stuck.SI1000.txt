@@ -1,0 +1,99 @@
+PIR ../pir/p72b_SI1000_0.001.pir test stuck shots 20000 seed 220026 score wrong
+lightest X_L weight 5, 21 representatives, g_X = 2, 2 + d_X - g_X = 5
+group 0 [1, 7, 12] (overlap 2 with X_L on (np.int64(0), np.int64(1), np.int64(4), np.int64(7), np.int64(8))), layer gate 0 r 0, control o_d7, stick tick 35, unstick tick 41, completion on [np.int64(0), np.int64(4), np.int64(8)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19975, "lam": 0, "ok": 25, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 0 [1, 7, 12] (overlap 2 with X_L on (np.int64(0), np.int64(1), np.int64(4), np.int64(7), np.int64(8))), layer gate 0 r 5, control o_d29, stick tick 92, unstick tick 98, completion on [np.int64(0), np.int64(4), np.int64(8)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19973, "lam": 0, "ok": 27, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 0 [1, 7, 12] (overlap 2 with X_L on (np.int64(0), np.int64(1), np.int64(4), np.int64(7), np.int64(8))), layer gate 1 r 0, control o_d7, stick tick 121, unstick tick 127, completion on [np.int64(0), np.int64(4), np.int64(8)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19978, "lam": 0, "ok": 22, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 0 [1, 7, 12] (overlap 2 with X_L on (np.int64(0), np.int64(1), np.int64(4), np.int64(7), np.int64(8))), layer gate 1 r 5, control o_d29, stick tick 180, unstick tick 186, completion on [np.int64(0), np.int64(4), np.int64(8)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19296, "lam": 0, "ok": 704, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 0 [1, 7, 12] (overlap 2 with X_L on (np.int64(0), np.int64(1), np.int64(7), np.int64(8), np.int64(9))), layer gate 0 r 0, control o_d7, stick tick 35, unstick tick 41, completion on [np.int64(0), np.int64(8), np.int64(9)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19975, "lam": 0, "ok": 25, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 0 [1, 7, 12] (overlap 2 with X_L on (np.int64(0), np.int64(1), np.int64(7), np.int64(8), np.int64(9))), layer gate 0 r 5, control o_d29, stick tick 92, unstick tick 98, completion on [np.int64(0), np.int64(8), np.int64(9)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19973, "lam": 0, "ok": 27, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 0 [1, 7, 12] (overlap 2 with X_L on (np.int64(0), np.int64(1), np.int64(7), np.int64(8), np.int64(9))), layer gate 1 r 0, control o_d7, stick tick 121, unstick tick 127, completion on [np.int64(0), np.int64(8), np.int64(9)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19978, "lam": 0, "ok": 22, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 0 [1, 7, 12] (overlap 2 with X_L on (np.int64(0), np.int64(1), np.int64(7), np.int64(8), np.int64(9))), layer gate 1 r 5, control o_d29, stick tick 180, unstick tick 186, completion on [np.int64(0), np.int64(8), np.int64(9)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19296, "lam": 0, "ok": 704, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 0 [1, 7, 12] (overlap 2 with X_L on (np.int64(0), np.int64(1), np.int64(7), np.int64(13), np.int64(14))), layer gate 0 r 0, control o_d7, stick tick 35, unstick tick 41, completion on [np.int64(0), np.int64(13), np.int64(14)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19975, "lam": 0, "ok": 25, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 0 [1, 7, 12] (overlap 2 with X_L on (np.int64(0), np.int64(1), np.int64(7), np.int64(13), np.int64(14))), layer gate 0 r 5, control o_d29, stick tick 92, unstick tick 98, completion on [np.int64(0), np.int64(13), np.int64(14)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19973, "lam": 0, "ok": 27, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 0 [1, 7, 12] (overlap 2 with X_L on (np.int64(0), np.int64(1), np.int64(7), np.int64(13), np.int64(14))), layer gate 1 r 0, control o_d7, stick tick 121, unstick tick 127, completion on [np.int64(0), np.int64(13), np.int64(14)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19978, "lam": 0, "ok": 22, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 0 [1, 7, 12] (overlap 2 with X_L on (np.int64(0), np.int64(1), np.int64(7), np.int64(13), np.int64(14))), layer gate 1 r 5, control o_d29, stick tick 180, unstick tick 186, completion on [np.int64(0), np.int64(13), np.int64(14)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19296, "lam": 0, "ok": 704, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19273, "lam": 0, "ok": 727, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19283, "lam": 0, "ok": 717, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+group 1 [4, 10, 14] (overlap 2 with X_L on (np.int64(2), np.int64(3), np.int64(4), np.int64(6), np.int64(10))), layer gate 0 r 0, control p0_c1, stick tick 32, unstick tick 43, completion on [np.int64(2), np.int64(3), np.int64(6)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19975, "lam": 0, "ok": 25, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 1 [4, 10, 14] (overlap 2 with X_L on (np.int64(2), np.int64(3), np.int64(4), np.int64(6), np.int64(10))), layer gate 0 r 5, control p1_c1, stick tick 90, unstick tick 100, completion on [np.int64(2), np.int64(3), np.int64(6)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19973, "lam": 0, "ok": 27, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 1 [4, 10, 14] (overlap 2 with X_L on (np.int64(2), np.int64(3), np.int64(4), np.int64(6), np.int64(10))), layer gate 1 r 0, control p0_c1, stick tick 119, unstick tick 129, completion on [np.int64(2), np.int64(3), np.int64(6)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19978, "lam": 0, "ok": 22, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 1 [4, 10, 14] (overlap 2 with X_L on (np.int64(2), np.int64(3), np.int64(4), np.int64(6), np.int64(10))), layer gate 1 r 5, control p1_c1, stick tick 178, unstick tick 188, completion on [np.int64(2), np.int64(3), np.int64(6)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19296, "lam": 0, "ok": 704, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 1 [4, 10, 14] (overlap 2 with X_L on (np.int64(4), np.int64(6), np.int64(7), np.int64(8), np.int64(10))), layer gate 0 r 0, control p0_c1, stick tick 32, unstick tick 43, completion on [np.int64(6), np.int64(7), np.int64(8)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19975, "lam": 0, "ok": 25, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 1 [4, 10, 14] (overlap 2 with X_L on (np.int64(4), np.int64(6), np.int64(7), np.int64(8), np.int64(10))), layer gate 0 r 5, control p1_c1, stick tick 90, unstick tick 100, completion on [np.int64(6), np.int64(7), np.int64(8)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19973, "lam": 0, "ok": 27, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 1 [4, 10, 14] (overlap 2 with X_L on (np.int64(4), np.int64(6), np.int64(7), np.int64(8), np.int64(10))), layer gate 1 r 0, control p0_c1, stick tick 119, unstick tick 129, completion on [np.int64(6), np.int64(7), np.int64(8)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19978, "lam": 0, "ok": 22, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 1 [4, 10, 14] (overlap 2 with X_L on (np.int64(4), np.int64(6), np.int64(7), np.int64(8), np.int64(10))), layer gate 1 r 5, control p1_c1, stick tick 178, unstick tick 188, completion on [np.int64(6), np.int64(7), np.int64(8)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19296, "lam": 0, "ok": 704, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 1 [4, 10, 14] (overlap 2 with X_L on (np.int64(4), np.int64(8), np.int64(10), np.int64(11), np.int64(12))), layer gate 0 r 0, control p0_c1, stick tick 32, unstick tick 43, completion on [np.int64(8), np.int64(11), np.int64(12)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19975, "lam": 0, "ok": 25, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 1 [4, 10, 14] (overlap 2 with X_L on (np.int64(4), np.int64(8), np.int64(10), np.int64(11), np.int64(12))), layer gate 0 r 5, control p1_c1, stick tick 90, unstick tick 100, completion on [np.int64(8), np.int64(11), np.int64(12)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19973, "lam": 0, "ok": 27, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 1 [4, 10, 14] (overlap 2 with X_L on (np.int64(4), np.int64(8), np.int64(10), np.int64(11), np.int64(12))), layer gate 1 r 0, control p0_c1, stick tick 119, unstick tick 129, completion on [np.int64(8), np.int64(11), np.int64(12)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19978, "lam": 0, "ok": 22, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+group 1 [4, 10, 14] (overlap 2 with X_L on (np.int64(4), np.int64(8), np.int64(10), np.int64(11), np.int64(12))), layer gate 1 r 5, control p1_c1, stick tick 178, unstick tick 188, completion on [np.int64(8), np.int64(11), np.int64(12)]
+  stick + unstick                              faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 19296, "lam": 0, "ok": 704, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": []}
+  stick + unstick + X^1 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+  stick + unstick + X^2 completion             faults 5 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0, "wrong": 0}
+exit 0

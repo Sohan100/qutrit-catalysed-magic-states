@@ -20,7 +20,7 @@ from collections import defaultdict
 
 import numpy as np
 
-sys.path.insert(0, '/home/claude/work/protosim')
+sys.path.insert(0, '@QCAT_ROOT@/root/home/claude/work/protosim')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from post.liftgap_t import TransientExtras  # noqa: E402
 from transient2 import Transients  # noqa: E402

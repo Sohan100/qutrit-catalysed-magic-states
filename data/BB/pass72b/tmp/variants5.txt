@@ -1,0 +1,6 @@
+P5b_si_nw|{"cat_pattern": [0, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3, "cpf_nowait": true}|SI1000@0.001
+P5b_si_nw_w3|{"cat_pattern": [0, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3, "cpf_nowait": true, "colz_align_wait": 3}|SI1000@0.001
+P5b_si_nw_w3_fc1|{"cat_pattern": [0, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3, "cpf_nowait": true, "colz_align_wait": 3, "colz_fmid_cols": 1}|SI1000@0.001
+P5b_si_nw_w2|{"cat_pattern": [0, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3, "cpf_nowait": true, "colz_align_wait": 2}|SI1000@0.001
+P5b_nocolz_si_nw|{"cat_pattern": [0, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz": false, "cpf_nowait": true}|SI1000@0.001
+P5b_sd6_w|{"cat_pattern": [0, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "cat_prep_soft": true, "colz_slack": 3, "colz_fmid_cols": 1}|SD6@0.001

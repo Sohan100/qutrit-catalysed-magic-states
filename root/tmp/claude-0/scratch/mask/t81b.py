@@ -1,7 +1,7 @@
 # decode shots that failed only lambda as if lambda had read 1 (masked readout): gaps, posterior and the fidelity the
 # output would have had
 import sys, json, numpy as np
-sys.path.insert(0, 'C:/qcat/root/home/claude/work/protosim')
+sys.path.insert(0, '@QCAT_ROOT@/root/home/claude/work/protosim')
 from post.soft import SoftAnalyzer
 from post.liftgap import LiftGap2
 path, shots_file, out = sys.argv[1], sys.argv[2], sys.argv[3]

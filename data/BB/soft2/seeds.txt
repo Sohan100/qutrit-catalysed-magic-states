@@ -1,0 +1,11 @@
+# name noise p attempts seed   (engine: direct mode, abort=1, as runjob.sh)
+# training / comparison chunks
+s2k SD6 0.001 200000 170001
+s2k SI1000 0.001 200000 170002
+s2k SD6 0.0005 100000 170003
+s2k SI1000 0.0005 100000 170004
+s2k SD6 0.0001 100000 170005
+s2k SI1000 0.0001 100000 170006
+# held-out chunks for the final score at 1e-3 (decoded only with the chosen decoder and the strict rule)
+s2k SD6 0.001 1000000 170011
+s2k SI1000 0.001 1000000 170012

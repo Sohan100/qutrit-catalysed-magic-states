@@ -1,5 +1,5 @@
 import sys, json, numpy as np
-sys.path.insert(0, '/tmp/claude-0/decstudy/R7F_lowP/code')
+sys.path.insert(0, '@QCAT_ROOT@/data/R7F_lowP/code')
 from fam import Families
 famf, pir, f, genf = sys.argv[1:5]
 Fm = Families(famf, pir)

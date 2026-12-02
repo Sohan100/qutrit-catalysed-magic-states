@@ -2,7 +2,7 @@
 """R5C port of c25/cult_quick/run_kind.py: exact-T direct Monte Carlo of GSJ's cultivation, one chunk per call.
 
     python run_cult.py --kind e2e --noise SI1000 --d1 3 --p 0.0005 --seed 90123 --shots 100000000 --max_seconds 3300
-                       --out_dir C:/qcat/data/R5C_campaign/cult/out
+                       --out_dir @QCAT_ROOT@/data/R5C_campaign/cult/out
 
 Same physics and output as run_kind.py (c25/cult_exact pipeline, batch seeds from SeedSequence([seed, d1, p*1e9, b,
 noise])), plus --max_seconds: the chunk stops after the first batch that ends past the time budget, so n_total is the

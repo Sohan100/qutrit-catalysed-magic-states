@@ -1,0 +1,15 @@
+column r=0 gate 0: B ticks [10], A ticks [17, 18, 19], zero-syndrome flip pairs 16, sum r_b r_a / p^2 = 0.213
+column r=0 gate 1: B ticks [46], A ticks [53, 54, 55], zero-syndrome flip pairs 16, sum r_b r_a / p^2 = 0.213
+column r=1 gate 0: B ticks [10, 11], A ticks [18, 19], zero-syndrome flip pairs 18, sum r_b r_a / p^2 = 0.436
+column r=1 gate 1: B ticks [46, 47], A ticks [54, 55], zero-syndrome flip pairs 18, sum r_b r_a / p^2 = 0.436
+column r=2 gate 0: B ticks [10, 11, 12], A ticks [19], zero-syndrome flip pairs 16, sum r_b r_a / p^2 = 0.213
+column r=2 gate 1: B ticks [46, 47, 48], A ticks [55], zero-syndrome flip pairs 16, sum r_b r_a / p^2 = 0.213
+column r=3 gate 0: B ticks [22], A ticks [29, 30, 31], zero-syndrome flip pairs 8, sum r_b r_a / p^2 = 0.107
+column r=3 gate 1: B ticks [58], A ticks [65, 66, 67], zero-syndrome flip pairs 8, sum r_b r_a / p^2 = 0.107
+column r=4 gate 0: B ticks [23], A ticks [30, 31], zero-syndrome flip pairs 12, sum r_b r_a / p^2 = 0.124
+column r=4 gate 1: B ticks [59], A ticks [66, 67], zero-syndrome flip pairs 12, sum r_b r_a / p^2 = 0.124
+column r=5 gate 0: B ticks [23, 24], A ticks [31, 32], zero-syndrome flip pairs 18, sum r_b r_a / p^2 = 0.436
+column r=5 gate 1: B ticks [59, 60], A ticks [67, 68], zero-syndrome flip pairs 18, sum r_b r_a / p^2 = 0.436
+column r=6 gate 0: B ticks [35], A ticks [42], zero-syndrome flip pairs 8, sum r_b r_a / p^2 = 0.036
+column r=6 gate 1: B ticks [71], A ticks [78, 79, 80, 81, 82], zero-syndrome flip pairs 24, sum r_b r_a / p^2 = 0.391
+S_gate1 = 1.564  S_gate2 = 1.920  A_4 = S_1 S_2 = 3.004  ->  A_4 p^4 = 3.00e-12 at p = 0.001

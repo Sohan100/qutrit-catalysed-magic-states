@@ -1,0 +1,16 @@
+## Decoding time
+
+Mean single-thread CPU milliseconds per shot over all shots, then the 99th percentile over shots that reached the decoder, from the same runs as the tables above.
+
+TIMETABLE
+
+How to read the cost for our use:
+
+- A split decoder decodes one sector per call. A shot that tracks both $\bar X_0$ and $\bar Z_0$ needs two calls, so its cost per magic-state shot is twice the number above. GARI-NMS solves the joint problem in one call and its solution already contains both sectors. The C core reads out only the Z-memory observables today, so reading the X observables from the same solution needs a small change that we have not made or timed.
+- At $[[72,12,6]]$ SD6 $p=2\times10^{-3}$, GARI-NMS-8 costs about 18 ms per shot and Relay-BP-5 about 6 ms per sector, so per two-sector shot GARI-NMS-8 would cost about 1.6 times Relay-BP-5 while failing 3.7 times less often.
+- At this cost, $10^6$ shots of $[[72,12,6]]$ take about 3 to 8 core-hours with GARI-NMS-8, which fits a few cores. On gross the same shot count costs about 40 core-hours at SD6 $p=2\times10^{-3}$, 70 at SI1000 $2\times10^{-3}$ and 115 at SD6 $4\times10^{-3}$, which fits a few cores over a few days. Relay-BP-5 is 4 to 6 times cheaper than GARI-NMS-8 on gross at $p=2\times10^{-3}$ and 1.8 times cheaper at $4\times10^{-3}$.
+- The 24 and 48 member ensembles cost 2.5 to 6.5 times more than 8 members and gave the same failure counts within noise at every point where we ran both. At gross SI1000 the 48-member ensemble averaged 1.6 s per shot, and we do not recommend it.
+- BP-OSD-CS10 is cheap on $[[72,12,6]]$, but on gross at SI1000 $p=2\times10^{-3}$ it is slower than Relay-BP-5 (94 against 58 ms) and has 5 times its failures.
+- An escalation hybrid pays at low $p$ and on gross. With Relay-BP-5 on every shot and GARI-NMS-8 on the 10% of shots with the most Relay-BP-5 iterations, $[[72,12,6]]$ SD6 $p=10^{-3}$ has 10 block failures (GARI-NMS-8 alone 8, Relay-BP-5 alone 35) at 4.0 ms per shot instead of 10.6 ms, and gross SD6 $p=4\times10^{-3}$ has 9 failures (the same as GARI-NMS-8) at 363 ms instead of 419 ms. At $[[72,12,6]]$ SD6 $p=2\times10^{-3}$ the hybrid needs 30% escalation to match GARI-NMS-8 (44 against 42) and saves only 25% of the cost, and at SI1000 $2\times10^{-3}$ it is both worse and slower than GARI-NMS-8 alone (hybrid.csv).
+
+![CPU time per shot](fig_time.png)

@@ -1,0 +1,65 @@
+{
+ "name": "o7c33",
+ "noise": "SD6",
+ "seed": 300052,
+ "samples": 8,
+ "engine": {
+  "mode": "single",
+  "locations": 5761,
+  "faults": 51177,
+  "samples": 8,
+  "faults_accepted_some": 1469,
+  "faults_always_accepted": 1469,
+  "faults_bad": 0,
+  "seconds": 35.933,
+  "status_hist": {
+   "accepted": 11752,
+   "completed": 397664
+  }
+ },
+ "status": {
+  "completed": 397664,
+  "accepted": 11752
+ },
+ "n_locations": 5761,
+ "n_faults": 51177,
+ "B": 891.004761904762,
+ "sum_rate_over_p": 5761.0,
+ "faults_mixed": 0,
+ "n_paulis_by_op": {
+  "QXERR": [
+   1
+  ],
+  "QZERR": [
+   1
+  ],
+  "QDEP2": [
+   15
+  ],
+  "TZERR": [
+   2
+  ],
+  "TXERR": [
+   2
+  ],
+  "TDEP2": [
+   80
+  ],
+  "QDEP1": [
+   3
+  ],
+  "TDEP1": [
+   8
+  ],
+  "HDEP2": [
+   35
+  ]
+ },
+ "same_fault_set_as_census": true,
+ "rf_matches_census": true,
+ "n_disagree_with_census": 0,
+ "B_weight_disagree": 0,
+ "disagree": [],
+ "seconds": 83.33821535110474,
+ "engine_seconds": 47.831965923309326
+}

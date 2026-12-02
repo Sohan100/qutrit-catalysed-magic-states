@@ -10,7 +10,7 @@ at its first TL2 catalyst rejection; under the catalyst posterior every complete
 """
 import json, os, sys
 import numpy as np
-for _p in ('/tmp/claude-0/scratch/c25/dmc', 'C:/qcat/root/tmp/claude-0/scratch/c25/dmc'):
+for _p in ('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc'):
     sys.path.insert(0, _p)
 from dmc_lib import Point
 

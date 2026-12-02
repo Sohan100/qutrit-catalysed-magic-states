@@ -16,8 +16,8 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import hotab6 as H  # noqa: E402
 
-ROOTS = ('C:/qcat', os.path.expanduser('~/mnt/qcat'))
-QROOT = os.environ.get('QROOT') or next((r for r in ROOTS if os.path.isdir(r + '/data')), 'C:/qcat')
+ROOTS = ('@QCAT_ROOT@', os.path.expanduser('~/mnt/qcat'))
+QROOT = os.environ.get('QROOT') or next((r for r in ROOTS if os.path.isdir(r + '/data')), '@QCAT_ROOT@')
 DATA = QROOT + '/data'
 YS = (0.3, 0.25, 0.2, 0.15)
 PS = (1e-5, 3e-6)

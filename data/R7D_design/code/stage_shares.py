@@ -3,7 +3,7 @@ engine aborts by stage (CPREP, CPF, FLAG), then among completed attempts: lambda
 production-accepted, C-recovered.   python stage_shares.py <pir> <stem> [<stem> ...]   (laptop sandbox or cloud)"""
 import sys, os, json, gzip, collections
 import numpy as np
-for p in ('/home/claude/work/protosim', os.path.expanduser('~/mnt/qcat/root/home/claude/work/protosim'), 'C:/qcat/root/home/claude/work/protosim'):
+for p in ('@QCAT_ROOT@/root/home/claude/work/protosim', os.path.expanduser('~/mnt/qcat/root/home/claude/work/protosim'), '@QCAT_ROOT@/root/home/claude/work/protosim'):
     if os.path.isdir(p):
         sys.path.insert(0, p); break
 from post.softcat import CatalystSeries

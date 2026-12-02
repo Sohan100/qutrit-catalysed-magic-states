@@ -23,29 +23,29 @@ questions fix the rules:
 
 ## Machine
 Two CPU cores and 7 GB of RAM in total, shared by every agent and by the production queue. A production queue runs
-at nice 19 in the background (scripts C:/qcat/root/tmp/claude-0/scratch/c25/runq.sh, runjob.sh, queues in c25/q/). Keep your own
+at nice 19 in the background (scripts @QCAT_ROOT@/root/tmp/claude-0/scratch/c25/runq.sh, runjob.sh, queues in c25/q/). Keep your own
 test runs short (a few CPU minutes), run them with `nice -n 5`, use at most one process at a time, and never start a
 run longer than 20 minutes without first writing its cost estimate into your report. Production-scale runs are
 scheduled by the main session from the scripts you deliver. Watch memory: never hold more than about 1.5 GB.
 
 ## Where things are
-* protosim, our exact hybrid qubit-qutrit simulator: C:/qcat/root/home/claude/work/protosim (spec protosim_spec.md, engine
+* protosim, our exact hybrid qubit-qutrit simulator: @QCAT_ROOT@/root/home/claude/work/protosim (spec protosim_spec.md, engine
   engine/protosim, IR core/ir.py, protocols/build.py, protocols/escape.py, post-processing post/*.py). Production PIR
   files: runs/pir/<design>_<noise>_<p>.pir (+ .meta.json).
-* Production shots of the passes: C:/qcat/root/tmp/claude-0/scratch/c17/prod (set 3b designs dev17l, dev18j under SI1000 and
-  dev22q, dev22j under SD6), C:/qcat/root/tmp/claude-0/scratch/c23/prod (set 3a: s3a SI1000, s3as SD6), C:/qcat/root/tmp/claude-0/scratch/s2/prod
-  (set 2a s2qj, set 2b s2k), C:/qcat/root/tmp/claude-0/scratch/c25/prod (new top-up chunks, same layout). Raw engine records are
+* Production shots of the passes: @QCAT_ROOT@/root/tmp/claude-0/scratch/c17/prod (set 3b designs dev17l, dev18j under SI1000 and
+  dev22q, dev22j under SD6), @QCAT_ROOT@/root/tmp/claude-0/scratch/c23/prod (set 3a: s3a SI1000, s3as SD6), @QCAT_ROOT@/root/tmp/claude-0/scratch/s2/prod
+  (set 2a s2qj, set 2b s2k), @QCAT_ROOT@/root/tmp/claude-0/scratch/c25/prod (new top-up chunks, same layout). Raw engine records are
   <tag>.jsonl.gz (one JSON object per non-aborted shot: s, st, nf, at, det (fired detector ids), fx, fz (outer-code
   data frame bit strings at the end, after the last noisy round), fin (final catalyst readout), lam, psi (output
   logical state as 2 complex numbers [re0, im0, re1, im1] on the basis |+>_L, |->_L), F (fidelity before decoding)).
   <tag>.engine.json holds the totals (agg.shots = N_total of the chunk). Decoded files: <tag>.jsonl.q<q>.npz (sets 3a,
   3b: gX, gZ, F, pwX, pwZ, ...) and <tag>.jsonl.bb6.npz (set 2).
-* Direct-MC helpers: C:/qcat/root/tmp/claude-0/scratch/c25/dmc/dmc_lib.py (Point class, upper limits) and load_points.py.
-* GSJ cultivation code (Gidney, Shutty, Jones, arXiv:2409.17595): C:/qcat/root/tmp/claude-0/scratch/gsj/magic-state-cultivation
+* Direct-MC helpers: @QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc/dmc_lib.py (Point class, upper limits) and load_points.py.
+* GSJ cultivation code (Gidney, Shutty, Jones, arXiv:2409.17595): @QCAT_ROOT@/root/tmp/claude-0/scratch/gsj/magic-state-cultivation
   (src/cultiv, src/gen, src/latte). Import with sys.path.insert(0, '<repo>/src').
 * Python: stim 1.16, pymatching 2.4, sinter, numpy, scipy, numba, ldpc. pip install with --break-system-packages
   if something is missing.
-* Work directory for this campaign: C:/qcat/root/tmp/claude-0/scratch/c25 (create your own subfolder).
+* Work directory for this campaign: @QCAT_ROOT@/root/tmp/claude-0/scratch/c25 (create your own subfolder).
 
 ## Reporting
 End with a short report: what you built, how you validated it (numbers), the exact commands to run production, the

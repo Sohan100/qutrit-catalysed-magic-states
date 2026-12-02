@@ -1,0 +1,21 @@
+## Soft output and post-selection
+
+We tested two kinds of confidence. Free scores come with every decode: the weight of the decoder's own solution, its iteration count, and whether it converged (non-converged shots are rejected first). The forced logical gap needs extra decodes. We append the observable-0 row of the DEM to $H$ as an extra check and decode each shot twice, once with the logical-0 class forced to 0 and once to 1. With $W^*(t)$ the lightest valid solution found in class $t$, a decoder that predicts class $c$ with its own solution weight $W$ gets the score
+
+$$\Delta = W^*(1-c) - \min\left(W^*(c), W\right),$$
+
+and a shot is kept when $\Delta$ is large. We computed $W^*$ with two forced decoders, Tesseract on a copy of the DEM with one extra detector for observable 0 (about 0.4 s per forced decode on $[[72,12,6]]$ at $p=2\times10^{-3}$) and BP-OSD-CS10 on $H$ with the row $L_0$ appended (about 0.03 s), and took the lighter. Relay-BP-5 on the same augmented matrix converged on only two thirds of the forced problems in a pilot, because the observable row is dense, so we dropped it.
+
+Free scores were evaluated on every shot. The forced gap was evaluated on the case-control set described above (every failure of any decoder plus 2,000 random shots at SD6, 1,500 at SI1000), weighting each sampled non-failure by $(N-F)/(n_R-F_R)$ so the kept fraction refers to all $N$ shots. The tables give logical-0 failures among the kept shots at fixed rejected fractions, and the realised rejected fraction in parentheses for the gap rows. Gap rows count failures on the blocks of the case-control set (60,000 shots at SD6, 30,000 at SI1000). Free-score rows count failures on every shot the decoder decoded (100,000 at SD6 except 60,000 for GARI-NMS, 50,000 at SI1000 except 30,000 for GARI-NMS), so compare rows of the same kind, or compare each row with its own first column. "Forced gap" takes the lighter of the two forced decoders, "forced gap osd" uses BP-OSD-CS10 alone, and "gap cascade10" computes the Tesseract gap only on the 10% of shots with the smallest BP-OSD gap. For Tesseract the "iters" score is the number of mechanisms in its solution.
+
+SOFTTABLE
+
+What the numbers say:
+
+- The forced gap computed with Tesseract is by far the best score. At $[[72,12,6]]$ SD6 $p=2\times10^{-3}$, rejecting 1% of shots leaves 3 to 6 logical-0 failures out of 60,000 for every base decoder except BP-LSD-0 (9), against 82 for Relay-BP-5 and 21 for GARI-NMS with no rejection. That is a 20-fold suppression for Relay-BP-5 and a 5-fold one for GARI-NMS at 1% rejection, and at 10% rejection no GARI-NMS failure remains.
+- The base decoder still matters when we reject little or when failures are common. At 0.1% rejection GARI-NMS keeps 19 failures and Relay-BP-5 71. At SI1000 $p=2\times10^{-3}$, where the logical-0 rate is six times higher, 1% rejection leaves 68 failures for GARI-NMS and 157 for Relay-BP-5 out of 30,000, and 10% rejection leaves 2 and 15.
+- The gap is only as good as the forced decoder. With BP-OSD-CS10 as the forced decoder, Relay-BP-5 keeps 26 failures at 1% rejection instead of 4. A cascade that computes the cheap BP-OSD gap first and the Tesseract gap only on the 10% least confident shots keeps 14, because the BP-OSD gap overestimates the other class's weight on some failures and calls them confident.
+- Free scores are weak. Relay-BP-5's iteration count keeps 94 of 144 logical-0 failures at 1% rejection and 40 at 10%. GARI-NMS's iteration count keeps 18 of 21 at 1%. The solution weight is weaker than the iteration count for every decoder.
+- The forced gap costs more than the decoders it scores. Two Tesseract forced decodes take about 0.8 s per shot on $[[72,12,6]]$ at $p=2\times10^{-3}$ and about 1 s at SI1000, against 18 to 45 ms for GARI-NMS, so $10^6$ shots of $[[72,12,6]]$ would need about 220 core-hours for the gap alone. On gross the first shot of a pilot took 20 s, so we stopped the gross gap run. In production we would compute it only on a pre-selected subset, and we have not found a cheap pre-selection that keeps all the failures.
+
+![Post-selected logical-0 failure against rejected fraction](fig_soft.png)

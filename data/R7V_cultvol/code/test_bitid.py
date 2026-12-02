@@ -2,7 +2,7 @@
 import sys, time, json, os
 _HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = next(c for c in (os.environ.get('CULT_SRC'), os.path.join(_HERE, '..', '..', 'R5C_campaign', 'cult', 'cult', 'src'),
-                       '/tmp/claude-0/scratch/c25/cult_exact/src') if c and os.path.exists(os.path.join(c, 'pipeline.py')))
+                       '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/cult_exact/src') if c and os.path.exists(os.path.join(c, 'pipeline.py')))
 sys.path.insert(0, SRC)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np

@@ -7,12 +7,12 @@ X checks: recomputed from the final MX readout), both relative to the pass's las
 """
 import os, sys, time
 import numpy as np
-PROTOSIM = (os.environ.get('PROTOSIM') or ('/home/claude/work/protosim' if os.path.isdir('/home/claude/work/protosim') else os.getcwd()))
+PROTOSIM = (os.environ.get('PROTOSIM') or ('@QCAT_ROOT@/root/home/claude/work/protosim' if os.path.isdir('@QCAT_ROOT@/root/home/claude/work/protosim') else os.getcwd()))
 if PROTOSIM not in sys.path:
     sys.path.insert(0, PROTOSIM)
 
 Q_OF_P = {1e-5: 2.5e-8, 3e-5: 7.5e-8, 1e-4: 2.5e-7, 3e-4: 7.5e-7, 5e-4: 1.25e-6, 1e-3: 5e-6, 2e-3: 2e-5}
-TABLES = os.environ.get('B_TABLES', '/tmp/claude-0/decstudy/B_handoff2/tables')
+TABLES = os.environ.get('B_TABLES', '@QCAT_ROOT@/data/B_handoff2/tables')
 
 
 def q_for(p):
@@ -28,7 +28,7 @@ class ReDecoder:
         q = q_for(p)
         tdir = TABLES
         # reuse the production cache when it holds this design and q
-        prod = os.environ.get('B_PROD_TABLES', '/tmp/claude-0/scratch/s2/tables')
+        prod = os.environ.get('B_PROD_TABLES', '@QCAT_ROOT@/root/tmp/claude-0/scratch/s2/tables')
         stem = os.path.basename(pir_pass)[:-4]
         self.tmp = None
         if os.path.exists(os.path.join(prod, '%s_q%g_X.r0.npz' % (stem, q))):

@@ -24,7 +24,7 @@ import numpy as np
 import stim
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-PROTOSIM = 'C:/qcat/root/home/claude/work/protosim'
+PROTOSIM = '@QCAT_ROOT@/root/home/claude/work/protosim'
 if PROTOSIM not in sys.path:
     sys.path.insert(0, PROTOSIM)
 from post.decoders import fidelity  # noqa: E402

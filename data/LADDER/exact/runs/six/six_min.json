@@ -1,0 +1,1378 @@
+{
+ "results": [
+  {
+   "p": "0.0005",
+   "chunk_seed": 200998,
+   "shot": 42640,
+   "prod_F": 0.25,
+   "prod_g": 94.38552586274976,
+   "nf": 7,
+   "cut_u2_dB": 66.02059991327963,
+   "full": [
+    "@861 0 1",
+    "@1936 1 0",
+    "@2654 2 2",
+    "@3185 1 0",
+    "@3487 1 2",
+    "@5063 1 0",
+    "@5225 0 1"
+   ],
+   "any": {
+    "faults": [
+     "@2654 2 2",
+     "@3185 1 0",
+     "@3487 1 2"
+    ],
+    "where": [
+     [
+      "TDEP1",
+      36,
+      [
+       0
+      ],
+      [
+       2,
+       2,
+       0,
+       0
+      ]
+     ],
+     [
+      "TDEP1",
+      44,
+      [
+       2
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ]
+     ],
+     [
+      "TDEP1",
+      48,
+      [
+       1
+      ],
+      [
+       1,
+       2,
+       0,
+       0
+      ]
+     ]
+    ],
+    "weight": 3,
+    "rf": [
+     6.25e-05,
+     6.25e-05,
+     6.25e-05
+    ],
+    "accfail": 0.51171875,
+    "accfail_ge_cut": 0.51171875,
+    "outcomes": [
+     [
+      0.75,
+      90.0,
+      0.2626953125
+     ],
+     [
+      0.75,
+      94.4,
+      0.2490234375
+     ]
+    ]
+   },
+   "score": {
+    "faults": [
+     "@2654 2 2",
+     "@3185 1 0",
+     "@3487 1 2"
+    ],
+    "where": [
+     [
+      "TDEP1",
+      36,
+      [
+       0
+      ],
+      [
+       2,
+       2,
+       0,
+       0
+      ]
+     ],
+     [
+      "TDEP1",
+      44,
+      [
+       2
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ]
+     ],
+     [
+      "TDEP1",
+      48,
+      [
+       1
+      ],
+      [
+       1,
+       2,
+       0,
+       0
+      ]
+     ]
+    ],
+    "weight": 3,
+    "rf": [
+     6.25e-05,
+     6.25e-05,
+     6.25e-05
+    ],
+    "accfail": 0.513671875,
+    "accfail_ge_cut": 0.513671875,
+    "outcomes": [
+     [
+      0.75,
+      94.4,
+      0.2626953125
+     ],
+     [
+      0.75,
+      90.0,
+      0.2509765625
+     ]
+    ]
+   }
+  },
+  {
+   "p": "0.001",
+   "chunk_seed": 200020,
+   "shot": 68758,
+   "prod_F": 5.007417855406813e-32,
+   "prod_g": 73.06642467984608,
+   "nf": 8,
+   "cut_u2_dB": 60.0,
+   "full": [
+    "@863 0 1",
+    "@1016 1 1",
+    "@2993 0 1",
+    "@3245 1 0",
+    "@3492 0 1",
+    "@3901 0 1",
+    "@5156 0 2",
+    "@5162 1 0"
+   ],
+   "any": {
+    "faults": [
+     "@3492 0 1",
+     "@3901 0 1",
+     "@5156 0 2"
+    ],
+    "where": [
+     [
+      "TDEP1",
+      48,
+      [
+       6
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "TZERR",
+      55,
+      [
+       21
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "TDEP1",
+      72,
+      [
+       6
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ]
+     ]
+    ],
+    "weight": 3,
+    "rf": [
+     0.000125,
+     0.0005,
+     0.000125
+    ],
+    "accfail": 0.125,
+    "accfail_ge_cut": 0.0693359375,
+    "outcomes": [
+     [
+      1.0,
+      73.1,
+      0.0693359375
+     ],
+     [
+      1.0,
+      19.6,
+      0.0556640625
+     ]
+    ]
+   },
+   "score": {
+    "faults": [
+     "@3492 0 1",
+     "@3901 0 1",
+     "@5156 0 2"
+    ],
+    "where": [
+     [
+      "TDEP1",
+      48,
+      [
+       6
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "TZERR",
+      55,
+      [
+       21
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "TDEP1",
+      72,
+      [
+       6
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ]
+     ]
+    ],
+    "weight": 3,
+    "rf": [
+     0.000125,
+     0.0005,
+     0.000125
+    ],
+    "accfail": 0.1376953125,
+    "accfail_ge_cut": 0.0771484375,
+    "outcomes": [
+     [
+      1.0,
+      73.1,
+      0.0771484375
+     ],
+     [
+      1.0,
+      19.6,
+      0.060546875
+     ]
+    ]
+   }
+  },
+  {
+   "p": "0.002",
+   "chunk_seed": 200597,
+   "shot": 61080,
+   "prod_F": 5.238529448733282e-32,
+   "prod_g": 54.08395087677029,
+   "nf": 10,
+   "cut_u2_dB": 53.979400086720375,
+   "full": [
+    "@10 1 0",
+    "@836 1 0",
+    "@1047 1 0",
+    "@3521 1 1",
+    "@3803 0 1",
+    "@3942 1 1",
+    "@3967 1 1 1 0",
+    "@4103 1 1 1 0",
+    "@4128 0 1 0 1",
+    "@4221 1 0"
+   ],
+   "any": {
+    "faults": [
+     "@3803 0 1",
+     "@3967 1 1 1 0",
+     "@4103 1 1 1 0",
+     "@4128 0 1 0 1"
+    ],
+    "where": [
+     [
+      "QDEP1",
+      54,
+      [
+       5
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "QDEP2",
+      56,
+      [
+       11,
+       57
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      "QDEP2",
+      58,
+      [
+       30,
+       62
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      "QDEP2",
+      58,
+      [
+       94,
+       37
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ]
+     ]
+    ],
+    "weight": 4,
+    "rf": [
+     0.0006666666666666666,
+     0.00013333333333333334,
+     0.00013333333333333334,
+     0.00013333333333333334
+    ],
+    "accfail": 1.0,
+    "accfail_ge_cut": 0.0,
+    "outcomes": [
+     [
+      1.0,
+      19.0,
+      1.0
+     ]
+    ]
+   },
+   "score": {
+    "faults": [
+     "@3521 1 1",
+     "@3803 0 1",
+     "@3967 1 1 1 0",
+     "@4103 1 1 1 0",
+     "@4128 0 1 0 1"
+    ],
+    "where": [
+     [
+      "QDEP1",
+      49,
+      [
+       23
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "QDEP1",
+      54,
+      [
+       5
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "QDEP2",
+      56,
+      [
+       11,
+       57
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      "QDEP2",
+      58,
+      [
+       30,
+       62
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      "QDEP2",
+      58,
+      [
+       94,
+       37
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ]
+     ]
+    ],
+    "weight": 5,
+    "rf": [
+     0.0006666666666666666,
+     0.0006666666666666666,
+     0.00013333333333333334,
+     0.00013333333333333334,
+     0.00013333333333333334
+    ],
+    "accfail": 1.0,
+    "accfail_ge_cut": 1.0,
+    "outcomes": [
+     [
+      1.0,
+      54.1,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "p": "0.002",
+   "chunk_seed": 200616,
+   "shot": 74081,
+   "prod_F": 0.2500000000000001,
+   "prod_g": 58.570752887641454,
+   "nf": 9,
+   "cut_u2_dB": 53.979400086720375,
+   "full": [
+    "@125 1 0 1 0",
+    "@693 1 0 0 0",
+    "@1552 1 1 1 1",
+    "@2710 1 0",
+    "@2892 0 1",
+    "@3939 0 1",
+    "@4196 1 1 1 1",
+    "@4983 2 0",
+    "@5197 1 1"
+   ],
+   "any": {
+    "faults": [
+     "@1552 1 1 1 1",
+     "@4196 1 1 1 1"
+    ],
+    "where": [
+     [
+      "QDEP2",
+      21,
+      [
+       79,
+       17
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     [
+      "QDEP2",
+      59,
+      [
+       24,
+       99
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ]
+    ],
+    "weight": 2,
+    "rf": [
+     0.00013333333333333334,
+     0.00013333333333333334
+    ],
+    "accfail": 1.0,
+    "accfail_ge_cut": 0.0,
+    "outcomes": [
+     [
+      0.75,
+      9.4,
+      1.0
+     ]
+    ]
+   },
+   "score": {
+    "faults": [
+     "@693 1 0 0 0",
+     "@1552 1 1 1 1",
+     "@4196 1 1 1 1"
+    ],
+    "where": [
+     [
+      "QDEP2",
+      9,
+      [
+       10,
+       53
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ]
+     ],
+     [
+      "QDEP2",
+      21,
+      [
+       79,
+       17
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ],
+     [
+      "QDEP2",
+      59,
+      [
+       24,
+       99
+      ],
+      [
+       1,
+       1,
+       1,
+       1
+      ]
+     ]
+    ],
+    "weight": 3,
+    "rf": [
+     0.00013333333333333334,
+     0.00013333333333333334,
+     0.00013333333333333334
+    ],
+    "accfail": 1.0,
+    "accfail_ge_cut": 1.0,
+    "outcomes": [
+     [
+      0.75,
+      58.6,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "p": "0.002",
+   "chunk_seed": 200632,
+   "shot": 25815,
+   "prod_F": 5.238529448733282e-32,
+   "prod_g": 57.58807755461974,
+   "nf": 11,
+   "cut_u2_dB": 53.979400086720375,
+   "full": [
+    "@1430 0 1",
+    "@2111 0 1",
+    "@3163 0 0 1 1",
+    "@3396 0 1",
+    "@3471 1 1",
+    "@3697 1 1",
+    "@3804 1 1",
+    "@3895 0 1",
+    "@4380 1 1",
+    "@4964 1 0 1 0",
+    "@5379 1 1"
+   ],
+   "any": {
+    "faults": [
+     "@3396 0 1",
+     "@3804 1 1",
+     "@3895 0 1",
+     "@4380 1 1"
+    ],
+    "where": [
+     [
+      "QDEP1",
+      47,
+      [
+       20
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "QDEP1",
+      54,
+      [
+       6
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "QZERR",
+      55,
+      [
+       91
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "QDEP1",
+      61,
+      [
+       48
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ]
+     ]
+    ],
+    "weight": 4,
+    "rf": [
+     0.0006666666666666666,
+     0.0006666666666666666,
+     0.002,
+     0.0006666666666666666
+    ],
+    "accfail": 1.0,
+    "accfail_ge_cut": 0.0,
+    "outcomes": [
+     [
+      1.0,
+      0.8,
+      1.0
+     ]
+    ]
+   },
+   "score": {
+    "faults": [
+     "@3163 0 0 1 1",
+     "@3396 0 1",
+     "@3697 1 1",
+     "@3804 1 1",
+     "@3895 0 1",
+     "@4380 1 1"
+    ],
+    "where": [
+     [
+      "QDEP2",
+      44,
+      [
+       88,
+       33
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ]
+     ],
+     [
+      "QDEP1",
+      47,
+      [
+       20
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "QDEP1",
+      52,
+      [
+       27
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "QDEP1",
+      54,
+      [
+       6
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "QZERR",
+      55,
+      [
+       91
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      "QDEP1",
+      61,
+      [
+       48
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ]
+     ]
+    ],
+    "weight": 6,
+    "rf": [
+     0.00013333333333333334,
+     0.0006666666666666666,
+     0.0006666666666666666,
+     0.0006666666666666666,
+     0.002,
+     0.0006666666666666666
+    ],
+    "accfail": 1.0,
+    "accfail_ge_cut": 1.0,
+    "outcomes": [
+     [
+      1.0,
+      57.6,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "p": "0.003",
+   "chunk_seed": 200635,
+   "shot": 9655,
+   "prod_F": 0.25000000000000006,
+   "prod_g": 75.00535274628504,
+   "nf": 7,
+   "cut_u2_dB": 50.45757490560675,
+   "full": [
+    "@1879 1 1",
+    "@2481 0 1",
+    "@2718 1 0",
+    "@2779 0 1 2 0",
+    "@3583 1 0",
+    "@3953 1 0",
+    "@4706 1 0"
+   ],
+   "any": {
+    "faults": [
+     "@2718 1 0",
+     "@2779 0 1 2 0",
+     "@3953 1 0"
+    ],
+    "where": [
+     [
+      "TDEP1",
+      37,
+      [
+       5
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ]
+     ],
+     [
+      "HDEP2",
+      39,
+      [
+       45,
+       4
+      ],
+      [
+       0,
+       1,
+       2,
+       0
+      ]
+     ],
+     [
+      "TDEP1",
+      55,
+      [
+       6
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ]
+     ]
+    ],
+    "weight": 3,
+    "rf": [
+     0.000375,
+     8.571428571428571e-05,
+     0.000375
+    ],
+    "accfail": 0.25,
+    "accfail_ge_cut": 0.130859375,
+    "outcomes": [
+     [
+      0.75,
+      71.3,
+      0.0732421875
+     ],
+     [
+      0.75,
+      35.3,
+      0.0673828125
+     ],
+     [
+      0.75,
+      78.2,
+      0.0576171875
+     ],
+     [
+      0.75,
+      31.0,
+      0.0517578125
+     ]
+    ]
+   },
+   "score": {
+    "faults": [
+     "@2718 1 0",
+     "@2779 0 1 2 0",
+     "@3953 1 0"
+    ],
+    "where": [
+     [
+      "TDEP1",
+      37,
+      [
+       5
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ]
+     ],
+     [
+      "HDEP2",
+      39,
+      [
+       45,
+       4
+      ],
+      [
+       0,
+       1,
+       2,
+       0
+      ]
+     ],
+     [
+      "TDEP1",
+      55,
+      [
+       6
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ]
+     ]
+    ],
+    "weight": 3,
+    "rf": [
+     0.000375,
+     8.571428571428571e-05,
+     0.000375
+    ],
+    "accfail": 0.244140625,
+    "accfail_ge_cut": 0.1298828125,
+    "outcomes": [
+     [
+      0.75,
+      71.3,
+      0.07421875
+     ],
+     [
+      0.75,
+      35.3,
+      0.0595703125
+     ],
+     [
+      0.75,
+      78.2,
+      0.0556640625
+     ],
+     [
+      0.75,
+      31.0,
+      0.0546875
+     ]
+    ]
+   }
+  }
+ ],
+ "seeds": [
+  [
+   500178,
+   "six_min any p=0.0005 shot 42640 deletion round, 7 lists x 128"
+  ],
+  [
+   500179,
+   "six_min any p=0.0005 shot 42640 deletion round, 6 lists x 128"
+  ],
+  [
+   500180,
+   "six_min any p=0.0005 shot 42640 deletion round, 5 lists x 128"
+  ],
+  [
+   500181,
+   "six_min any p=0.0005 shot 42640 deletion round, 4 lists x 128"
+  ],
+  [
+   500182,
+   "six_min any p=0.0005 shot 42640 deletion round, 3 lists x 128"
+  ],
+  [
+   500183,
+   "six_min final p=0.0005 shot 42640 any, 1024 seeds"
+  ],
+  [
+   500184,
+   "six_min score p=0.0005 shot 42640 deletion round, 7 lists x 128"
+  ],
+  [
+   500185,
+   "six_min score p=0.0005 shot 42640 deletion round, 6 lists x 128"
+  ],
+  [
+   500186,
+   "six_min score p=0.0005 shot 42640 deletion round, 5 lists x 128"
+  ],
+  [
+   500187,
+   "six_min score p=0.0005 shot 42640 deletion round, 4 lists x 128"
+  ],
+  [
+   500188,
+   "six_min score p=0.0005 shot 42640 deletion round, 3 lists x 128"
+  ],
+  [
+   500189,
+   "six_min final p=0.0005 shot 42640 score, 1024 seeds"
+  ],
+  [
+   500190,
+   "six_min any p=0.001 shot 68758 deletion round, 8 lists x 128"
+  ],
+  [
+   500191,
+   "six_min any p=0.001 shot 68758 deletion round, 7 lists x 128"
+  ],
+  [
+   500192,
+   "six_min any p=0.001 shot 68758 deletion round, 6 lists x 128"
+  ],
+  [
+   500193,
+   "six_min any p=0.001 shot 68758 deletion round, 5 lists x 128"
+  ],
+  [
+   500194,
+   "six_min any p=0.001 shot 68758 deletion round, 4 lists x 128"
+  ],
+  [
+   500195,
+   "six_min any p=0.001 shot 68758 deletion round, 3 lists x 128"
+  ],
+  [
+   500196,
+   "six_min final p=0.001 shot 68758 any, 1024 seeds"
+  ],
+  [
+   500197,
+   "six_min score p=0.001 shot 68758 deletion round, 8 lists x 128"
+  ],
+  [
+   500198,
+   "six_min score p=0.001 shot 68758 deletion round, 7 lists x 128"
+  ],
+  [
+   500199,
+   "six_min score p=0.001 shot 68758 deletion round, 6 lists x 128"
+  ],
+  [
+   500200,
+   "six_min score p=0.001 shot 68758 deletion round, 5 lists x 128"
+  ],
+  [
+   500201,
+   "six_min score p=0.001 shot 68758 deletion round, 4 lists x 128"
+  ],
+  [
+   500202,
+   "six_min score p=0.001 shot 68758 deletion round, 3 lists x 128"
+  ],
+  [
+   500203,
+   "six_min final p=0.001 shot 68758 score, 1024 seeds"
+  ],
+  [
+   500204,
+   "six_min any p=0.002 shot 61080 deletion round, 10 lists x 128"
+  ],
+  [
+   500205,
+   "six_min any p=0.002 shot 61080 deletion round, 9 lists x 128"
+  ],
+  [
+   500206,
+   "six_min any p=0.002 shot 61080 deletion round, 8 lists x 128"
+  ],
+  [
+   500207,
+   "six_min any p=0.002 shot 61080 deletion round, 7 lists x 128"
+  ],
+  [
+   500208,
+   "six_min any p=0.002 shot 61080 deletion round, 6 lists x 128"
+  ],
+  [
+   500209,
+   "six_min any p=0.002 shot 61080 deletion round, 5 lists x 128"
+  ],
+  [
+   500210,
+   "six_min any p=0.002 shot 61080 deletion round, 4 lists x 128"
+  ],
+  [
+   500211,
+   "six_min final p=0.002 shot 61080 any, 1024 seeds"
+  ],
+  [
+   500212,
+   "six_min score p=0.002 shot 61080 deletion round, 10 lists x 128"
+  ],
+  [
+   500213,
+   "six_min score p=0.002 shot 61080 deletion round, 9 lists x 128"
+  ],
+  [
+   500214,
+   "six_min score p=0.002 shot 61080 deletion round, 8 lists x 128"
+  ],
+  [
+   500215,
+   "six_min score p=0.002 shot 61080 deletion round, 7 lists x 128"
+  ],
+  [
+   500216,
+   "six_min score p=0.002 shot 61080 deletion round, 6 lists x 128"
+  ],
+  [
+   500217,
+   "six_min score p=0.002 shot 61080 deletion round, 5 lists x 128"
+  ],
+  [
+   500218,
+   "six_min final p=0.002 shot 61080 score, 1024 seeds"
+  ],
+  [
+   500219,
+   "six_min any p=0.002 shot 74081 deletion round, 9 lists x 128"
+  ],
+  [
+   500220,
+   "six_min any p=0.002 shot 74081 deletion round, 8 lists x 128"
+  ],
+  [
+   500221,
+   "six_min any p=0.002 shot 74081 deletion round, 7 lists x 128"
+  ],
+  [
+   500222,
+   "six_min any p=0.002 shot 74081 deletion round, 6 lists x 128"
+  ],
+  [
+   500223,
+   "six_min any p=0.002 shot 74081 deletion round, 5 lists x 128"
+  ],
+  [
+   500224,
+   "six_min any p=0.002 shot 74081 deletion round, 4 lists x 128"
+  ],
+  [
+   500225,
+   "six_min any p=0.002 shot 74081 deletion round, 3 lists x 128"
+  ],
+  [
+   500226,
+   "six_min any p=0.002 shot 74081 deletion round, 2 lists x 128"
+  ],
+  [
+   500227,
+   "six_min final p=0.002 shot 74081 any, 1024 seeds"
+  ],
+  [
+   500228,
+   "six_min score p=0.002 shot 74081 deletion round, 9 lists x 128"
+  ],
+  [
+   500229,
+   "six_min score p=0.002 shot 74081 deletion round, 8 lists x 128"
+  ],
+  [
+   500230,
+   "six_min score p=0.002 shot 74081 deletion round, 7 lists x 128"
+  ],
+  [
+   500231,
+   "six_min score p=0.002 shot 74081 deletion round, 6 lists x 128"
+  ],
+  [
+   500232,
+   "six_min score p=0.002 shot 74081 deletion round, 5 lists x 128"
+  ],
+  [
+   500233,
+   "six_min score p=0.002 shot 74081 deletion round, 4 lists x 128"
+  ],
+  [
+   500234,
+   "six_min score p=0.002 shot 74081 deletion round, 3 lists x 128"
+  ],
+  [
+   500235,
+   "six_min final p=0.002 shot 74081 score, 1024 seeds"
+  ],
+  [
+   500236,
+   "six_min any p=0.002 shot 25815 deletion round, 11 lists x 128"
+  ],
+  [
+   500237,
+   "six_min any p=0.002 shot 25815 deletion round, 10 lists x 128"
+  ],
+  [
+   500238,
+   "six_min any p=0.002 shot 25815 deletion round, 9 lists x 128"
+  ],
+  [
+   500239,
+   "six_min any p=0.002 shot 25815 deletion round, 8 lists x 128"
+  ],
+  [
+   500240,
+   "six_min any p=0.002 shot 25815 deletion round, 7 lists x 128"
+  ],
+  [
+   500241,
+   "six_min any p=0.002 shot 25815 deletion round, 6 lists x 128"
+  ],
+  [
+   500242,
+   "six_min any p=0.002 shot 25815 deletion round, 5 lists x 128"
+  ],
+  [
+   500243,
+   "six_min any p=0.002 shot 25815 deletion round, 4 lists x 128"
+  ],
+  [
+   500244,
+   "six_min final p=0.002 shot 25815 any, 1024 seeds"
+  ],
+  [
+   500245,
+   "six_min score p=0.002 shot 25815 deletion round, 11 lists x 128"
+  ],
+  [
+   500246,
+   "six_min score p=0.002 shot 25815 deletion round, 10 lists x 128"
+  ],
+  [
+   500247,
+   "six_min score p=0.002 shot 25815 deletion round, 9 lists x 128"
+  ],
+  [
+   500248,
+   "six_min score p=0.002 shot 25815 deletion round, 8 lists x 128"
+  ],
+  [
+   500249,
+   "six_min score p=0.002 shot 25815 deletion round, 7 lists x 128"
+  ],
+  [
+   500250,
+   "six_min score p=0.002 shot 25815 deletion round, 6 lists x 128"
+  ],
+  [
+   500251,
+   "six_min final p=0.002 shot 25815 score, 1024 seeds"
+  ],
+  [
+   500252,
+   "six_min any p=0.003 shot 9655 deletion round, 7 lists x 128"
+  ],
+  [
+   500253,
+   "six_min any p=0.003 shot 9655 deletion round, 6 lists x 128"
+  ],
+  [
+   500254,
+   "six_min any p=0.003 shot 9655 deletion round, 5 lists x 128"
+  ],
+  [
+   500255,
+   "six_min any p=0.003 shot 9655 deletion round, 4 lists x 128"
+  ],
+  [
+   500256,
+   "six_min any p=0.003 shot 9655 deletion round, 3 lists x 128"
+  ],
+  [
+   500257,
+   "six_min final p=0.003 shot 9655 any, 1024 seeds"
+  ],
+  [
+   500258,
+   "six_min score p=0.003 shot 9655 deletion round, 7 lists x 128"
+  ],
+  [
+   500259,
+   "six_min score p=0.003 shot 9655 deletion round, 6 lists x 128"
+  ],
+  [
+   500260,
+   "six_min score p=0.003 shot 9655 deletion round, 5 lists x 128"
+  ],
+  [
+   500261,
+   "six_min score p=0.003 shot 9655 deletion round, 4 lists x 128"
+  ],
+  [
+   500262,
+   "six_min score p=0.003 shot 9655 deletion round, 3 lists x 128"
+  ],
+  [
+   500263,
+   "six_min final p=0.003 shot 9655 score, 1024 seeds"
+  ]
+ ]
+}

@@ -24,7 +24,7 @@ import sys
 
 import numpy as np
 
-sys.path.insert(0, '/tmp/claude-0/decstudy/R4S_set2a/code')
+sys.path.insert(0, '@QCAT_ROOT@/data/R4S_set2a/code')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from steanepost2 import SteanePost  # noqa: E402
 

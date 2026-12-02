@@ -1,0 +1,15 @@
+e1|{"cat_every": 1}|SD6@0.0005 SD6@0.001 SI1000@0.0005 SI1000@0.001
+e2|{"cat_every": 2}|SD6@0.0005 SD6@0.001 SI1000@0.0005 SI1000@0.001
+e1_pc1|{"cat_every": 1, "cat_prep_cycles": 1}|SD6@0.001 SI1000@0.001
+e2_pc1|{"cat_every": 2, "cat_prep_cycles": 1}|SD6@0.001 SI1000@0.001
+e2_soft|{"cat_every": 2, "cat_prep_soft": true}|SD6@0.001
+e2_pc1_soft|{"cat_every": 2, "cat_prep_cycles": 1, "cat_prep_soft": true}|SD6@0.001
+e2_np2|{"cat_every": 2, "npool": 2, "copy_reset": "late"}|SI1000@0.001
+e2_np3|{"cat_every": 2, "npool": 3, "copy_reset": "late"}|SI1000@0.001
+e2_np6late|{"cat_every": 2, "npool": 6, "copy_reset": "late"}|SI1000@0.001
+e1_np2|{"cat_every": 1, "npool": 2, "copy_reset": "late"}|SI1000@0.001
+e2_nocolz|{"cat_every": 2, "colz": false}|SD6@0.001 SI1000@0.001
+e1_nocolz|{"cat_every": 1, "colz": false}|SD6@0.001 SI1000@0.001
+e2_dbl|{"cat_every": 2, "cat_double": true}|SD6@0.001
+e2_nofmid|{"cat_every": 2, "outer_ec": "none"}|SD6@0.001
+e2_slack0|{"cat_every": 2, "colz_slack": 0}|SD6@0.001

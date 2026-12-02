@@ -9,7 +9,7 @@ from post.decoders import fidelity
 
 pir, stem, seed = sys.argv[1], sys.argv[2], int(sys.argv[3])
 rule = sys.argv[4] if len(sys.argv) > 4 else 'simple'
-H = hsim.Handoff(pir, 'C:/qcat/root/tmp/claude-0/scratch/c25/handoff/circ', verbose=False)
+H = hsim.Handoff(pir, '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/circ', verbose=False)
 _run = H.run
 def run_keep(*a, **k):
     d, ob = _run(*a, **k)
@@ -32,5 +32,5 @@ for i in bad:
     print('shot %d: a=%d b=%d | obs0 %d obs1 %d predX_t %d predZ_t %d predX_pass %d predZ_pass %d | gapX %.1f gapZ %.1f '
           '| est_pass %.2g | F %.3f' % (i, a[i], b[i], o['obs0'][i], o['obs1'][i], o['predX_t'][i], o['predZ_t'][i],
                                        sh.predX[i], sh.predZ[i], o['gapX_t'][i], o['gapZ_t'][i], sh.est[i], F[i]))
-np.savez('C:/qcat/root/tmp/claude-0/scratch/c25/handoff/tmp/diag_%s.npz' % os.path.basename(stem), bad=bad, a=a, b=b,
+np.savez('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/tmp/diag_%s.npz' % os.path.basename(stem), bad=bad, a=a, b=b,
          fx=sh.fx[bad], fz=sh.fz[bad], psi=sh.psi[bad], det=H.last_det[bad])

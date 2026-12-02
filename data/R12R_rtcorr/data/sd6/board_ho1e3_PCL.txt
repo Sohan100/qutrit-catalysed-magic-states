@@ -1,0 +1,11 @@
+== hist_ho1e3_PCL.json
+ours: chunks 1, attempts 3.2M, f_cprep 0.0806, Ymax 0.4422, k_all 2123, min P 6.16e-19 at Y 0.1269 (k0)
+   Y@1e-05  0.3999 (k13 of 1279719, P 9.18e-06, P90 1.5e-05, V/out 4395) restart 0.4350 (V/out 4437)
+   Y@3e-06  0.3544 (k3 of 1133955, P 2.43e-06, P90 5.9e-06, V/out 4960) restart 0.3854 (V/out 5007)
+   Y@1e-06  0.3257 (k1 of 1042303, P 7.20e-07, P90 3.7e-06, V/out 5396) restart 0.3543 (V/out 5447)
+added 73227 failures among added 198 top [38.2, 34.0, 33.2, 31.8, 30.9]
+== hist_ho1e3_PCL_SF0c53.json
+ours: chunks 1, attempts 3.2M, f_cprep 0.0806, Ymax 0.4651, k_all 2321, min P 6.16e-19 at Y 0.1269 (k0)
+   Y@1e-05  0.4209 (k13 of 1346989, P 8.72e-06, P90 1.4e-05, V/out 4242) restart 0.4578 (V/out 4282)
+   Y@3e-06  0.3730 (k3 of 1193596, P 2.30e-06, P90 5.6e-06, V/out 4787) restart 0.4057 (V/out 4832)
+   Y@1e-06  0.3257 (k1 of 1042303, P 7.20e-07, P90 3.7e-06, V/out 5482) restart 0.3543 (V/out 5533)

@@ -1,6 +1,6 @@
 """Screen BB schedules: circuit distance of short memories (rounds=R) in both bases, random sample."""
 import sys, os, time, random, json
-sys.path.insert(0, 'C:/qcat/root/home/claude/work/protosim')
+sys.path.insert(0, '@QCAT_ROOT@/root/home/claude/work/protosim')
 from gadgets.bbsched.eval_sched import sched_from_line, circuit, distance
 here = os.path.dirname(os.path.abspath(__file__))
 lines = [l for l in open(os.path.join(here, 'all.txt')).read().split('\n') if l.strip()]

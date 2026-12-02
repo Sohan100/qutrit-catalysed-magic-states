@@ -12,7 +12,7 @@
  from gadgets import outer as O  # noqa: E402
  from gadgets import blocks as B  # noqa: E402
 -from gadgets.catalyst import Catalyst  # noqa: E402
-+sys.path.insert(0, '/tmp/claude-0/decstudy/R9D_deep/code')
++sys.path.insert(0, '@QCAT_ROOT@/data/R9D_deep/code')
 +from catalyst_r7h import Catalyst  # noqa: E402  (agent R7H copy with check subsets)
  
  TABLES = os.path.join(HERE, 'tables')

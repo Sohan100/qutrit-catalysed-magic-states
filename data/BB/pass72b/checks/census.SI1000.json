@@ -1,0 +1,54 @@
+{
+ "pir": "../pir/p72b_SI1000_0.001.pir",
+ "p": 0.001,
+ "samples": 3,
+ "locations": 25425,
+ "faults_expected": 159333,
+ "faults_in_files": 159333,
+ "shots": 477999,
+ "B": 1911.2511904761905,
+ "exp_minus_Bp": 0.14789522568598232,
+ "faults_mixed": 0,
+ "by_part": {
+  "catalyst data": 724.1250000000454,
+  "catalyst cycles (data-ancilla gates)": 435.69999999974067,
+  "copies and flags": 350.13333333333827,
+  "CC gates": 173.1428571428694,
+  "column qubits": 127.39999999999756,
+  "catalyst ancillas": 88.35000000000448,
+  "outer ancillas": 12.399999999999975,
+  "outer data": 0.0
+ },
+ "rate_weight_by_part": {
+  "outer ancillas": 3765.8999999988314,
+  "outer data": 4889.700000001018,
+  "column qubits": 525.1000000000344,
+  "catalyst data": 751.1000000000665,
+  "catalyst ancillas": 1457.8000000003874,
+  "catalyst cycles (data-ancilla gates)": 483.99999999969674,
+  "copies and flags": 482.8000000000316,
+  "CC gates": 180.00000000001478
+ },
+ "by_stage": {
+  "gates": 1608.9761904776046,
+  "catalyst preparation": 199.7500000000055,
+  "final check and after": 102.52499999999999,
+  "outer preparation": 0.0
+ },
+ "by_reason": {
+  "post-selected detector (catalyst preparation, copy flags)": 445.43809523809523,
+  "catalyst rule tl2s": 1215.3464285714285,
+  "final catalyst X syndrome": 113.39999999999999,
+  "lambda": 137.06666666666666
+ },
+ "accepted_shots": 283023,
+ "accepted_wrong_shots": 0,
+ "faults_wrong": 0,
+ "status_counts": {
+  "0": 283023,
+  "2": 19980,
+  "3": 166074,
+  "4": 4176,
+  "5": 4746
+ }
+}

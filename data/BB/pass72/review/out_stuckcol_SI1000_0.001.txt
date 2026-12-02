@@ -1,0 +1,25 @@
+lightest X_L weight 6, 42 representatives; largest column-group overlap g_X = 5 -> t = 2 + d_X - g_X = 3
+column r=0 qubit 7 gate 0 group [0, 2, 3, 4, 10, 12, 14] overlap 5, stick at 33, unstick at 44, completion on [np.int64(9)]
+   stick + unstick                      faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^1 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^2 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+column r=0 qubit 7 gate 1 group [0, 2, 3, 4, 10, 12, 14] overlap 5, stick at 155, unstick at 164, completion on [np.int64(9)]
+   stick + unstick                      faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^1 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^2 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+column r=1 qubit 8 gate 0 group [0, 2, 3, 4, 10, 12, 14] overlap 5, stick at 37, unstick at 58, completion on [np.int64(9)]
+   stick + unstick                      faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^1 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^2 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+column r=1 qubit 8 gate 1 group [0, 2, 3, 4, 10, 12, 14] overlap 5, stick at 155, unstick at 178, completion on [np.int64(9)]
+   stick + unstick                      faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^1 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^2 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+column r=2 qubit 27 gate 0 group [0, 2, 3, 4, 10, 12, 14] overlap 5, stick at 37, unstick at 72, completion on [np.int64(9)]
+   stick + unstick                      faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^1 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^2 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+column r=2 qubit 27 gate 1 group [0, 2, 3, 4, 10, 12, 14] overlap 5, stick at 155, unstick at 192, completion on [np.int64(9)]
+   stick + unstick                      faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^1 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^2 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}

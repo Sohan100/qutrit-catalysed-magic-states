@@ -1,15 +1,15 @@
 """qcat job worker: runs simulation and decoding jobs from a shared queue on all but one core.
 
-    python worker.py run  --home C:/qcat --code C:/qcat [--threads N]
+    python worker.py run  --home @QCAT_ROOT@ --code @QCAT_ROOT@ [--threads N]
     python worker.py tool gz FILE | gunzip FILE | rm FILE... | mkdir DIR | cp SRC DST | mv SRC DST
 
 HOME holds the shared queue and data (jobs/, data/). CODE holds this machine's installed package (root/) and its
-engine binary (win/protosim.exe on Windows, bin/protosim elsewhere). On Windows both are C:/qcat.
+engine binary (win/protosim.exe on Windows, bin/protosim elsewhere). On Windows both are @QCAT_ROOT@.
 
 Folders under HOME/jobs: queue/ (*.json job files, taken in name order), running/, done/, failed/, logs/.
 A job file is {"id": str, "steps": [[argv...], ...], "cwd": optional str}. argv[0] is "python" (this interpreter),
 "protosim" (the engine) or "tool" (this script's tool subcommand). Placeholders in every argument:
-{HOME}, {CODE}, {ROOT} = CODE/root, {PROTOSIM} = ROOT/home/claude/work/protosim, {SCRATCH} = ROOT/tmp/claude-0/scratch,
+{HOME}, {CODE}, {ROOT} = CODE/root, {PROTOSIM} = ROOT@QCAT_ROOT@/root/home/claude/work/protosim, {SCRATCH} = ROOT@QCAT_ROOT@/root/tmp/claude-0/scratch,
 {DATA} = HOME/data. A heartbeat file HOME/jobs/worker_<host>.json is rewritten every 30 s. Create HOME/jobs/STOP to
 make every worker finish its running jobs and exit.
 """
@@ -59,8 +59,8 @@ class Worker:
         self.threads = threads
         self.host = socket.gethostname() + ('-win' if os.name == 'nt' else '-' + platform.system().lower())
         root = self.code + '/root'
-        self.M = {'HOME': self.home, 'CODE': self.code, 'ROOT': root, 'PROTOSIM': root + '/home/claude/work/protosim',
-                  'SCRATCH': root + '/tmp/claude-0/scratch', 'DATA': self.home + '/data'}
+        self.M = {'HOME': self.home, 'CODE': self.code, 'ROOT': root, 'PROTOSIM': root + '@QCAT_ROOT@/root/home/claude/work/protosim',
+                  'SCRATCH': root + '@QCAT_ROOT@/root/tmp/claude-0/scratch', 'DATA': self.home + '/data'}
         exe = self.code + ('/win/protosim.exe' if os.name == 'nt' else '/bin/protosim')
         self.engine = exe
         self.J = self.home + '/jobs'

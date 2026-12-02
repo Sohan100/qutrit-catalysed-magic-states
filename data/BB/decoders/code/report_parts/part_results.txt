@@ -1,0 +1,9 @@
+## Hard-decision results
+
+Each table covers one point. The per-round rate is for block failure, with its 95% Wilson interval and the failure count. The paired ratio divides a decoder's block failures by Relay-BP-5's on the blocks both decoded, followed by the counts of shots only that decoder failed and only Relay-BP-5 failed, and the two-sided exact binomial p-value on those discordant shots. A ratio below 1 means fewer failures than Relay-BP-5. Rows with no failures give the 95% upper bound. Decoders ran on different numbers of blocks of the same shot files, so totals differ between rows, but each paired ratio uses only shared blocks. results.csv holds the same numbers with more columns, paired.csv the paired counts.
+
+![Block logical error per round](fig_ler.png)
+
+POINTTABLES
+
+We also ran an X-basis memory at $[[72,12,6]]$ SD6 $p=2\times10^{-3}$ on 20,000 shots, with GARI-NMS-8 run with the detector roles swapped. The X-basis rates match the Z-basis ones within noise, and GARI-NMS-8 keeps its advantage (14 against 39 block failures for Relay-BP-5, ratio 0.36, $p_{\rm binom}=2\times10^{-4}$). Because the two sectors fail at about the same rate, the logical-0 failure of the magic-state qubit, which counts $\bar X_0$ and $\bar Z_0$, is about twice the Z-basis logical-0 column above. XCHECK

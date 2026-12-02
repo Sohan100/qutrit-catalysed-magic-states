@@ -1,0 +1,9 @@
+noise,p,faults,strict_accepted_no_detector,decoded_accepted,aborted_post_selected,catalyst_rule,lambda_not_1,wrong_after_decoding,wrong_at_operating_cut,engine_strict_bad
+SD6,0.0005,921256,777572,64308,6168,71896,1312,0,0,0
+SD6,0.001,921256,777572,64308,6168,71896,1312,0,0,0
+SI1000,0.0005,1168390,934089,115947,7348,109026,1980,0,0,0
+SI1000,0.001,1168390,934089,115947,7348,109026,1980,0,0,0
+# pairs p72_SD6_0.001.pir window: 2394 fault pairs x 2 shots, 1215 shots accepted, 0 wrong
+# pairs p72_SD6_0.001.pir random: 20000 fault pairs x 2 shots, 1909 shots accepted, 6 wrong
+# pairs p72_SI1000_0.001.pir window: 2394 fault pairs x 2 shots, 1245 shots accepted, 0 wrong
+# pairs p72_SI1000_0.001.pir random: 20000 fault pairs x 2 shots, 1949 shots accepted, 4 wrong

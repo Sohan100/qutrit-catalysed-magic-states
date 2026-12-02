@@ -309,7 +309,7 @@ BB_SCHED_Z = [('R', 1), ('L', 1), ('L', 2), ('R', 3), ('R', 2), ('L', 3), ('L', 
 
 
 def bb42_code(row=0, schedule=None, basis='rows'):
-    """[[42,6,6]] of C:/qcat/root/home/claude/work/bb42_data.json with logical ell = 1 = 'L row 0' (row index ``row`` of
+    """[[42,6,6]] of @QCAT_ROOT@/root/home/claude/work/bb42_data.json with logical ell = 1 = 'L row 0' (row index ``row`` of
     the six 'rows' logicals).  ``schedule`` = (termsX, termsZ), two lists of 8 terms ('L'|'R', i) giving the
     term each check type uses in CX tick 1..8.  Default: BB_SCHED_X, BB_SCHED_Z.
     basis='mixed' (one magic state, set-2 surface-catalyst variant): logical ``row`` of the round-optimal basis

@@ -26,7 +26,7 @@ sys.path.insert(0, HERE)
 
 
 def _protosim_root():
-    for c in (os.environ.get('PROTOSIM'), '/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim', os.getcwd()):
+    for c in (os.environ.get('PROTOSIM'), '@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim', os.getcwd()):
         if c and os.path.isdir(c):
             return c
     raise RuntimeError('protosim not found')

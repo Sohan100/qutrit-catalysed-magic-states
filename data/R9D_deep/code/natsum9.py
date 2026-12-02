@@ -16,7 +16,7 @@ for pre in sys.argv[2:]:
     eng = json.load(open(pre + '.engine.json'))['agg']
     gen = json.load(open(pre + '.gen.json'))
     pir = os.environ.get('NAT_PIR') or gen['pir']
-    for cand in (pir, pir.replace('C:/qcat', os.path.expanduser('~/mnt/qcat')), pir.replace('C:/qcat/data', '/tmp/claude-0/decstudy')):
+    for cand in (pir, pir.replace('@QCAT_ROOT@', os.path.expanduser('~/mnt/qcat')), pir.replace('@QCAT_ROOT@/data', '@QCAT_ROOT@/data')):
         if os.path.exists(cand[:-4] + '.meta.json'):
             pir = cand; break
     meta = json.load(open(pir[:-4] + '.meta.json'))

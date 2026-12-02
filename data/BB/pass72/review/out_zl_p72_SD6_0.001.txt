@@ -1,0 +1,11 @@
+Z_L weight 6 support [7, 8, 9, 15, 16, 18] first CC 19 last TSUM on the support before it 17
+Z_L^1                    faults 6 {"shots": 40, "rows": 40, "ps": 0, "catrule": 0, "lam": 40, "ok": 0}
+Z_L^1 + X2 (stays)       faults 7 {"shots": 40, "rows": 40, "ps": 0, "catrule": 0, "lam": 0, "ok": 40, "F": [1.0], "wrong": 0, "nev": [3], "Fpsi_only": [1.0]}
+Z_L^1 + X3 X4            faults 8 {"shots": 40, "rows": 40, "ps": 0, "catrule": 0, "lam": 0, "ok": 40, "F": [0.25], "wrong": 40, "nev": [0], "Fpsi_only": [0.25]}
+Z_L^1 + X1 X2            faults 8 {"shots": 40, "rows": 40, "ps": 0, "catrule": 0, "lam": 0, "ok": 40, "F": [1.0], "wrong": 0, "nev": [0], "Fpsi_only": [1.0]}
+Z_L^2                    faults 6 {"shots": 40, "rows": 40, "ps": 0, "catrule": 0, "lam": 40, "ok": 0}
+Z_L^2 + X2 (stays)       faults 7 {"shots": 40, "rows": 40, "ps": 0, "catrule": 0, "lam": 40, "ok": 0}
+Z_L^2 + X3 X4            faults 8 {"shots": 40, "rows": 40, "ps": 0, "catrule": 0, "lam": 40, "ok": 0}
+Z_L^2 + X1 X2            faults 8 {"shots": 40, "rows": 40, "ps": 0, "catrule": 0, "lam": 40, "ok": 0}
+X2 alone (stays)         faults 1 {"shots": 40, "rows": 40, "ps": 0, "catrule": 0, "lam": 40, "ok": 0}
+X1 X2 X3 X4              faults 4 {"shots": 40, "rows": 40, "ps": 0, "catrule": 0, "lam": 0, "ok": 40, "F": [0.25], "wrong": 40, "nev": [0], "Fpsi_only": [0.25]}

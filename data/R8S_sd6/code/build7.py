@@ -21,7 +21,7 @@ import sys
 
 import numpy as np
 
-HERE = '/home/claude/work/protosim/protocols'
+HERE = '@QCAT_ROOT@/root/home/claude/work/protosim/protocols'
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)

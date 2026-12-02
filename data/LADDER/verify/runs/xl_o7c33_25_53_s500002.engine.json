@@ -1,0 +1,2 @@
+{"agg":{"mode":"direct","shots":128000,"counts":{"accepted":506,"completed":94246,"aborted":33248,"unsupported":0,"offline_fail":0},"seconds":22.265,"shots_per_s":5749.0,"abort_hist":{"20":5008,"30":5424,"31":4720,"32":4864,"43":4480,"54":4656,"55":4096},"unsupported":{},"n_F":506,"sum_infid":281.25,"sum_infid2":210.9375,"nfired_total":355440,"offline_attempts":0,"lut_miss":0,"q_expansions":0,"q_lazy_resolved":160}
+,"k":-1,"nloc_main":0,"rate_hist":[]}

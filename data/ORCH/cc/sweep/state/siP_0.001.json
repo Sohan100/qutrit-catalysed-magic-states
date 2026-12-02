@@ -1,0 +1,16 @@
+{
+ "family": "siP",
+ "p": "0.001",
+ "phase": "done",
+ "seeds": [
+  140001,
+  140002,
+  140003,
+  140004,
+  140005
+ ],
+ "q0": "1.4e-05",
+ "pick": "1.4e-05",
+ "decided": false,
+ "archive": "@QCAT_ARCHIVE@/sw_train/siP_0.001.tar.zst"
+}

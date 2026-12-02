@@ -13,8 +13,8 @@ R7 = DATA + '/R7D_design'
 ST = R + '/code/stack10'
 q = '1.4e-05'
 z = 'SI1000'
-VARS = {'': {}, 'p1': {'pre_rounds': 1}, 'p2': {'pre_rounds': 2}, 'f': {}, 'p1f': {'pre_rounds': 1}}
-VQR = {'': 0, 'p1': 97, 'p2': 194, 'f': 0, 'p1f': 97}
+VARS = {'': {}, 'p1': {'pre_rounds': 1}, 'p2': {'pre_rounds': 2}, 'f': {}, 'p1f': {'pre_rounds': 1}, 'fxz': {}}
+VQR = {'': 0, 'p1': 97, 'p2': 194, 'f': 0, 'p1f': 97, 'fxz': 0}
 FLIP = ('f', 'p1f')        # variants decoded with the single-flip hand-over enumeration (STACK_FLIP1=1)
 
 
@@ -30,8 +30,10 @@ def genv(var, zero=False):
     e = ['STACK_GROWTH=off2d', 'STACK_GROWTH_D=11']
     if VARS[var]:
         e.append('STACK_GROWTH_KW=' + json.dumps(VARS[var], separators=(',', ':')))
-    if var in FLIP:
-        e.append('STACK_FLIP1=1')
+    if var == 'fxz':
+        e.append('STACK_FLIP1=1')     # single flips in both sectors
+    elif var in FLIP:
+        e.append('STACK_FLIP1=x')     # single-flip hand-over enumeration in the X sector (the Z sector gained nothing)
     if zero:
         e += ['R2I_ZERO_NOISE=1', 'G3BLOCK=4000']
     return e
@@ -82,7 +84,16 @@ if __name__ == '__main__':
     t0 = int(time.time())
     if '--t0' in a:
         i = a.index('--t0'); t0 = int(a[i + 1]); a = a[:i] + a[i + 2:]
-    if kind == 'census':
+    if kind == 'cengrowth':
+        # growth variant on an existing census (out/cen_<base>): zero-noise growth into a variant dir, then the census check
+        base, var = a[0], a[1]
+        W = '%s/out/cen_%s' % (R, base); Wv = W + '_' + var
+        pir = '%s/%srx_%s_0.001.pir' % (W, base, z); tag = '%s/%srx.%s.0.001.s0' % (W, base, z); tv = '%s/%s' % (Wv, os.path.basename(tag))
+        steps = [['tool', 'mkdir', Wv],
+                 py(*([ST + '/envrun.py'] + genv(var, zero=True) + [ST + '/stage.py', 'growth', tag + '::' + tv, pir, q, base + 'rx', z, 'p=0.001'])),
+                 py(R + '/code/census_check10.py', tag, tv, z, '>', Wv + '/census.json')]
+        name = 'cen_%s_%s' % (base, var)
+    elif kind == 'census':
         name, steps = census(a[0], int(a[1]), a[2] if len(a) > 2 else '')
     elif kind == 'growth':
         base, seed, var = a[0], int(a[1]), a[2]

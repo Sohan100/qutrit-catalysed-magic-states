@@ -24,10 +24,10 @@ import time
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-G3SRC = os.environ.get('G3SRC') or next(p for p in ('/tmp/claude-0/scratch/c25/growth3/src',
-                                                    'C:/qcat/root/tmp/claude-0/scratch/c25/growth3/src') if os.path.isdir(p))
-ACODE = os.environ.get('ACODE') or next(p for p in ('/tmp/claude-0/decstudy/A_growth3/code',
-                                                    'C:/qcat/data/A_growth3/code') if os.path.isdir(p))
+G3SRC = os.environ.get('G3SRC') or next(p for p in ('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src',
+                                                    '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src') if os.path.isdir(p))
+ACODE = os.environ.get('ACODE') or next(p for p in ('@QCAT_ROOT@/data/A_growth3/code',
+                                                    '@QCAT_ROOT@/data/A_growth3/code') if os.path.isdir(p))
 sys.path.insert(0, G3SRC)
 sys.path.insert(0, ACODE)
 sys.path.insert(0, HERE)

@@ -4,7 +4,7 @@ engine record) against the predicted sum of est per est decade, with the one-sid
 Operating points (dmc_lib.Point, 90% Poisson limits) of the adopted arm and of the same arm without recovered shots,
 so a recovered class that costs yield below some P shows up as a higher Y@P of the production-only arm.
     python3 cal6.py <out.json> <design> [<design> ...]      (designs dev17l dev22q dev18j dev22j s3a s3as)
-Runs in the laptop sandbox (QROOT ~/mnt/qcat) or on the Windows worker (C:/qcat)."""
+Runs in the laptop sandbox (QROOT ~/mnt/qcat) or on the Windows worker (@QCAT_ROOT@)."""
 import glob
 import json
 import os
@@ -15,8 +15,8 @@ import time
 import numpy as np
 from scipy.stats import poisson
 
-ROOTS = ('C:/qcat', os.path.expanduser('~/mnt/qcat'))
-QROOT = os.environ.get('QROOT') or next((r for r in ROOTS if os.path.isdir(r + '/data')), 'C:/qcat')
+ROOTS = ('@QCAT_ROOT@', os.path.expanduser('~/mnt/qcat'))
+QROOT = os.environ.get('QROOT') or next((r for r in ROOTS if os.path.isdir(r + '/data')), '@QCAT_ROOT@')
 DATA = QROOT + '/data'
 R5 = DATA + '/R5C_campaign'
 sys.path.insert(0, QROOT + '/root/tmp/claude-0/scratch/c25/dmc')

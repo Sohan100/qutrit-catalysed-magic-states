@@ -1,0 +1,31 @@
+{
+ "name": "o7c33",
+ "noise": "SD6",
+ "p": 1e-05,
+ "seed": 300019,
+ "N": 500000,
+ "counts": {
+  "accepted": 472551,
+  "completed": 25875,
+  "aborted": 1574,
+  "unsupported": 0,
+  "offline_fail": 0
+ },
+ "engine_seconds": 41.1678249835968,
+ "analysis_seconds": 38.01989555358887,
+ "q": 9e-07,
+ "nfired_total": 28724,
+ "unsupported": {},
+ "rows": 498426,
+ "rows_loaded": 498426,
+ "kept": 495442,
+ "rej_ps_nonaborted": 0,
+ "rej_pass_rule": 2648,
+ "rej_final_syn": 128,
+ "rej_lambda": 208,
+ "rows_nf0": 472051,
+ "kept_nf0": 472051,
+ "rows_nfpos": 26375,
+ "kept_nfpos": 23391,
+ "not_loaded": 0
+}

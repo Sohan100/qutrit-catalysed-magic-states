@@ -4,7 +4,7 @@
 import sys, os, time, json
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROTO = os.environ.get('PROTOSIM', '/home/claude/work/protosim')
+PROTO = os.environ.get('PROTOSIM', '@QCAT_ROOT@/root/home/claude/work/protosim')
 if not os.path.isdir(PROTO):
     PROTO = os.path.expanduser('~/mnt/qcat/root/home/claude/work/protosim')
 sys.path.insert(0, PROTO); sys.path.insert(0, HERE)

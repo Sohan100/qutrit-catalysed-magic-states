@@ -1,0 +1,16 @@
+until [ -f ../out/prod/p72b.SD6.0.0005.s220101.dec.npz ]; do sleep 60; done; ./stage72.sh SD6 0.0005 220101 && ./stage1b.sh SD6 0.0005 220101 && ./failgap72.sh SD6 0.0005 220101
+until [ -f ../out/prod/p72b.SD6.0.0005.s220102.dec.npz ]; do sleep 60; done; ./stage72.sh SD6 0.0005 220102 && ./stage1b.sh SD6 0.0005 220102 && ./failgap72.sh SD6 0.0005 220102
+until [ -f ../out/prod/p72b.SD6.0.0005.s220103.dec.npz ]; do sleep 60; done; ./stage72.sh SD6 0.0005 220103 && ./stage1b.sh SD6 0.0005 220103 && ./failgap72.sh SD6 0.0005 220103
+until [ -f ../out/prod/p72b.SD6.0.0005.s220104.dec.npz ]; do sleep 60; done; ./stage72.sh SD6 0.0005 220104 && ./stage1b.sh SD6 0.0005 220104 && ./failgap72.sh SD6 0.0005 220104
+until [ -f ../out/prod/p72b.SI1000.0.0005.s220109.dec.npz ]; do sleep 60; done; ./stage72.sh SI1000 0.0005 220109 && ./stage1b.sh SI1000 0.0005 220109 && ./failgap72.sh SI1000 0.0005 220109
+until [ -f ../out/prod/p72b.SI1000.0.0005.s220110.dec.npz ]; do sleep 60; done; ./stage72.sh SI1000 0.0005 220110 && ./stage1b.sh SI1000 0.0005 220110 && ./failgap72.sh SI1000 0.0005 220110
+until [ -f ../out/prod/p72b.SI1000.0.0005.s220111.dec.npz ]; do sleep 60; done; ./stage72.sh SI1000 0.0005 220111 && ./stage1b.sh SI1000 0.0005 220111 && ./failgap72.sh SI1000 0.0005 220111
+until [ -f ../out/prod/p72b.SI1000.0.0005.s220112.dec.npz ]; do sleep 60; done; ./stage72.sh SI1000 0.0005 220112 && ./stage1b.sh SI1000 0.0005 220112 && ./failgap72.sh SI1000 0.0005 220112
+until [ -f ../out/prod/p72b.SD6.0.001.s220105.dec.npz ]; do sleep 60; done; ./stage72.sh SD6 0.001 220105 && ./stage1b.sh SD6 0.001 220105 && ./failgap72.sh SD6 0.001 220105
+until [ -f ../out/prod/p72b.SD6.0.001.s220106.dec.npz ]; do sleep 60; done; ./stage72.sh SD6 0.001 220106 && ./stage1b.sh SD6 0.001 220106 && ./failgap72.sh SD6 0.001 220106
+until [ -f ../out/prod/p72b.SD6.0.001.s220107.dec.npz ]; do sleep 60; done; ./stage72.sh SD6 0.001 220107 && ./stage1b.sh SD6 0.001 220107 && ./failgap72.sh SD6 0.001 220107
+until [ -f ../out/prod/p72b.SD6.0.001.s220108.dec.npz ]; do sleep 60; done; ./stage72.sh SD6 0.001 220108 && ./stage1b.sh SD6 0.001 220108 && ./failgap72.sh SD6 0.001 220108
+until [ -f ../out/prod/p72b.SI1000.0.001.s220113.dec.npz ]; do sleep 60; done; until grep -q "^SI1000 0.001 " stage_thr.txt 2>/dev/null; do sleep 60; done; ./stage72.sh SI1000 0.001 220113 && ./stage1b.sh SI1000 0.001 220113 && ./failgap72.sh SI1000 0.001 220113
+until [ -f ../out/prod/p72b.SI1000.0.001.s220114.dec.npz ]; do sleep 60; done; until grep -q "^SI1000 0.001 " stage_thr.txt 2>/dev/null; do sleep 60; done; ./stage72.sh SI1000 0.001 220114 && ./stage1b.sh SI1000 0.001 220114 && ./failgap72.sh SI1000 0.001 220114
+until [ -f ../out/prod/p72b.SI1000.0.001.s220115.dec.npz ]; do sleep 60; done; until grep -q "^SI1000 0.001 " stage_thr.txt 2>/dev/null; do sleep 60; done; ./stage72.sh SI1000 0.001 220115 && ./stage1b.sh SI1000 0.001 220115 && ./failgap72.sh SI1000 0.001 220115
+until [ -f ../out/prod/p72b.SI1000.0.001.s220116.dec.npz ]; do sleep 60; done; until grep -q "^SI1000 0.001 " stage_thr.txt 2>/dev/null; do sleep 60; done; ./stage72.sh SI1000 0.001 220116 && ./stage1b.sh SI1000 0.001 220116 && ./failgap72.sh SI1000 0.001 220116

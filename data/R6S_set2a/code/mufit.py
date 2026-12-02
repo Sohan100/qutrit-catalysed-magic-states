@@ -8,7 +8,7 @@ sector is empty in every slot but k) / n.  Label free (slot codes only).
 import gzip, json, os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-for _p in ('/tmp/claude-0/decstudy/R4S_set2a/code', os.path.join(HERE, '..', '..', 'R4S_set2a', 'code')):
+for _p in ('@QCAT_ROOT@/data/R4S_set2a/code', os.path.join(HERE, '..', '..', 'R4S_set2a', 'code')):
     if os.path.isdir(_p):
         sys.path.insert(0, _p)
 import r4env  # noqa

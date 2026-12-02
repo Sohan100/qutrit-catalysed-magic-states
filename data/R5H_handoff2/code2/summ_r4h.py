@@ -13,8 +13,8 @@ est = 0.75 min(pwX, .5) + min(pwZ, .5) + est_t.  Volume: (N_total EV_pass + n_pa
 in qubit-rounds, every hand-off run to its end (decisions at the end)."""
 import glob, json, os, sys
 import numpy as np
-for d in ('/tmp/claude-0/scratch/c25/dmc', os.path.expanduser('~/mnt/qcat/root/tmp/claude-0/scratch/c25/dmc'),
-          'C:/qcat/root/tmp/claude-0/scratch/c25/dmc'):
+for d in ('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc', os.path.expanduser('~/mnt/qcat/root/tmp/claude-0/scratch/c25/dmc'),
+          '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc'):
     if os.path.isdir(d):
         sys.path.insert(0, d)
 from dmc_lib import Point
@@ -155,7 +155,7 @@ def main():
             continue
         design, noise, p = label.split('.', 2)
         o, nt, vh, fs = load(files)
-        pirs = [d for d in ('/home/claude/work/protosim/runs/pir', 'C:/qcat/root/home/claude/work/protosim/runs/pir',
+        pirs = [d for d in ('@QCAT_ROOT@/root/home/claude/work/protosim/runs/pir', '@QCAT_ROOT@/root/home/claude/work/protosim/runs/pir',
                             os.path.expanduser('~/mnt/qcat/root/home/claude/work/protosim/runs/pir')) if os.path.isdir(d)]
         HX = np.array(json.load(open('%s/%s_%s_%s.outer.json' % (pirs[0], design, noise, p)))['HX'], dtype=np.uint8)
         safe = safe_set(safe_paths.get(noise), fs)

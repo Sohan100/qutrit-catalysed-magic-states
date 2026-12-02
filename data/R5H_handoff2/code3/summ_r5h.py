@@ -9,8 +9,8 @@ outputs (rule K0 only, cat_ok = residual zero).
 est = 0.75 min(pwX, .5) + min(pwZ, .5) + est_t.  Volume: (N_total EV_pass + n_passOK (V_main + r V_cat) / TPR) / N_acc."""
 import glob, json, os, sys
 import numpy as np
-for d in ('/tmp/claude-0/scratch/c25/dmc', os.path.expanduser('~/mnt/qcat/root/tmp/claude-0/scratch/c25/dmc'),
-          'C:/qcat/root/tmp/claude-0/scratch/c25/dmc'):
+for d in ('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc', os.path.expanduser('~/mnt/qcat/root/tmp/claude-0/scratch/c25/dmc'),
+          '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc'):
     if os.path.isdir(d):
         sys.path.insert(0, d)
 from dmc_lib import Point

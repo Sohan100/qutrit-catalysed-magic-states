@@ -1,0 +1,16 @@
+# seed noise p attempts date folder   (ledger of every engine chunk in data/BB/pass72)
+# screening runs of code/varcmp.py used seeds 11-34 in tmp/var (outside this range, never used for results)
+210001 SD6 0.001 20000 2026-10-26 cal_obsolete_pir (built with an earlier PIR, one catalyst check per gate; used only for the half-cancel diagnosis)
+210002 SD6 0.0005 20000 2026-10-26 cal
+210003 SD6 0.001 40000 2026-10-26 cal
+210004 SI1000 0.0005 20000 2026-10-26 cal
+210005 SI1000 0.001 40000 2026-10-26 cal
+210101 SD6 0.0005 100000 2026-10-26 prod
+210102 SD6 0.0005 100000 2026-10-26 prod
+210103 SD6 0.001 100000 2026-10-26 prod
+210104 SD6 0.001 100000 2026-10-26 prod
+screening runs of screen_all.sh use seed 101 in tmp/var (outside the ledger range, never used for results)
+210105 SI1000 0.0005 100000 2026-10-26 prod
+210106 SI1000 0.0005 100000 2026-10-26 prod
+210107 SI1000 0.001 100000 2026-10-26 prod
+210108 SI1000 0.001 100000 2026-10-26 prod

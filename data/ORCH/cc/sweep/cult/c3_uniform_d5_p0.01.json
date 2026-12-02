@@ -1,0 +1,1 @@
+{"meta": {"noise": "uniform", "d1": 5, "p": 0.01}, "W": 0.02, "n_total": 135593984, "n_acc": 0, "files": [["cloud/uniform_d5_p0.01_s160064.npz", 68354048, 0], ["cloud/uniform_d5_p0.01_s160065.npz", 67239936, 0]], "EV": null, "EV_src": null, "bins": [], "fails": []}

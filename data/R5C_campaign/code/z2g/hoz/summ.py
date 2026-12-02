@@ -9,7 +9,7 @@ Volume per accepted output (qubit-rounds): (N_total EV_pass + sum over pass-OK s
 the point (s2/prod <chunk>.jsonl.vol.json)."""
 import glob, json, os, sys
 import numpy as np
-for d in ('/tmp/claude-0/scratch/c25/dmc', os.path.expanduser('~/mnt/qcat/root/tmp/claude-0/scratch/c25/dmc')):
+for d in ('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc', os.path.expanduser('~/mnt/qcat/root/tmp/claude-0/scratch/c25/dmc')):
     if os.path.isdir(d):
         sys.path.insert(0, d)
 from dmc_lib import Point
@@ -23,7 +23,7 @@ EV_FALLBACK = {('s2k', 'SI1000', '0.001'): 1121.8299613636364, ('s2k', 'SI1000',
 
 
 def ev_pass(design, noise, p):
-    for f in sorted(glob.glob('/tmp/claude-0/scratch/s2/prod/%s.%s.%s.s*.jsonl.vol.json' % (design, noise, p))):
+    for f in sorted(glob.glob('@QCAT_ROOT@/root/tmp/claude-0/scratch/s2/prod/%s.%s.%s.s*.jsonl.vol.json' % (design, noise, p))):
         return json.load(open(f))['EV_rounds']
     return EV_FALLBACK.get((design, noise, p))
 
@@ -71,7 +71,7 @@ def z1_est(o, W, HX):
 
 
 def outer_HX(design, noise, p):
-    for d in ('/home/claude/work/protosim/runs/pir', os.path.expanduser('~/mnt/qcat/root/home/claude/work/protosim/runs/pir')):
+    for d in ('@QCAT_ROOT@/root/home/claude/work/protosim/runs/pir', os.path.expanduser('~/mnt/qcat/root/home/claude/work/protosim/runs/pir')):
         f = '%s/%s_%s_%s.outer.json' % (d, design, noise, p)
         if os.path.exists(f):
             return np.array(json.load(open(f))['HX'], dtype=np.uint8)

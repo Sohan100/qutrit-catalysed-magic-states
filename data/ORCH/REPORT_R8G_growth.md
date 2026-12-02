@@ -72,7 +72,7 @@ Qudits end to end: we need 241 at D = 11 or 449 at D = 15, which becomes 284 and
 - dev18j has no forced S class.
 - G and J double count shots that also hold a pass core, which errs on the side of a higher P.
 
-Everything is in /tmp/claude-0/decstudy/R8G_growth:
+Everything is in @QCAT_ROOT@/data/R8G_growth:
 - NOTES.md
 - code/
 - ana/score.txt

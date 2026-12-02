@@ -4,7 +4,7 @@ must agree shot for shot.
     python3 cmp_k0.py <run_r4h npz> <run_r5h npz> <noise>"""
 import os, sys
 import numpy as np
-for c in ('C:/qcat/data/R5H_handoff2/code3', os.path.expanduser('~/mnt/qcat/data/R5H_handoff2/code3')):
+for c in ('@QCAT_ROOT@/data/R5H_handoff2/code3', os.path.expanduser('~/mnt/qcat/data/R5H_handoff2/code3')):
     if os.path.isdir(c):
         sys.path.insert(0, c)
         D = os.path.dirname(os.path.dirname(c))

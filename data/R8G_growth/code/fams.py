@@ -13,7 +13,7 @@
 import json, sys, os
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, '/home/claude/work/protosim')
+sys.path.insert(0, '@QCAT_ROOT@/root/home/claude/work/protosim')
 from fam_r7h import locmap, all_paulis, qutrit_parts, parse_cat
 from famp import PFam
 

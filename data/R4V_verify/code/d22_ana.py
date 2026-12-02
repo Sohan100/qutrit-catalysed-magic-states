@@ -4,21 +4,21 @@ Arms per chunk, as R2I's r2i_table.py: C = production (t60t, est = 0.75 pwX + pw
 (est + est_cat); C+D = the same with D's decision and est_D on the production shots with est >= thr.
 Paired failures gained and lost at fixed Y per circuit (B0, B1) and summed over the two strata; Y at P; calibration of
 the shots D re-scores, by est_D decade, and of the shots D moves below est 1e-7.
-Runs in the laptop sandbox (QROOT=$HOME/mnt/qcat) or on Windows (QROOT=C:/qcat).
+Runs in the laptop sandbox (QROOT=$HOME/mnt/qcat) or on Windows (QROOT=@QCAT_ROOT@).
     python3 d22_ana.py <cfg_final.json> <d22 dir> <out.json>
 """
 import json, os, sys, glob
 import numpy as np
 from scipy.stats import binom, chi2, poisson
 
-Q = os.environ.get('QROOT', 'C:/qcat')
+Q = os.environ.get('QROOT', '@QCAT_ROOT@')
 FAIL = 1e-6
 YS = (0.30, 0.25, 0.20, 0.15, 0.10)
 BINS = ((0, 1e-9), (1e-9, 1e-8), (1e-8, 1e-7), (1e-7, 1e-6), (1e-6, 1e-5), (1e-5, 1e-4), (1e-4, 1e-3), (1e-3, 1e-2), (1e-2, 10))
 
 
 def P(p):
-    return p.replace('\\', '/').replace('C:/qcat', Q)
+    return p.replace('\\', '/').replace('@QCAT_ROOT@', Q)
 
 
 def ul(k):

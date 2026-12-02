@@ -4,7 +4,7 @@ In correction mode no catalyst rule stops an attempt early, so a finished attemp
 import os
 import sys
 
-for _p in ('C:/qcat/root/home/claude/work/protosim', 'C:/qcat/data/C_catrule/code', 'C:/qcat/data/R7D_design/code/stack7'):
+for _p in ('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/data/C_catrule/code', '@QCAT_ROOT@/data/R7D_design/code/stack7'):
     if os.path.isdir(_p) and _p not in sys.path:
         sys.path.insert(0, _p)
 import stage_impl  # noqa: E402

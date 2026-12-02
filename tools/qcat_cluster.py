@@ -6,13 +6,13 @@
     py -3 tools/qcat_cluster.py pull [--dry-run]
 
 push   Uploads the code that changed (tools/qcat_files.py decides what is code) to BASE on the cluster's shared home,
-       rewriting C:/qcat to BASE in text files as setup_cluster.sh does. Rebuilds the engine when its source changed,
+       rewriting @QCAT_ROOT@ to BASE in text files as setup_cluster.sh does. Rebuilds the engine when its source changed,
        uploads the input files the jobs read, and queues the jobs. Jobs come from jobs/to_cluster/ unless files or
        folders are given. Each queued job moves to jobs/on_cluster/, so the laptop worker never runs it as well.
 start  Starts one worker on every usable node that has none, with one thread per idle core.
 status Queue counts, live workers and runtimes on the cluster, and what the laptop has waiting or out.
 pull   Downloads every file the cluster wrote under BASE since the last pull (outputs, finished job files, logs) into
-       C:/qcat, rewriting BASE back to C:/qcat in small text files. Each finished job then leaves jobs/on_cluster/,
+       @QCAT_ROOT@, rewriting BASE back to @QCAT_ROOT@ in small text files. Each finished job then leaves jobs/on_cluster/,
        because its job file now sits in jobs/done/ or jobs/failed/ next to its .result.json.
 
 The cluster side was set up once with setup_cluster.sh (see BASE/CLUSTER_NOTES.md). The bridge keeps its own state in
@@ -34,7 +34,7 @@ LIVE = qcat_files.LIVE
 LOCAL_JOBS = LIVE + '/jobs'
 REMOTE_TOOLS = qcat_files.REPO + '/tools/remote'
 
-# Text files get C:/qcat rewritten to BASE on the way up and back on the way down (setup_cluster.sh's list).
+# Text files get @QCAT_ROOT@ rewritten to BASE on the way up and back on the way down (setup_cluster.sh's list).
 PUSH_TEXT = ('.py', '.sh', '.json', '.pir', '.md', '.txt', '.stim')
 PULL_TEXT = ('.json', '.log', '.txt', '.md')
 PULL_TEXT_MAX = 50_000_000
@@ -90,13 +90,13 @@ def sha(data):
 
 
 def to_cluster_bytes(rel, data):
-    if rel.lower().endswith(PUSH_TEXT) and b'C:/qcat' in data:
-        data = data.replace(b'C:/qcat', BASE.encode())
+    if rel.lower().endswith(PUSH_TEXT) and b'@QCAT_ROOT@' in data:
+        data = data.replace(b'@QCAT_ROOT@', BASE.encode())
     return data
 
 
 def local_path(arg):
-    """Map a job argument with placeholders to a local path under C:/qcat, or None."""
+    """Map a job argument with placeholders to a local path under @QCAT_ROOT@, or None."""
     m = {'{DATA}': LIVE + '/data', '{PROTOSIM}': LIVE + '/root/home/claude/work/protosim',
          '{SCRATCH}': LIVE + '/root/tmp/claude-0/scratch', '{ROOT}': LIVE + '/root', '{HOME}': LIVE, '{CODE}': LIVE}
     if '{' not in arg:
@@ -107,7 +107,7 @@ def local_path(arg):
 
 
 def job_inputs(job):
-    """Files under C:/qcat that a job's steps read: arguments naming an existing file, a small folder, or a file prefix
+    """Files under @QCAT_ROOT@ that a job's steps read: arguments naming an existing file, a small folder, or a file prefix
     (like rt_outer.py's circuit prefix). Arguments inside folders the job creates, and redirect targets, are outputs.
     An argument SRC::DST (stage.py's input and output stems) counts as two arguments.
 
@@ -215,7 +215,7 @@ def push(sources, dry_run):
             data = to_cluster_bytes(rel, open(path, 'rb').read())
             key = sha(data)
         elif rel.lower().endswith(PUSH_TEXT) and os.path.getsize(path) <= PULL_TEXT_MAX:
-            # Text inputs (circuit metadata, specs) name files by C:/qcat path too, so they get the same rewrite as
+            # Text inputs (circuit metadata, specs) name files by @QCAT_ROOT@ path too, so they get the same rewrite as
             # code. The "input2" key re-sends text inputs that earlier pushes uploaded unrewritten.
             st = os.stat(path)
             data = to_cluster_bytes(rel, open(path, 'rb').read())
@@ -409,7 +409,7 @@ def download(want, start_ts):
                 continue
             data = tar.extractfile(m).read()
             if m.name.lower().endswith(PULL_TEXT) and len(data) < PULL_TEXT_MAX:
-                data = data.replace(BASE.encode(), b'C:/qcat')
+                data = data.replace(BASE.encode(), b'@QCAT_ROOT@')
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             with open(dst, 'wb') as f:
                 f.write(data)

@@ -4,7 +4,7 @@
 #   B0c  = C's round-1 laptop held-out chunks (production circuits, t60t + C v3 candidate npz): pass arms
 #   B1   = R2I B-circuit chunks with the C stage and the growth stage;  B1p = B-circuit chunks with the C stage only
 import glob, json, os, sys
-H = 'C:/qcat/data'
+H = '@QCAT_ROOT@/data'
 R = H + '/R2I_compact'
 cfg = {'designs': {'dev17l': {'noise': 'SI1000'}, 'dev22q': {'noise': 'SD6'}}}
 for d in cfg['designs']:

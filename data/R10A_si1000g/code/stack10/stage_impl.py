@@ -34,13 +34,13 @@ def _first(*ps):
 
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROTO = _first('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim')
-G3SRC = _first('/tmp/claude-0/scratch/c25/growth3/src', 'C:/qcat/root/tmp/claude-0/scratch/c25/growth3/src')
-CCODE = _first('/tmp/claude-0/decstudy/C_catrule/code', 'C:/qcat/data/C_catrule/code')
+PROTO = _first('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim')
+G3SRC = _first('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src')
+CCODE = _first('@QCAT_ROOT@/data/C_catrule/code', '@QCAT_ROOT@/data/C_catrule/code')
 # R7D: candidate.py comes from R7D's c7 copy (soft catalyst preparation), catpost and the rest from C_catrule
 CCODE0 = CCODE
-CCODE = _first('/tmp/claude-0/decstudy/R7D_design/code/c7', 'C:/qcat/data/R7D_design/code/c7')
-ACODE = _first('/tmp/claude-0/decstudy/A_growth3/code', 'C:/qcat/data/A_growth3/code')
+CCODE = _first('@QCAT_ROOT@/data/R7D_design/code/c7', '@QCAT_ROOT@/data/R7D_design/code/c7')
+ACODE = _first('@QCAT_ROOT@/data/A_growth3/code', '@QCAT_ROOT@/data/A_growth3/code')
 QREC = 2e-2
 CAP = 1e-2
 # R7D: size of the grown rotated code (env STACK_GROWTH_D, default 15)
@@ -200,7 +200,7 @@ class GrowthModels:
         else:
             # R4V: R2L's growth placements (growthv.GrowthV, same interface as growth.Growth), e.g. off2d = the 7x7
             # patch two rows and two columns in from the corner with the new corner blocks split on their diagonal
-            r2l = _first('/tmp/claude-0/decstudy/R2L_growth/code', 'C:/qcat/data/R2L_growth/code',
+            r2l = _first('@QCAT_ROOT@/data/R2L_growth/code', '@QCAT_ROOT@/data/R2L_growth/code',
                          os.path.expanduser('~/mnt/qcat/data/R2L_growth/code'))
             if r2l not in sys.path:
                 sys.path.insert(0, r2l)

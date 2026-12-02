@@ -1,0 +1,13 @@
+# seed purpose date (pass72b review, Oct 28 2026). 230001 onward checked unused against every seeds*.txt under BASE (none in 225000-240000).
+220105 reproduction of production chunk SD6 1e-3 with logf=1 (same seed, no new sampling) 2026-10-28
+230001 sigcheck single-mode draw SD6 1e-3 locations (test range 0-300) 2026-10-28
+230001 sigcheck single mode, one draw per fault, SD6 1e-3 every location (engine seed restarts per block of 1000 locations) 2026-10-28
+230002 sigcheck single mode, one draw per fault, SI1000 1e-3 every location (same convention) 2026-10-28
+220106-220108 220113-220116 reproduction of production chunks at 1e-3 with logf=1 (same seeds, no new sampling) 2026-10-28
+230003 numpy draw of 250 good shots per chunk for failfaults.py 2026-10-28
+230011 screen72r.py variant xmid (outer_ec fmid:1,zevery:3, zevery_full) SD6 1e-3, 100000 attempts, zero mode 200 shots, Tesseract sample 2026-10-28
+230012 screen72r.py variant xmid SI1000 1e-3, 100000 attempts, same 2026-10-28
+230011 230012: the first xmid start failed in the build before the engine ran (zevery round vs colz ancillas); rerun with patch72.py and zskip_end, same seeds 2026-10-28_02:15:21
+230013 engine zero mode 50 shots on the trybuild.py variants (no sampling of noise) 2026-10-28
+230020-230023 numpy draws of stagealt.py rows (SD6 5e-4, SD6 1e-3, SI1000 5e-4, SI1000 1e-3) 2026-10-28
+230030 230031 numpy draws of pickgood.py (good shots for the preset Tesseract comparison, SD6 and SI1000 1e-3) 2026-10-28

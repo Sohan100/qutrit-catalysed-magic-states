@@ -8,7 +8,7 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import hcodes, hsim
 
-ENGINE = 'C:/qcat/root/home/claude/work/protosim/engine/protosim'
+ENGINE = '@QCAT_ROOT@/root/home/claude/work/protosim/engine/protosim'
 
 
 def main():

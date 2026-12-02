@@ -1548,7 +1548,7 @@
  "cat_final": {
   "kind": "qsurf:3:3",
   "code": "qsurf_3x3",
-  "code_path": "C:/qcat/root/home/claude/work/protosim/codes/qsurf_3x3.json",
+  "code_path": "@QCAT_ROOT@/root/home/claude/work/protosim/codes/qsurf_3x3.json",
   "mode": "detect",
   "n": 9,
   "xL": [
@@ -1608,7 +1608,7 @@
     1
    ]
   ],
-  "lut_Z": "C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json",
+  "lut_Z": "@QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json",
   "rule": "lambda = x_L . m mod 3, accept iff lambda = 1 (detect mode: H_X m = 0 enforced by the PS detectors)",
   "final_detectors": [
    208,
@@ -1618,7 +1618,7 @@
   ]
  },
  "written": {
-  "path": "C:/qcat/data/R7D_design/pir/d17O5W2L6_SI1000_0.001.pir",
+  "path": "@QCAT_ROOT@/data/R7D_design/pir/d17O5W2L6_SI1000_0.001.pir",
   "ntick": 187,
   "nloc": 9571,
   "peak_qubits": 55,

@@ -1,0 +1,466 @@
+TRACE 1 seed=1 pir=@QCAT_ROOT@/data/LADDER/pir/o5c33/o5c33_SD6_0.001.pir
+REC 0 tick=5 value=0 ideal=0 flip=0 kind=unlinked
+REC 1 tick=5 value=0 ideal=0 flip=0 kind=unlinked
+REC 2 tick=5 value=0 ideal=0 flip=0 kind=unlinked
+REC 3 tick=5 value=0 ideal=0 flip=0 kind=unlinked
+REC 4 tick=5 value=0 ideal=0 flip=0 kind=unlinked
+REC 5 tick=5 value=0 ideal=0 flip=0 kind=unlinked
+REC 6 tick=5 value=0 ideal=0 flip=0 kind=unlinked
+REC 7 tick=5 value=0 ideal=0 flip=0 kind=unlinked
+REC 8 tick=5 value=0 ideal=0 flip=0 kind=unlinked
+REC 9 tick=5 value=0 ideal=0 flip=0 kind=unlinked
+REC 10 tick=5 value=0 ideal=0 flip=0 kind=unlinked
+REC 11 tick=5 value=0 ideal=0 flip=0 kind=unlinked
+REC 12 tick=5 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 0 kind=OUTX tick=5 rec=13 mask=11000 ideal=0 P=1
+REC 13 tick=5 value=0 ideal=0 flip=0 kind=OUTX
+REC 14 tick=5 value=0 ideal=0 flip=0 kind=OUTX
+REC 15 tick=5 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 1 kind=OUTX tick=5 rec=16 mask=01100 ideal=0 P=1
+REC 16 tick=5 value=0 ideal=0 flip=0 kind=OUTX
+REC 17 tick=5 value=0 ideal=0 flip=0 kind=OUTX
+REC 18 tick=5 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 2 kind=OUTX tick=5 rec=19 mask=00110 ideal=0 P=1
+REC 19 tick=5 value=0 ideal=0 flip=0 kind=OUTX
+REC 20 tick=5 value=0 ideal=0 flip=0 kind=OUTX
+REC 21 tick=5 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 3 kind=OUTX tick=5 rec=22 mask=00011 ideal=0 P=1
+REC 22 tick=5 value=0 ideal=0 flip=0 kind=OUTX
+REC 23 tick=5 value=0 ideal=0 flip=0 kind=OUTX
+DET 0 tick=5 value=0
+DET 1 tick=5 value=0
+DET 2 tick=5 value=0
+DET 3 tick=5 value=0
+DET 4 tick=5 value=0
+DET 5 tick=5 value=0
+DET 6 tick=5 value=0
+DET 7 tick=5 value=0
+DET 8 tick=5 value=0
+DET 9 tick=5 value=0
+DET 10 tick=5 value=0
+DET 11 tick=5 value=0
+CHOICE 4 kind=CAT tick=6 group=catc0 recs=24,25,26,27,28,29,30,31 ideal=0,0,0,0,0,0,0,0 P=1
+REC 24 tick=6 value=0 ideal=0 flip=0 kind=CAT
+REC 25 tick=6 value=0 ideal=0 flip=0 kind=CAT
+REC 26 tick=6 value=0 ideal=0 flip=0 kind=CAT
+REC 27 tick=6 value=0 ideal=0 flip=0 kind=CAT
+REC 28 tick=6 value=0 ideal=0 flip=0 kind=CAT
+REC 29 tick=6 value=0 ideal=0 flip=0 kind=CAT
+REC 30 tick=6 value=0 ideal=0 flip=0 kind=CAT
+REC 31 tick=6 value=0 ideal=0 flip=0 kind=CAT
+DET 36 tick=6 value=0
+DET 37 tick=6 value=0
+DET 38 tick=6 value=0
+DET 39 tick=6 value=0
+REC 32 tick=11 value=0 ideal=0 flip=0 kind=unlinked
+REC 33 tick=11 value=0 ideal=0 flip=0 kind=unlinked
+REC 34 tick=11 value=0 ideal=0 flip=0 kind=unlinked
+REC 35 tick=11 value=0 ideal=0 flip=0 kind=unlinked
+REC 36 tick=11 value=0 ideal=0 flip=0 kind=unlinked
+REC 37 tick=11 value=0 ideal=0 flip=0 kind=unlinked
+REC 38 tick=11 value=0 ideal=0 flip=0 kind=unlinked
+REC 39 tick=11 value=0 ideal=0 flip=0 kind=unlinked
+REC 40 tick=11 value=0 ideal=0 flip=0 kind=unlinked
+REC 41 tick=11 value=0 ideal=0 flip=0 kind=unlinked
+REC 42 tick=11 value=0 ideal=0 flip=0 kind=unlinked
+REC 43 tick=11 value=0 ideal=0 flip=0 kind=unlinked
+REC 44 tick=11 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 5 kind=OUTX tick=11 rec=45 mask=11000 ideal=0 P=1
+REC 45 tick=11 value=0 ideal=0 flip=0 kind=OUTX
+REC 46 tick=11 value=0 ideal=0 flip=0 kind=OUTX
+REC 47 tick=11 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 6 kind=OUTX tick=11 rec=48 mask=01100 ideal=0 P=1
+REC 48 tick=11 value=0 ideal=0 flip=0 kind=OUTX
+REC 49 tick=11 value=0 ideal=0 flip=0 kind=OUTX
+REC 50 tick=11 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 7 kind=OUTX tick=11 rec=51 mask=00110 ideal=0 P=1
+REC 51 tick=11 value=0 ideal=0 flip=0 kind=OUTX
+REC 52 tick=11 value=0 ideal=0 flip=0 kind=OUTX
+REC 53 tick=11 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 8 kind=OUTX tick=11 rec=54 mask=00011 ideal=0 P=1
+REC 54 tick=11 value=0 ideal=0 flip=0 kind=OUTX
+REC 55 tick=11 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 9 kind=CAT tick=11 group=catc1 recs=56,57,58,59,60,61,62,63 ideal=0,0,0,0,0,0,0,0 P=1
+REC 56 tick=11 value=0 ideal=0 flip=0 kind=CAT
+REC 57 tick=11 value=0 ideal=0 flip=0 kind=CAT
+REC 58 tick=11 value=0 ideal=0 flip=0 kind=CAT
+REC 59 tick=11 value=0 ideal=0 flip=0 kind=CAT
+REC 60 tick=11 value=0 ideal=0 flip=0 kind=CAT
+REC 61 tick=11 value=0 ideal=0 flip=0 kind=CAT
+REC 62 tick=11 value=0 ideal=0 flip=0 kind=CAT
+REC 63 tick=11 value=0 ideal=0 flip=0 kind=CAT
+DET 12 tick=11 value=0
+DET 13 tick=11 value=0
+DET 14 tick=11 value=0
+DET 15 tick=11 value=0
+DET 16 tick=11 value=0
+DET 17 tick=11 value=0
+DET 18 tick=11 value=0
+DET 19 tick=11 value=0
+DET 20 tick=11 value=0
+DET 21 tick=11 value=0
+DET 22 tick=11 value=0
+DET 23 tick=11 value=0
+DET 24 tick=11 value=0
+DET 25 tick=11 value=0
+DET 26 tick=11 value=0
+DET 27 tick=11 value=0
+DET 28 tick=11 value=0
+DET 29 tick=11 value=0
+DET 30 tick=11 value=0
+DET 31 tick=11 value=0
+DET 32 tick=11 value=0
+DET 33 tick=11 value=0
+DET 34 tick=11 value=0
+DET 35 tick=11 value=0
+DET 40 tick=11 value=0
+DET 41 tick=11 value=0
+DET 42 tick=11 value=0
+DET 43 tick=11 value=0
+DET 44 tick=11 value=0
+DET 45 tick=11 value=0
+DET 46 tick=11 value=0
+DET 47 tick=11 value=0
+RTDEC id=0 tick=11 kind=LUT3 syndrome=0000 correction=-
+INFO layer_close r=0 X1=000000000 pending_x=000000000 pending_z=000000000
+INFO layer_close r=1 X1=000000000 pending_x=000000000 pending_z=000000000
+INFO layer_close r=2 X1=000000000 pending_x=000000000 pending_z=000000000
+REC 64 tick=18 value=0 ideal=0 flip=0 kind=unlinked
+REC 65 tick=18 value=0 ideal=0 flip=0 kind=unlinked
+DET 48 tick=18 value=0
+DET 49 tick=18 value=0
+REC 66 tick=19 value=0 ideal=0 flip=0 kind=unlinked
+REC 67 tick=19 value=0 ideal=0 flip=0 kind=unlinked
+DET 50 tick=19 value=0
+DET 51 tick=19 value=0
+REC 68 tick=20 value=0 ideal=0 flip=0 kind=unlinked
+REC 69 tick=20 value=0 ideal=0 flip=0 kind=unlinked
+DET 52 tick=20 value=0
+DET 53 tick=20 value=0
+CHOICE 10 kind=CAT tick=22 group=catc2 recs=70,71,72,73,74,75,76,77 ideal=0,0,0,0,0,0,0,0 P=1
+REC 70 tick=22 value=0 ideal=0 flip=0 kind=CAT
+REC 71 tick=22 value=0 ideal=0 flip=0 kind=CAT
+REC 72 tick=22 value=0 ideal=0 flip=0 kind=CAT
+REC 73 tick=22 value=0 ideal=0 flip=0 kind=CAT
+REC 74 tick=22 value=0 ideal=0 flip=0 kind=CAT
+REC 75 tick=22 value=0 ideal=0 flip=0 kind=CAT
+REC 76 tick=22 value=0 ideal=0 flip=0 kind=CAT
+REC 77 tick=22 value=0 ideal=0 flip=0 kind=CAT
+DET 54 tick=22 value=0
+DET 55 tick=22 value=0
+DET 56 tick=22 value=0
+DET 57 tick=22 value=0
+DET 58 tick=22 value=0
+DET 59 tick=22 value=0
+DET 60 tick=22 value=0
+DET 61 tick=22 value=0
+REC 78 tick=24 value=0 ideal=0 flip=0 kind=unlinked
+REC 79 tick=24 value=0 ideal=0 flip=0 kind=unlinked
+REC 80 tick=24 value=0 ideal=0 flip=0 kind=unlinked
+REC 81 tick=24 value=0 ideal=0 flip=0 kind=unlinked
+REC 82 tick=24 value=0 ideal=0 flip=0 kind=unlinked
+REC 83 tick=24 value=0 ideal=0 flip=0 kind=unlinked
+REC 84 tick=24 value=0 ideal=0 flip=0 kind=unlinked
+REC 85 tick=24 value=0 ideal=0 flip=0 kind=unlinked
+REC 86 tick=24 value=0 ideal=0 flip=0 kind=unlinked
+REC 87 tick=24 value=0 ideal=0 flip=0 kind=unlinked
+REC 88 tick=24 value=0 ideal=0 flip=0 kind=unlinked
+REC 89 tick=24 value=0 ideal=0 flip=0 kind=unlinked
+REC 90 tick=24 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 11 kind=OUTX tick=24 rec=91 mask=11000 ideal=0 P=1
+REC 91 tick=24 value=0 ideal=0 flip=0 kind=OUTX
+REC 92 tick=24 value=0 ideal=0 flip=0 kind=OUTX
+REC 93 tick=24 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 12 kind=OUTX tick=24 rec=94 mask=01100 ideal=0 P=1
+REC 94 tick=24 value=0 ideal=0 flip=0 kind=OUTX
+REC 95 tick=24 value=0 ideal=0 flip=0 kind=OUTX
+REC 96 tick=24 value=0 ideal=0 flip=0 kind=OUTX
+REC 97 tick=24 value=0 ideal=0 flip=0 kind=OUTX
+REC 98 tick=24 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 13 kind=OUTX tick=24 rec=99 mask=00011 ideal=0 P=1
+REC 99 tick=24 value=0 ideal=0 flip=0 kind=OUTX
+REC 100 tick=24 value=0 ideal=0 flip=0 kind=OUTX
+DET 62 tick=24 value=0
+DET 63 tick=24 value=0
+DET 64 tick=24 value=0
+DET 65 tick=24 value=0
+DET 66 tick=24 value=0
+DET 67 tick=24 value=0
+DET 68 tick=24 value=0
+DET 69 tick=24 value=0
+DET 70 tick=24 value=0
+DET 71 tick=24 value=0
+DET 72 tick=24 value=0
+DET 73 tick=24 value=0
+DET 74 tick=24 value=0
+DET 75 tick=24 value=0
+DET 76 tick=24 value=0
+DET 77 tick=24 value=0
+DET 78 tick=24 value=0
+DET 79 tick=24 value=0
+DET 80 tick=24 value=0
+DET 81 tick=24 value=0
+DET 82 tick=24 value=0
+DET 83 tick=24 value=0
+DET 84 tick=24 value=0
+INFO layer_close r=3 X1=000000000 pending_x=000000000 pending_z=000000000
+INFO layer_close r=4 X1=000000000 pending_x=000000000 pending_z=000000000
+REC 101 tick=31 value=0 ideal=0 flip=0 kind=unlinked
+REC 102 tick=31 value=0 ideal=0 flip=0 kind=unlinked
+DET 85 tick=31 value=0
+DET 86 tick=31 value=0
+REC 103 tick=32 value=0 ideal=0 flip=0 kind=unlinked
+REC 104 tick=32 value=0 ideal=0 flip=0 kind=unlinked
+DET 87 tick=32 value=0
+DET 88 tick=32 value=0
+CHOICE 14 kind=CAT tick=34 group=catc3 recs=105,106,107,108,109,110,111,112 ideal=0,0,0,0,0,0,0,0 P=1
+REC 105 tick=34 value=0 ideal=0 flip=0 kind=CAT
+REC 106 tick=34 value=0 ideal=0 flip=0 kind=CAT
+REC 107 tick=34 value=0 ideal=0 flip=0 kind=CAT
+REC 108 tick=34 value=0 ideal=0 flip=0 kind=CAT
+REC 109 tick=34 value=0 ideal=0 flip=0 kind=CAT
+REC 110 tick=34 value=0 ideal=0 flip=0 kind=CAT
+REC 111 tick=34 value=0 ideal=0 flip=0 kind=CAT
+REC 112 tick=34 value=0 ideal=0 flip=0 kind=CAT
+DET 89 tick=34 value=0
+DET 90 tick=34 value=0
+DET 91 tick=34 value=0
+DET 92 tick=34 value=0
+DET 93 tick=34 value=0
+DET 94 tick=34 value=0
+DET 95 tick=34 value=0
+DET 96 tick=34 value=0
+REC 113 tick=36 value=0 ideal=0 flip=0 kind=unlinked
+REC 114 tick=36 value=0 ideal=0 flip=0 kind=unlinked
+REC 115 tick=36 value=0 ideal=0 flip=0 kind=unlinked
+REC 116 tick=36 value=0 ideal=0 flip=0 kind=unlinked
+REC 117 tick=36 value=0 ideal=0 flip=0 kind=unlinked
+REC 118 tick=36 value=0 ideal=0 flip=0 kind=unlinked
+REC 119 tick=36 value=0 ideal=0 flip=0 kind=unlinked
+REC 120 tick=36 value=0 ideal=0 flip=0 kind=unlinked
+REC 121 tick=36 value=0 ideal=0 flip=0 kind=unlinked
+REC 122 tick=36 value=0 ideal=0 flip=0 kind=unlinked
+REC 123 tick=36 value=0 ideal=0 flip=0 kind=unlinked
+REC 124 tick=36 value=0 ideal=0 flip=0 kind=unlinked
+REC 125 tick=36 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 15 kind=OUTX tick=36 rec=126 mask=11000 ideal=0 P=1
+REC 126 tick=36 value=0 ideal=0 flip=0 kind=OUTX
+REC 127 tick=36 value=0 ideal=0 flip=0 kind=OUTX
+REC 128 tick=36 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 16 kind=OUTX tick=36 rec=129 mask=01100 ideal=0 P=1
+REC 129 tick=36 value=0 ideal=0 flip=0 kind=OUTX
+REC 130 tick=36 value=0 ideal=0 flip=0 kind=OUTX
+REC 131 tick=36 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 17 kind=OUTX tick=36 rec=132 mask=00110 ideal=0 P=1
+REC 132 tick=36 value=0 ideal=0 flip=0 kind=OUTX
+REC 133 tick=36 value=0 ideal=0 flip=0 kind=OUTX
+REC 134 tick=36 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 18 kind=OUTX tick=36 rec=135 mask=00011 ideal=0 P=1
+REC 135 tick=36 value=0 ideal=0 flip=0 kind=OUTX
+REC 136 tick=36 value=0 ideal=0 flip=0 kind=OUTX
+DET 97 tick=36 value=0
+DET 98 tick=36 value=0
+DET 99 tick=36 value=0
+DET 100 tick=36 value=0
+DET 101 tick=36 value=0
+DET 102 tick=36 value=0
+DET 103 tick=36 value=0
+DET 104 tick=36 value=0
+DET 105 tick=36 value=0
+DET 106 tick=36 value=0
+DET 107 tick=36 value=0
+DET 108 tick=36 value=0
+DET 109 tick=36 value=0
+DET 110 tick=36 value=0
+DET 111 tick=36 value=0
+DET 112 tick=36 value=0
+DET 113 tick=36 value=0
+DET 114 tick=36 value=0
+DET 115 tick=36 value=0
+DET 116 tick=36 value=0
+DET 117 tick=36 value=0
+DET 118 tick=36 value=0
+DET 119 tick=36 value=0
+DET 120 tick=36 value=0
+RTDEC id=1 tick=36 kind=LUT2 syndrome=00 correction=-
+RTDEC id=2 tick=36 kind=LUT2 syndrome=00 correction=-
+RTDEC id=3 tick=36 kind=LUT2 syndrome=00 correction=-
+INFO layer_close r=0 X1=000000000 pending_x=000000000 pending_z=000000000
+INFO layer_close r=1 X1=000000000 pending_x=000000000 pending_z=000000000
+INFO layer_close r=2 X1=000000000 pending_x=000000000 pending_z=000000000
+REC 137 tick=42 value=0 ideal=0 flip=0 kind=unlinked
+REC 138 tick=42 value=0 ideal=0 flip=0 kind=unlinked
+DET 121 tick=42 value=0
+DET 122 tick=42 value=0
+REC 139 tick=43 value=0 ideal=0 flip=0 kind=unlinked
+REC 140 tick=43 value=0 ideal=0 flip=0 kind=unlinked
+DET 123 tick=43 value=0
+DET 124 tick=43 value=0
+REC 141 tick=44 value=0 ideal=0 flip=0 kind=unlinked
+REC 142 tick=44 value=0 ideal=0 flip=0 kind=unlinked
+DET 125 tick=44 value=0
+DET 126 tick=44 value=0
+CHOICE 19 kind=CAT tick=46 group=catc4 recs=143,144,145,146,147,148,149,150 ideal=0,0,0,0,0,0,0,0 P=1
+REC 143 tick=46 value=0 ideal=0 flip=0 kind=CAT
+REC 144 tick=46 value=0 ideal=0 flip=0 kind=CAT
+REC 145 tick=46 value=0 ideal=0 flip=0 kind=CAT
+REC 146 tick=46 value=0 ideal=0 flip=0 kind=CAT
+REC 147 tick=46 value=0 ideal=0 flip=0 kind=CAT
+REC 148 tick=46 value=0 ideal=0 flip=0 kind=CAT
+REC 149 tick=46 value=0 ideal=0 flip=0 kind=CAT
+REC 150 tick=46 value=0 ideal=0 flip=0 kind=CAT
+DET 127 tick=46 value=0
+DET 128 tick=46 value=0
+DET 129 tick=46 value=0
+DET 130 tick=46 value=0
+DET 131 tick=46 value=0
+DET 132 tick=46 value=0
+DET 133 tick=46 value=0
+DET 134 tick=46 value=0
+REC 151 tick=48 value=0 ideal=0 flip=0 kind=unlinked
+REC 152 tick=48 value=0 ideal=0 flip=0 kind=unlinked
+REC 153 tick=48 value=0 ideal=0 flip=0 kind=unlinked
+REC 154 tick=48 value=0 ideal=0 flip=0 kind=unlinked
+REC 155 tick=48 value=0 ideal=0 flip=0 kind=unlinked
+REC 156 tick=48 value=0 ideal=0 flip=0 kind=unlinked
+REC 157 tick=48 value=0 ideal=0 flip=0 kind=unlinked
+REC 158 tick=48 value=0 ideal=0 flip=0 kind=unlinked
+REC 159 tick=48 value=0 ideal=0 flip=0 kind=unlinked
+REC 160 tick=48 value=0 ideal=0 flip=0 kind=unlinked
+REC 161 tick=48 value=0 ideal=0 flip=0 kind=unlinked
+REC 162 tick=48 value=0 ideal=0 flip=0 kind=unlinked
+REC 163 tick=48 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 20 kind=OUTX tick=48 rec=164 mask=11000 ideal=0 P=1
+REC 164 tick=48 value=0 ideal=0 flip=0 kind=OUTX
+REC 165 tick=48 value=0 ideal=0 flip=0 kind=OUTX
+REC 166 tick=48 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 21 kind=OUTX tick=48 rec=167 mask=01100 ideal=0 P=1
+REC 167 tick=48 value=0 ideal=0 flip=0 kind=OUTX
+REC 168 tick=48 value=0 ideal=0 flip=0 kind=OUTX
+REC 169 tick=48 value=0 ideal=0 flip=0 kind=OUTX
+REC 170 tick=48 value=0 ideal=0 flip=0 kind=OUTX
+REC 171 tick=48 value=0 ideal=0 flip=0 kind=OUTX
+CHOICE 22 kind=OUTX tick=48 rec=172 mask=00011 ideal=0 P=1
+REC 172 tick=48 value=0 ideal=0 flip=0 kind=OUTX
+REC 173 tick=48 value=0 ideal=0 flip=0 kind=OUTX
+DET 135 tick=48 value=0
+DET 136 tick=48 value=0
+DET 137 tick=48 value=0
+DET 138 tick=48 value=0
+DET 139 tick=48 value=0
+DET 140 tick=48 value=0
+DET 141 tick=48 value=0
+DET 142 tick=48 value=0
+DET 143 tick=48 value=0
+DET 144 tick=48 value=0
+DET 145 tick=48 value=0
+DET 146 tick=48 value=0
+DET 147 tick=48 value=0
+DET 148 tick=48 value=0
+DET 149 tick=48 value=0
+DET 150 tick=48 value=0
+DET 151 tick=48 value=0
+DET 152 tick=48 value=0
+DET 153 tick=48 value=0
+DET 154 tick=48 value=0
+DET 155 tick=48 value=0
+DET 156 tick=48 value=0
+DET 157 tick=48 value=0
+RTDEC id=4 tick=48 kind=LUT2 syndrome=00 correction=-
+RTDEC id=5 tick=48 kind=LUT2 syndrome=00 correction=-
+INFO layer_close r=3 X1=000000000 pending_x=000000000 pending_z=000000000
+INFO layer_close r=4 X1=000000000 pending_x=000000000 pending_z=000000000
+REC 174 tick=55 value=0 ideal=0 flip=0 kind=unlinked
+REC 175 tick=55 value=0 ideal=0 flip=0 kind=unlinked
+DET 158 tick=55 value=0
+DET 159 tick=55 value=0
+REC 176 tick=56 value=0 ideal=0 flip=0 kind=unlinked
+REC 177 tick=56 value=0 ideal=0 flip=0 kind=unlinked
+DET 160 tick=56 value=0
+DET 161 tick=56 value=0
+CHOICE 23 kind=CAT tick=58 group=catc5 recs=178,179,180,181,182,183,184,185 ideal=0,0,0,0,0,0,0,0 P=1
+REC 178 tick=58 value=0 ideal=0 flip=0 kind=CAT
+REC 179 tick=58 value=0 ideal=0 flip=0 kind=CAT
+REC 180 tick=58 value=0 ideal=0 flip=0 kind=CAT
+REC 181 tick=58 value=0 ideal=0 flip=0 kind=CAT
+REC 182 tick=58 value=0 ideal=0 flip=0 kind=CAT
+REC 183 tick=58 value=0 ideal=0 flip=0 kind=CAT
+REC 184 tick=58 value=0 ideal=0 flip=0 kind=CAT
+REC 185 tick=58 value=0 ideal=0 flip=0 kind=CAT
+DET 162 tick=58 value=0
+DET 163 tick=58 value=0
+DET 164 tick=58 value=0
+DET 165 tick=58 value=0
+DET 166 tick=58 value=0
+DET 167 tick=58 value=0
+DET 168 tick=58 value=0
+DET 169 tick=58 value=0
+CHOICE 24 kind=FINAL tick=59 recs=186..194 ideal=112011010 P=0.012345679012345678
+CHOICE 25 kind=COSET tick=59 u=00000 P=1
+REC 186 tick=59 value=1 ideal=1 flip=0 kind=FINAL
+REC 187 tick=59 value=1 ideal=1 flip=0 kind=FINAL
+REC 188 tick=59 value=2 ideal=2 flip=0 kind=FINAL
+REC 189 tick=59 value=0 ideal=0 flip=0 kind=FINAL
+REC 190 tick=59 value=1 ideal=1 flip=0 kind=FINAL
+REC 191 tick=59 value=1 ideal=1 flip=0 kind=FINAL
+REC 192 tick=59 value=0 ideal=0 flip=0 kind=FINAL
+REC 193 tick=59 value=1 ideal=1 flip=0 kind=FINAL
+REC 194 tick=59 value=0 ideal=0 flip=0 kind=FINAL
+DET 170 tick=59 value=0
+DET 171 tick=59 value=0
+DET 172 tick=59 value=0
+DET 173 tick=59 value=0
+REC 195 tick=65 value=0 ideal=0 flip=0 kind=unlinked
+REC 196 tick=65 value=0 ideal=0 flip=0 kind=unlinked
+REC 197 tick=65 value=0 ideal=0 flip=0 kind=unlinked
+REC 198 tick=65 value=0 ideal=0 flip=0 kind=unlinked
+REC 199 tick=65 value=0 ideal=0 flip=0 kind=unlinked
+REC 200 tick=65 value=0 ideal=0 flip=0 kind=unlinked
+REC 201 tick=65 value=0 ideal=0 flip=0 kind=unlinked
+REC 202 tick=65 value=0 ideal=0 flip=0 kind=unlinked
+REC 203 tick=65 value=0 ideal=0 flip=0 kind=unlinked
+REC 204 tick=65 value=0 ideal=0 flip=0 kind=unlinked
+REC 205 tick=65 value=0 ideal=0 flip=0 kind=unlinked
+REC 206 tick=65 value=0 ideal=0 flip=0 kind=unlinked
+REC 207 tick=65 value=0 ideal=0 flip=0 kind=OUTX
+REC 208 tick=65 value=0 ideal=0 flip=0 kind=OUTX
+REC 209 tick=65 value=0 ideal=0 flip=0 kind=OUTX
+REC 210 tick=65 value=0 ideal=0 flip=0 kind=OUTX
+REC 211 tick=65 value=0 ideal=0 flip=0 kind=OUTX
+REC 212 tick=65 value=0 ideal=0 flip=0 kind=OUTX
+REC 213 tick=65 value=0 ideal=0 flip=0 kind=OUTX
+REC 214 tick=65 value=0 ideal=0 flip=0 kind=OUTX
+REC 215 tick=65 value=0 ideal=0 flip=0 kind=OUTX
+REC 216 tick=65 value=0 ideal=0 flip=0 kind=OUTX
+REC 217 tick=65 value=0 ideal=0 flip=0 kind=OUTX
+REC 218 tick=65 value=0 ideal=0 flip=0 kind=OUTX
+DET 174 tick=65 value=0
+DET 175 tick=65 value=0
+DET 176 tick=65 value=0
+DET 177 tick=65 value=0
+DET 178 tick=65 value=0
+DET 179 tick=65 value=0
+DET 180 tick=65 value=0
+DET 181 tick=65 value=0
+DET 182 tick=65 value=0
+DET 183 tick=65 value=0
+DET 184 tick=65 value=0
+DET 185 tick=65 value=0
+DET 186 tick=65 value=0
+DET 187 tick=65 value=0
+DET 188 tick=65 value=0
+DET 189 tick=65 value=0
+DET 190 tick=65 value=0
+DET 191 tick=65 value=0
+DET 192 tick=65 value=0
+DET 193 tick=65 value=0
+DET 194 tick=65 value=0
+DET 195 tick=65 value=0
+DET 196 tick=65 value=0
+DET 197 tick=65 value=0
+STATUS accepted abort_tick=-1 lambda=1
+FRAMEQ x=0000000000000000000000000000000000000000000000000000000 z=0000000000000000000000000000000000000000000000000000000
+FRAMET x=0000000000000000000000000 z=0000000000000000000000000
+PSI_OUT -0.5 0 0 -0.86602540378443871
+INFO F_strict=0.99999999999999989
+END

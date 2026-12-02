@@ -4,7 +4,7 @@
 import sys, os, json, time
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-for _p in ('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim'):
+for _p in ('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim'):
     if os.path.isdir(_p):
         sys.path.insert(0, _p)
 sys.path.insert(0, HERE)

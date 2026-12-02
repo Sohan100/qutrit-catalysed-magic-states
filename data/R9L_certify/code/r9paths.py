@@ -1,16 +1,16 @@
 # Path table for agent R9L_certify's scripts (copy of R8G's r8paths.py with our own folders): the same code runs on
 # the cloud, in the laptop sandbox and on the Windows worker.  Import first, before any protosim or growth module.
 import os, sys
-if os.path.isdir('C:/qcat/data'):
-    WHERE = 'win'; Q = 'C:/qcat'
-elif os.path.isdir('/home/claude/work/protosim'):
+if os.path.isdir('@QCAT_ROOT@/data'):
+    WHERE = 'win'; Q = '@QCAT_ROOT@'
+elif os.path.isdir('@QCAT_ROOT@/root/home/claude/work/protosim'):
     WHERE = 'cloud'; Q = None
 else:
     WHERE = 'sandbox'; Q = os.path.expanduser('~/mnt/qcat')
 if WHERE == 'cloud':
-    PROTO = '/home/claude/work/protosim'
-    SCRATCH = '/tmp/claude-0/scratch'
-    DATA = '/tmp/claude-0/decstudy'
+    PROTO = '@QCAT_ROOT@/root/home/claude/work/protosim'
+    SCRATCH = '@QCAT_ROOT@/root/tmp/claude-0/scratch'
+    DATA = '@QCAT_ROOT@/data'
     ENGINE = PROTO + '/engine/protosim_v9'
 else:
     PROTO = Q + '/root/home/claude/work/protosim'

@@ -24,7 +24,7 @@ from the data for mu_k (isolated single-slot flags).
 import math, os, sys, re, itertools
 from collections import defaultdict
 import numpy as np
-for _p in ('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim'):
+for _p in ('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim'):
     if os.path.isdir(_p) and _p not in sys.path:
         sys.path.insert(0, _p)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

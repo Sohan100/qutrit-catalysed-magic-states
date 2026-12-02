@@ -1,0 +1,917 @@
+{
+ "name": "o7c33",
+ "noise": "SD6",
+ "shots": 400000,
+ "n_both_accepted_alone": 285656,
+ "n_lambda_only_rejected": 373,
+ "rt": {
+  "rt fired": 283,
+  "no rt": 90
+ },
+ "kinds": [
+  [
+   "QDEP1 column:XZ + QDEP1 outer_data:XZ",
+   22
+  ],
+  [
+   "QDEP1 outer_data:X + QDEP1 outer_data:XZ",
+   20
+  ],
+  [
+   "QDEP1 column:X + QDEP1 outer_data:XZ",
+   19
+  ],
+  [
+   "QDEP1 column:XZ + QXERR outer_anc:X",
+   19
+  ],
+  [
+   "QDEP1 column:X + QDEP1 outer_data:X",
+   17
+  ],
+  [
+   "QDEP1 column:X + QDEP2 outer_anc:XZ",
+   17
+  ],
+  [
+   "QDEP1 column:XZ + QDEP1 outer_data:X",
+   16
+  ],
+  [
+   "QDEP1 column:X + QDEP2 outer_data:XZ",
+   15
+  ],
+  [
+   "QDEP1 outer_data:X + QDEP2 outer_anc:XZ",
+   15
+  ],
+  [
+   "QDEP1 column:X + QXERR outer_anc:X",
+   14
+  ],
+  [
+   "QDEP1 column:XZ + QDEP2 outer_data:XZ",
+   14
+  ],
+  [
+   "QDEP1 outer_data:X + QDEP2 outer_data:XZ",
+   14
+  ],
+  [
+   "QDEP1 outer_data:X + QXERR outer_anc:X",
+   14
+  ],
+  [
+   "QDEP1 outer_data:XZ + QDEP2 outer_data:XZ",
+   13
+  ],
+  [
+   "QDEP1 outer_data:XZ + QXERR outer_anc:X",
+   11
+  ]
+ ],
+ "accepted_with_rt": 10210,
+ "examples": [
+  {
+   "faults": [
+    {
+     "loc": 2756,
+     "op": "QDEP1",
+     "tick": 38,
+     "targets": [
+      31
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "loc": 2870,
+     "op": "QDEP1",
+     "tick": 40,
+     "targets": [
+      25
+     ],
+     "pauli": [
+      1,
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "rt": [
+    [
+     7,
+     [
+      24
+     ]
+    ],
+    [
+     9,
+     [
+      31
+     ]
+    ]
+   ],
+   "rt_entries": [
+    {
+     "id": 7,
+     "column": 3,
+     "qubit": 24,
+     "targets": [
+      24
+     ],
+     "ztargets": [],
+     "tick": 47,
+     "dets": [
+      226,
+      229
+     ],
+     "order": 1,
+     "g1_end": 27,
+     "g2_start": 61
+    },
+    {
+     "id": 9,
+     "column": 4,
+     "qubit": 31,
+     "targets": [
+      31
+     ],
+     "ztargets": [],
+     "tick": 47,
+     "dets": [
+      229,
+      232
+     ],
+     "order": 1,
+     "g1_end": 28,
+     "g2_start": 62
+    }
+   ]
+  },
+  {
+   "faults": [
+    {
+     "loc": 3422,
+     "op": "QDEP1",
+     "tick": 47,
+     "targets": [
+      46
+     ],
+     "pauli": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "loc": 3841,
+     "op": "QDEP1",
+     "tick": 54,
+     "targets": [
+      45
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "rt": [],
+   "rt_entries": []
+  },
+  {
+   "faults": [
+    {
+     "loc": 3528,
+     "op": "QDEP1",
+     "tick": 49,
+     "targets": [
+      30
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "loc": 3770,
+     "op": "QDEP1",
+     "tick": 53,
+     "targets": [
+      39
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "rt": [
+    [
+     10,
+     [
+      31,
+      101
+     ]
+    ]
+   ],
+   "rt_entries": [
+    {
+     "id": 10,
+     "column": 4,
+     "qubit": 31,
+     "targets": [
+      31,
+      101
+     ],
+     "ztargets": [],
+     "tick": 60,
+     "dets": [
+      291,
+      294
+     ],
+     "order": 2,
+     "g1_end": 28,
+     "g2_start": 62
+    }
+   ]
+  },
+  {
+   "faults": [
+    {
+     "loc": 2848,
+     "op": "QDEP1",
+     "tick": 40,
+     "targets": [
+      3
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "loc": 3092,
+     "op": "QDEP2",
+     "tick": 43,
+     "targets": [
+      75,
+      4
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "rt": [],
+   "rt_entries": []
+  },
+  {
+   "faults": [
+    {
+     "loc": 2631,
+     "op": "QDEP1",
+     "tick": 36,
+     "targets": [
+      25
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "loc": 2876,
+     "op": "QDEP1",
+     "tick": 40,
+     "targets": [
+      31
+     ],
+     "pauli": [
+      1,
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "rt": [
+    [
+     7,
+     [
+      24
+     ]
+    ],
+    [
+     9,
+     [
+      31
+     ]
+    ]
+   ],
+   "rt_entries": [
+    {
+     "id": 7,
+     "column": 3,
+     "qubit": 24,
+     "targets": [
+      24
+     ],
+     "ztargets": [],
+     "tick": 47,
+     "dets": [
+      226,
+      229
+     ],
+     "order": 1,
+     "g1_end": 27,
+     "g2_start": 61
+    },
+    {
+     "id": 9,
+     "column": 4,
+     "qubit": 31,
+     "targets": [
+      31
+     ],
+     "ztargets": [],
+     "tick": 47,
+     "dets": [
+      229,
+      232
+     ],
+     "order": 1,
+     "g1_end": 28,
+     "g2_start": 62
+    }
+   ]
+  },
+  {
+   "faults": [
+    {
+     "loc": 3226,
+     "op": "QDEP2",
+     "tick": 45,
+     "targets": [
+      82,
+      17
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "loc": 3649,
+     "op": "QDEP1",
+     "tick": 51,
+     "targets": [
+      32
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "rt": [
+    [
+     8,
+     [
+      24,
+      99,
+      100
+     ]
+    ],
+    [
+     10,
+     [
+      31,
+      101
+     ]
+    ]
+   ],
+   "rt_entries": [
+    {
+     "id": 8,
+     "column": 3,
+     "qubit": 24,
+     "targets": [
+      24,
+      99,
+      100
+     ],
+     "ztargets": [],
+     "tick": 60,
+     "dets": [
+      288,
+      291
+     ],
+     "order": 2,
+     "g1_end": 27,
+     "g2_start": 61
+    },
+    {
+     "id": 10,
+     "column": 4,
+     "qubit": 31,
+     "targets": [
+      31,
+      101
+     ],
+     "ztargets": [],
+     "tick": 60,
+     "dets": [
+      291,
+      294
+     ],
+     "order": 2,
+     "g1_end": 28,
+     "g2_start": 62
+    }
+   ]
+  },
+  {
+   "faults": [
+    {
+     "loc": 3460,
+     "op": "QDEP1",
+     "tick": 48,
+     "targets": [
+      24
+     ],
+     "pauli": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "loc": 3708,
+     "op": "QDEP1",
+     "tick": 52,
+     "targets": [
+      38
+     ],
+     "pauli": [
+      1,
+      1,
+      0,
+      0
+     ]
+    }
+   ],
+   "rt": [
+    [
+     8,
+     [
+      24,
+      99,
+      100
+     ]
+    ],
+    [
+     10,
+     [
+      31,
+      101
+     ]
+    ],
+    [
+     12,
+     [
+      38
+     ]
+    ]
+   ],
+   "rt_entries": [
+    {
+     "id": 8,
+     "column": 3,
+     "qubit": 24,
+     "targets": [
+      24,
+      99,
+      100
+     ],
+     "ztargets": [],
+     "tick": 60,
+     "dets": [
+      288,
+      291
+     ],
+     "order": 2,
+     "g1_end": 27,
+     "g2_start": 61
+    },
+    {
+     "id": 10,
+     "column": 4,
+     "qubit": 31,
+     "targets": [
+      31,
+      101
+     ],
+     "ztargets": [],
+     "tick": 60,
+     "dets": [
+      291,
+      294
+     ],
+     "order": 2,
+     "g1_end": 28,
+     "g2_start": 62
+    },
+    {
+     "id": 12,
+     "column": 5,
+     "qubit": 38,
+     "targets": [
+      38
+     ],
+     "ztargets": [],
+     "tick": 60,
+     "dets": [
+      294,
+      297
+     ],
+     "order": 2,
+     "g1_end": 29,
+     "g2_start": 63
+    }
+   ]
+  },
+  {
+   "faults": [
+    {
+     "loc": 3776,
+     "op": "QDEP1",
+     "tick": 53,
+     "targets": [
+      45
+     ],
+     "pauli": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "loc": 3872,
+     "op": "QXERR",
+     "tick": 55,
+     "targets": [
+      65
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "rt": [
+    [
+     12,
+     [
+      38
+     ]
+    ],
+    [
+     13,
+     [
+      45
+     ]
+    ]
+   ],
+   "rt_entries": [
+    {
+     "id": 12,
+     "column": 5,
+     "qubit": 38,
+     "targets": [
+      38
+     ],
+     "ztargets": [],
+     "tick": 60,
+     "dets": [
+      294,
+      297
+     ],
+     "order": 2,
+     "g1_end": 29,
+     "g2_start": 63
+    },
+    {
+     "id": 13,
+     "column": 6,
+     "qubit": 45,
+     "targets": [
+      45
+     ],
+     "ztargets": [],
+     "tick": 60,
+     "dets": [
+      297,
+      300
+     ],
+     "order": 1,
+     "g1_end": 40,
+     "g2_start": 74
+    }
+   ]
+  },
+  {
+   "faults": [
+    {
+     "loc": 2564,
+     "op": "QXERR",
+     "tick": 36,
+     "targets": [
+      56
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "loc": 3080,
+     "op": "QDEP2",
+     "tick": 43,
+     "targets": [
+      25,
+      63
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "rt": [
+    [
+     6,
+     [
+      17
+     ]
+    ]
+   ],
+   "rt_entries": [
+    {
+     "id": 6,
+     "column": 2,
+     "qubit": 17,
+     "targets": [
+      17
+     ],
+     "ztargets": [],
+     "tick": 47,
+     "dets": [
+      223,
+      226
+     ],
+     "order": 2,
+     "g1_end": 17,
+     "g2_start": 51
+    }
+   ]
+  },
+  {
+   "faults": [
+    {
+     "loc": 2702,
+     "op": "QDEP1",
+     "tick": 37,
+     "targets": [
+      38
+     ],
+     "pauli": [
+      1,
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "loc": 3139,
+     "op": "QDEP2",
+     "tick": 44,
+     "targets": [
+      24,
+      62
+     ],
+     "pauli": [
+      0,
+      0,
+      1,
+      0
+     ]
+    }
+   ],
+   "rt": [
+    [
+     9,
+     [
+      31
+     ]
+    ],
+    [
+     11,
+     [
+      38
+     ]
+    ]
+   ],
+   "rt_entries": [
+    {
+     "id": 9,
+     "column": 4,
+     "qubit": 31,
+     "targets": [
+      31
+     ],
+     "ztargets": [],
+     "tick": 47,
+     "dets": [
+      229,
+      232
+     ],
+     "order": 1,
+     "g1_end": 28,
+     "g2_start": 62
+    },
+    {
+     "id": 11,
+     "column": 5,
+     "qubit": 38,
+     "targets": [
+      38
+     ],
+     "ztargets": [],
+     "tick": 47,
+     "dets": [
+      232,
+      235
+     ],
+     "order": 1,
+     "g1_end": 29,
+     "g2_start": 63
+    }
+   ]
+  },
+  {
+   "faults": [
+    {
+     "loc": 3461,
+     "op": "QDEP1",
+     "tick": 48,
+     "targets": [
+      25
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "loc": 3648,
+     "op": "QDEP1",
+     "tick": 51,
+     "targets": [
+      31
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "rt": [
+    [
+     8,
+     [
+      24,
+      99,
+      100
+     ]
+    ],
+    [
+     10,
+     [
+      31,
+      101
+     ]
+    ]
+   ],
+   "rt_entries": [
+    {
+     "id": 8,
+     "column": 3,
+     "qubit": 24,
+     "targets": [
+      24,
+      99,
+      100
+     ],
+     "ztargets": [],
+     "tick": 60,
+     "dets": [
+      288,
+      291
+     ],
+     "order": 2,
+     "g1_end": 27,
+     "g2_start": 61
+    },
+    {
+     "id": 10,
+     "column": 4,
+     "qubit": 31,
+     "targets": [
+      31,
+      101
+     ],
+     "ztargets": [],
+     "tick": 60,
+     "dets": [
+      291,
+      294
+     ],
+     "order": 2,
+     "g1_end": 28,
+     "g2_start": 62
+    }
+   ]
+  },
+  {
+   "faults": [
+    {
+     "loc": 3694,
+     "op": "QDEP1",
+     "tick": 52,
+     "targets": [
+      24
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "loc": 4234,
+     "op": "QXERR",
+     "tick": 60,
+     "targets": [
+      62
+     ],
+     "pauli": [
+      1,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "rt": [],
+   "rt_entries": []
+  }
+ ]
+}

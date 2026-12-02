@@ -411,7 +411,7 @@ DET 80 PS,CAT,XS,CPREP T 1:108 2:52
 DET 81 PS,CAT,ZS,CPREP T 1:109 2:53
 DET 82 PS,CAT,XS,CPREP T 1:110 2:54
 DET 83 PS,CAT,ZS,CPREP T 1:111 2:55
-RTDEC LUT3 0 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r104 L1 1 r106 L1 1 r109 L1 1 r111
+RTDEC LUT3 0 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r104 L1 1 r106 L1 1 r109 L1 1 r111
 TICK  # 12 (orig 12 main)
 TZ 0 6
 TZI 3
@@ -524,8 +524,8 @@ CX 10 100
 TDEP1 0.001 0 1 2 3 4 5 6 7 8
 QDEP2 0.001 10 100
 QDEP1 0.001 0 1 2 3 4 5 6 7 8 9 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 99
-RTDEC LUT3 1 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r114 L1 1 r116 L1 1 r119 L1 1 r121
-RTDEC LUT3 2 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r115 L1 2 r117 L1 2 r118 L1 2 r120
+RTDEC LUT3 1 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r114 L1 1 r116 L1 1 r119 L1 1 r121
+RTDEC LUT3 2 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r115 L1 2 r117 L1 2 r118 L1 2 r120
 TICK  # 22 (orig 22 main)
 CC 1 10 2 1 99 3 1 100 0
 HDEP2 0.001 10 2 99 3 100 0
@@ -628,8 +628,8 @@ CX 17 102
 TDEP1 0.001 0 1 2 3 4 5 6 7 8
 QDEP2 0.001 17 102
 QDEP1 0.001 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 101
-RTDEC LUT3 3 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r124 L1 1 r126 L1 1 r129 L1 1 r131
-RTDEC LUT3 4 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r125 L1 2 r127 L1 2 r128 L1 2 r130
+RTDEC LUT3 3 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r124 L1 1 r126 L1 1 r129 L1 1 r131
+RTDEC LUT3 4 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r125 L1 2 r127 L1 2 r128 L1 2 r130
 TICK  # 31 (orig 31 main)
 CC 2 17 2 2 101 3 2 102 0
 HDEP2 0.001 17 2 101 3 102 0
@@ -746,8 +746,8 @@ QDEP2 0.001 1 49 3 50 5 51 9 52 11 53 13 54 15 55 17 56 19 57 23 58 25 59 27 60 
 QDEP2 0.001 24 97
 QXERR 0.001 98
 QDEP1 0.001 0 2 4 6 7 21 35 70 71 72 76 84 92
-RTDEC LUT3 5 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r134 L1 1 r136 L1 1 r139 L1 1 r141
-RTDEC LUT3 6 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r135 L1 2 r137 L1 2 r138 L1 2 r140
+RTDEC LUT3 5 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r134 L1 1 r136 L1 1 r139 L1 1 r141
+RTDEC LUT3 6 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r135 L1 2 r137 L1 2 r138 L1 2 r140
 TICK  # 40 (orig 40 main)
 QXERR 0.001 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72
 QZERR 0.001 73
@@ -973,8 +973,8 @@ CX 31 100
 TDEP1 0.001 0 1 2 3 4 5 6 7 8
 QDEP2 0.001 31 100
 QDEP1 0.001 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 99
-RTDEC LUT3 7 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r191 L1 1 r193 L1 1 r196 L1 1 r198
-RTDEC LUT3 8 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r192 L1 2 r194 L1 2 r195 L1 2 r197
+RTDEC LUT3 7 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r191 L1 1 r193 L1 1 r196 L1 1 r198
+RTDEC LUT3 8 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r192 L1 2 r194 L1 2 r195 L1 2 r197
 TICK  # 50 (orig 50 main)
 CC 4 31 2 4 99 3 4 100 0
 HDEP2 0.001 31 2 99 3 100 0
@@ -1077,8 +1077,8 @@ CX 38 102
 TDEP1 0.001 0 1 2 3 4 5 6 7 8
 QDEP2 0.001 38 102
 QDEP1 0.001 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 39 40 41 42 43 44 45 46 47 48 101
-RTDEC LUT3 9 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r201 L1 1 r203 L1 1 r206 L1 1 r208
-RTDEC LUT3 10 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r202 L1 2 r204 L1 2 r205 L1 2 r207
+RTDEC LUT3 9 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r201 L1 1 r203 L1 1 r206 L1 1 r208
+RTDEC LUT3 10 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r202 L1 2 r204 L1 2 r205 L1 2 r207
 TICK  # 59 (orig 59 main)
 CC 5 38 2 5 101 3 5 102 0
 HDEP2 0.001 38 2 101 3 102 0
@@ -1191,8 +1191,8 @@ TDEP1 0.001 0 1 2 3 4 5 6 7 8
 QDEP2 0.001 1 49 3 50 5 51 9 52 11 53 13 54 15 55 17 56 19 57 23 58 25 59 27 60 29 61 31 62 33 63 37 64 39 65 41 66 43 67 45 68 47 69 73 8 74 10 75 12 77 14 78 16 79 18 80 20 81 22 82 24 83 26 85 28 86 30 87 32 88 34 89 36 90 38 91 40 93 42 94 44 96 48
 QXERR 0.001 97
 QDEP1 0.001 0 2 4 6 7 21 35 46 70 71 72 76 84 92
-RTDEC LUT3 11 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r211 L1 1 r213 L1 1 r216 L1 1 r218
-RTDEC LUT3 12 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r212 L1 2 r214 L1 2 r215 L1 2 r217
+RTDEC LUT3 11 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r211 L1 1 r213 L1 1 r216 L1 1 r218
+RTDEC LUT3 12 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r212 L1 2 r214 L1 2 r215 L1 2 r217
 TICK  # 68 (orig 68 main)
 QXERR 0.001 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72
 QZERR 0.001 73
@@ -1435,8 +1435,8 @@ TDEP1 0.001 0 1 2 3 4 5 6 7 8
 QDEP2 0.001 1 49 3 50 5 51 9 52 11 53 13 54 15 55 17 56 19 57 23 58 25 59 27 60 29 61 31 62 33 63 37 64 39 65 41 66 43 67 45 68 47 69 73 8 74 10 75 12 77 14 78 16 79 18 80 20 81 22 82 24 83 26 85 28 86 30 87 32 88 34 89 36 90 38 91 40 93 42 94 44 95 46 96 48
 QXERR 0.001 99
 QDEP1 0.001 0 2 4 6 7 21 35 70 71 72 76 84 92
-RTDEC LUT3 13 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r268 L1 1 r270 L1 1 r273 L1 1 r275
-RTDEC LUT3 14 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r269 L1 2 r271 L1 2 r272 L1 2 r274
+RTDEC LUT3 13 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r268 L1 1 r270 L1 1 r273 L1 1 r275
+RTDEC LUT3 14 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r269 L1 2 r271 L1 2 r272 L1 2 r274
 TICK  # 79 (orig 79 main)
 QXERR 0.001 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72
 QZERR 0.001 73
@@ -1675,8 +1675,8 @@ CX 10 102
 TDEP1 0.001 0 1 2 3 4 5 6 7 8
 QDEP2 0.001 10 102
 QDEP1 0.001 0 1 2 3 4 5 6 7 8 9 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 101
-RTDEC LUT3 15 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r326 L1 1 r328 L1 1 r331 L1 1 r333
-RTDEC LUT3 16 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r327 L1 2 r329 L1 2 r330 L1 2 r332
+RTDEC LUT3 15 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r326 L1 1 r328 L1 1 r331 L1 1 r333
+RTDEC LUT3 16 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r327 L1 2 r329 L1 2 r330 L1 2 r332
 TICK  # 90 (orig 90 main)
 CC 1 10 2 1 101 3 1 102 0
 HDEP2 0.001 10 2 101 3 102 0
@@ -1779,8 +1779,8 @@ CX 17 98
 TDEP1 0.001 0 1 2 3 4 5 6 7 8
 QDEP2 0.001 17 98
 QDEP1 0.001 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 97
-RTDEC LUT3 17 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r336 L1 1 r338 L1 1 r341 L1 1 r343
-RTDEC LUT3 18 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r337 L1 2 r339 L1 2 r340 L1 2 r342
+RTDEC LUT3 17 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r336 L1 1 r338 L1 1 r341 L1 1 r343
+RTDEC LUT3 18 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r337 L1 2 r339 L1 2 r340 L1 2 r342
 TICK  # 99 (orig 99 main)
 CC 2 17 2 2 97 3 2 98 0
 HDEP2 0.001 17 2 97 3 98 0
@@ -1897,8 +1897,8 @@ QDEP2 0.001 1 49 3 50 5 51 9 52 11 53 13 54 15 55 17 56 19 57 23 58 25 59 27 60 
 QDEP2 0.001 24 99
 QXERR 0.001 100
 QDEP1 0.001 0 2 4 6 7 21 35 70 71 72 76 84 92
-RTDEC LUT3 19 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r346 L1 1 r348 L1 1 r351 L1 1 r353
-RTDEC LUT3 20 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r347 L1 2 r349 L1 2 r350 L1 2 r352
+RTDEC LUT3 19 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r346 L1 1 r348 L1 1 r351 L1 1 r353
+RTDEC LUT3 20 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r347 L1 2 r349 L1 2 r350 L1 2 r352
 TICK  # 108 (orig 108 main)
 QXERR 0.001 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72
 QZERR 0.001 73
@@ -2124,8 +2124,8 @@ CX 31 102
 TDEP1 0.001 0 1 2 3 4 5 6 7 8
 QDEP2 0.001 31 102
 QDEP1 0.001 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 101
-RTDEC LUT3 21 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r403 L1 1 r405 L1 1 r408 L1 1 r410
-RTDEC LUT3 22 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r404 L1 2 r406 L1 2 r407 L1 2 r409
+RTDEC LUT3 21 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r403 L1 1 r405 L1 1 r408 L1 1 r410
+RTDEC LUT3 22 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r404 L1 2 r406 L1 2 r407 L1 2 r409
 TICK  # 118 (orig 118 main)
 CC 4 31 2 4 101 3 4 102 0
 HDEP2 0.001 31 2 101 3 102 0
@@ -2228,8 +2228,8 @@ CX 38 98
 TDEP1 0.001 0 1 2 3 4 5 6 7 8
 QDEP2 0.001 38 98
 QDEP1 0.001 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 39 40 41 42 43 44 45 46 47 48 97
-RTDEC LUT3 23 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r413 L1 1 r415 L1 1 r418 L1 1 r420
-RTDEC LUT3 24 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r414 L1 2 r416 L1 2 r417 L1 2 r419
+RTDEC LUT3 23 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r413 L1 1 r415 L1 1 r418 L1 1 r420
+RTDEC LUT3 24 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r414 L1 2 r416 L1 2 r417 L1 2 r419
 TICK  # 127 (orig 127 main)
 CC 5 38 2 5 97 3 5 98 0
 HDEP2 0.001 38 2 97 3 98 0
@@ -2342,8 +2342,8 @@ TDEP1 0.001 0 1 2 3 4 5 6 7 8
 QDEP2 0.001 1 49 3 50 5 51 9 52 11 53 13 54 15 55 17 56 19 57 23 58 25 59 27 60 29 61 31 62 33 63 37 64 39 65 41 66 43 67 45 68 47 69 73 8 74 10 75 12 77 14 78 16 79 18 80 20 81 22 82 24 83 26 85 28 86 30 87 32 88 34 89 36 90 38 91 40 93 42 94 44 96 48
 QXERR 0.001 99
 QDEP1 0.001 0 2 4 6 7 21 35 46 70 71 72 76 84 92
-RTDEC LUT3 25 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r423 L1 1 r425 L1 1 r428 L1 1 r430
-RTDEC LUT3 26 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r424 L1 2 r426 L1 2 r427 L1 2 r429
+RTDEC LUT3 25 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r423 L1 1 r425 L1 1 r428 L1 1 r430
+RTDEC LUT3 26 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r424 L1 2 r426 L1 2 r427 L1 2 r429
 TICK  # 136 (orig 136 main)
 QXERR 0.001 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72
 QZERR 0.001 73
@@ -2568,8 +2568,8 @@ TICK  # 146 (orig 146 main)
 TI 0 1 2 3 4 5 6 7 8
 TDEP1 0.001 0 1 2 3 4 5 6 7 8
 QDEP1 0.001 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48
-RTDEC LUT3 27 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r480 L1 1 r482 L1 1 r485 L1 1 r487
-RTDEC LUT3 28 TABLE C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r481 L1 2 r483 L1 2 r484 L1 2 r486
+RTDEC LUT3 27 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_X.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 1 r480 L1 1 r482 L1 1 r485 L1 1 r487
+RTDEC LUT3 28 TABLE @QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_3x3_Z.json TARGETS 9 0 1 2 3 4 5 6 7 8 SYN 4 L1 2 r481 L1 2 r483 L1 2 r484 L1 2 r486
 TICK  # 147 (orig 147 main)
 TZERR 0.001 0 1 2 3 4 5 6 7 8
 QLINK_FINAL

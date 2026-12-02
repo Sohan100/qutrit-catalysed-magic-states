@@ -6,13 +6,13 @@ and rx circuit B1), all on the same shots:
   +D    D's XZ_hyb (R2M's dport.py, theta 1e-5) on the production shots with est >= theta (estD, FD)
 Paired sign tests per circuit and summed over B0 and B1 at fixed Y, Y at P, calibration of recovered shots by est
 decade (failures against summed est), calibration of the shots D moves below est 1e-7.
-    python3 deep_p4d.py <out.json>        (QROOT = C:/qcat or $HOME/mnt/qcat)
+    python3 deep_p4d.py <out.json>        (QROOT = @QCAT_ROOT@ or $HOME/mnt/qcat)
 """
 import json, os, sys, glob
 import numpy as np
 from scipy.stats import binom, chi2, poisson
 
-Q = os.environ.get('QROOT', 'C:/qcat')
+Q = os.environ.get('QROOT', '@QCAT_ROOT@')
 HO = Q + '/data/R2M_deep/ho'; P4 = Q + '/data/R4V_verify/p4'; DD = Q + '/data/R4V_verify/dd'
 FAIL = 1e-6; CAP = 1e-2
 YS = (0.175, 0.15, 0.125, 0.10, 0.075)

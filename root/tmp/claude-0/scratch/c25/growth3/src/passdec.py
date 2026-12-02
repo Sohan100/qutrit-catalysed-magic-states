@@ -1,6 +1,6 @@
 """The production pass decoders of sets 3a and 3b, applicable to any detector matrix (agent G3).
 
-Line for line the logic of C:/qcat/root/tmp/claude-0/scratch/t60t.py (set 3b: X sector LiftGap2 with window marks and witness
+Line for line the logic of @QCAT_ROOT@/root/tmp/claude-0/scratch/t60t.py (set 3b: X sector LiftGap2 with window marks and witness
 constraints, Z sector LiftGap2 plus the per-shot catalyst transients of post/liftgap_t.py, the output's Z decision
 = matching xor the transient change of the LiftGap2 decision) and t60b.py (set 3a: no transients, Z decision from
 matching, Z gap from LiftGap2), with the policy tl2s of post/soft.py (catalyst side post-selected).  The transient

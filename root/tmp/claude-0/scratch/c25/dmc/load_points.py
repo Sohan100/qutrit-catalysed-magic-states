@@ -6,7 +6,7 @@
 import numpy as np, glob, json, re, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dmc_lib import Point
-S = 'C:/qcat/root/tmp/claude-0/scratch'
+S = '@QCAT_ROOT@/root/tmp/claude-0/scratch'
 EXTRA = [S + '/c25/prod']          # new top-up runs land here (same file layout as c17/prod)
 def eng_shots(f):
     return int(json.load(open(f))['agg']['shots'])

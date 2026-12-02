@@ -1,0 +1,18 @@
+A 1359106
+B 1359108
+brk2_A 1363377
+brk2_B 1363380
+brk3_A 1366475
+brk3_B 1366476
+zl_glaser 2955635
+dec_A 1369885
+dec_B 1369886
+single_glaser 2958011
+zlp72 1375656
+stuckSI 1378497
+stuckSD6 1378499
+stuckcolSI 1378724
+stuckcol_pre2 1379342
+single_hertz_17500 1379802
+single_hertz_26250 1379804
+stopped_glaser_single 2958011 2958013 at 01:51:01 after locs 0-17500

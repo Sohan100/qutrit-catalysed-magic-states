@@ -1,0 +1,1 @@
+{"n": 72, "rounds": 6, "noise": "SD6", "dem": {"n_det": 252, "n_err": 2232, "max_col_degree": 6, "col_degree_hist": {"2": 216, "3": 1368, "4": 216, "5": 216, "6": 216}}, "bposd": {"weight": 6, "obs": 0, "support": [1089, 1095, 1133, 1136, 1147, 1150], "seconds": 34.55388784408569}}

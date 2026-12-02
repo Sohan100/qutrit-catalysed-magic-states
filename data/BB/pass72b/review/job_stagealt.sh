@@ -1,0 +1,3 @@
+#!/bin/bash
+# Reviewer: stagealt.py on the given points in sequence.   job_stagealt.sh "<noise> <p>" ...
+for x in "$@"; do set -- $x; python stagealt.py $1 $2 out/stagealt_$1_$2.json; done

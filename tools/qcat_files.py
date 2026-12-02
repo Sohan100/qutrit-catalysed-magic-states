@@ -12,7 +12,7 @@ The rules follow what the orchestrator put in the first cluster bundle, extended
 import os
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__))).replace('\\', '/')
-LIVE = os.environ.get('QCAT_LIVE', REPO)   # this folder is the live tree; C:/qcat is a junction to it
+LIVE = os.environ.get('QCAT_LIVE', REPO)   # this folder is the live tree; @QCAT_ROOT@ is a junction to it
 
 TOP_FILES = ('worker.py', 'install.py', 'README.md', 'requirements.txt')
 SKIP_DIRS = {'__pycache__', '.git', 'venv', 'venv313', 'jobs', '.pytest_cache', '.mypy_cache', 'node_modules'}

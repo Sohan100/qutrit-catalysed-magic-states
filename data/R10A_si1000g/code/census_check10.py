@@ -2,7 +2,7 @@
     python census_check10.py <tag> <growth out stem> <noise>"""
 import sys, os, json, glob
 import numpy as np
-for p in ('/tmp/claude-0/decstudy/R10A_si1000g/code/stack10', 'C:/qcat/data/R10A_si1000g/code/stack10'):
+for p in ('@QCAT_ROOT@/data/R10A_si1000g/code/stack10', '@QCAT_ROOT@/data/R10A_si1000g/code/stack10'):
     if os.path.isdir(p):
         sys.path.insert(0, p)
 import r2i_table as T

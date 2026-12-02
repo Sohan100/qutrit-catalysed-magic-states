@@ -10,7 +10,7 @@ from fam import locmap
 twin, dpir, q, f1, failf, ri, theta, M, wd = sys.argv[1:10]
 ri = int(ri); theta = float(theta); M = int(M)
 os.makedirs(wd, exist_ok=True)
-E = '/home/claude/work/protosim/engine/protosim_v9'
+E = '@QCAT_ROOT@/root/home/claude/work/protosim/engine/protosim_v9'
 CODE = os.path.dirname(os.path.abspath(__file__))
 lm = locmap(dpir)
 row = [json.loads(l) for l in open(failf)][ri]
@@ -28,7 +28,7 @@ def run(subsets, tag):
     subprocess.run([E, twin, 'direct', 'shots=%d' % (len(subsets) * M), 'seed=%d' % (abs(hash(tag)) % 10 ** 6 + 1), 'abort=1',
                     'forcemulti=' + ff, 'per=%d' % M, 'out=' + out], check=True, stdout=subprocess.DEVNULL)
     subprocess.run(['python3', CODE + '/dec_is.py', dpir, out, q, f1, out + '.npz'], check=True, stdout=subprocess.DEVNULL,
-                   cwd='/home/claude/work/protosim')
+                   cwd='@QCAT_ROOT@/root/home/claude/work/protosim')
     z = np.load(out + '.npz')
     okrows = z['s'][z['ok']]; F = z['F']; est = z['est']
     res = []

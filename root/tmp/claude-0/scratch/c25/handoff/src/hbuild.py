@@ -1,7 +1,7 @@
 """Fault tolerant hand-off of the pass output into a 15 x 15 rotated surface code (agent G12), version 2.
 
     from hbuild import build_handoff
-    H = build_handoff('C:/qcat/root/home/claude/work/protosim/runs/pir/s2k_SI1000_0.001.pir', out_dir)
+    H = build_handoff('@QCAT_ROOT@/root/home/claude/work/protosim/runs/pir/s2k_SI1000_0.001.pir', out_dir)
 
 Circuit (r = d_eff of the pass: 3 for set 1, 6 for set 2a, 5 for set 2b, see D_EFF):
   R_0        one round of the source Z checks (pass schedule).  Its records are the pass decoder's final Z round.
@@ -27,7 +27,7 @@ import numpy as np
 import stim
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-PROTOSIM = 'C:/qcat/root/home/claude/work/protosim'
+PROTOSIM = '@QCAT_ROOT@/root/home/claude/work/protosim'
 if PROTOSIM not in sys.path:
     sys.path.insert(0, PROTOSIM)
 from core.ir import Circuit, NoiseModel  # noqa: E402

@@ -1,0 +1,5 @@
+./cal72b.sh SD6 0.0005 20000 220031
+./cal72b.sh SD6 0.001 40000 220032
+./cal72b.sh SI1000 0.0005 20000 220033
+./cal72b.sh SI1000 0.001 40000 220034
+source ../../decoders/venv/bin/activate && nice -n 10 python calib72.py 30 40 2 > ../logs/calib72.log 2>&1

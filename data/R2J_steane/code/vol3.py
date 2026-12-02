@@ -1,4 +1,4 @@
-# Qudit-rounds per attempt for set 3a (agent R2J_steane), as /tmp/claude-0/decstudy/E_protocol/code/vol.py: live
+# Qudit-rounds per attempt for set 3a (agent R2J_steane), as @QCAT_ROOT@/data/E_protocol/code/vol.py: live
 # qudits per compiled tick from the meta, an attempt stops at its engine abort tick, completed attempts run to the
 # ideal final round (the qudit rule and the posterior both decide after the pass).  A3 restart: the volume up to and
 # including the catalyst preparation round is spent again per restart (upper bound: outer code included).

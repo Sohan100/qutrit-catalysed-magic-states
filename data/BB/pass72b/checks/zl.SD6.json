@@ -1,0 +1,516 @@
+[
+ {
+  "r": 0,
+  "set": "Z_L^1",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 0,
+  "set": "Z_L^1 + X2 (persists)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "r": 0,
+  "set": "Z_L^1 + X3 X4 (gate-2 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 16,
+  "F_values": [
+   0.25
+  ],
+  "gap_wrong_dB": [
+   71.4,
+   71.4,
+   71.4
+  ]
+ },
+ {
+  "r": 0,
+  "set": "Z_L^1 + X1 X2 (gate-1 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "r": 0,
+  "set": "Z_L^2",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 0,
+  "set": "Z_L^2 + X2 (persists)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 0,
+  "set": "Z_L^2 + X3 X4 (gate-2 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 0,
+  "set": "Z_L^2 + X1 X2 (gate-1 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 1,
+  "set": "Z_L^1 + X2 (persists)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "r": 1,
+  "set": "Z_L^1 + X3 X4 (gate-2 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 16,
+  "F_values": [
+   0.25
+  ],
+  "gap_wrong_dB": [
+   71.4,
+   71.4,
+   71.4
+  ]
+ },
+ {
+  "r": 1,
+  "set": "Z_L^1 + X1 X2 (gate-1 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "r": 1,
+  "set": "Z_L^2 + X2 (persists)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 1,
+  "set": "Z_L^2 + X3 X4 (gate-2 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 1,
+  "set": "Z_L^2 + X1 X2 (gate-1 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 2,
+  "set": "Z_L^1 + X2 (persists)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "r": 2,
+  "set": "Z_L^1 + X3 X4 (gate-2 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 16,
+  "F_values": [
+   0.25
+  ],
+  "gap_wrong_dB": [
+   71.4,
+   71.4,
+   71.4
+  ]
+ },
+ {
+  "r": 2,
+  "set": "Z_L^1 + X1 X2 (gate-1 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "r": 2,
+  "set": "Z_L^2 + X2 (persists)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 2,
+  "set": "Z_L^2 + X3 X4 (gate-2 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 2,
+  "set": "Z_L^2 + X1 X2 (gate-1 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 3,
+  "set": "Z_L^1 + X2 (persists)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "r": 3,
+  "set": "Z_L^1 + X3 X4 (gate-2 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 16,
+  "F_values": [
+   0.25
+  ],
+  "gap_wrong_dB": [
+   71.4,
+   71.4,
+   71.4
+  ]
+ },
+ {
+  "r": 3,
+  "set": "Z_L^1 + X1 X2 (gate-1 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "r": 3,
+  "set": "Z_L^2 + X2 (persists)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 3,
+  "set": "Z_L^2 + X3 X4 (gate-2 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 3,
+  "set": "Z_L^2 + X1 X2 (gate-1 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 4,
+  "set": "Z_L^1 + X2 (persists)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "r": 4,
+  "set": "Z_L^1 + X3 X4 (gate-2 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 16,
+  "F_values": [
+   0.25
+  ],
+  "gap_wrong_dB": [
+   71.4,
+   71.4,
+   71.4
+  ]
+ },
+ {
+  "r": 4,
+  "set": "Z_L^1 + X1 X2 (gate-1 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "r": 4,
+  "set": "Z_L^2 + X2 (persists)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 4,
+  "set": "Z_L^2 + X3 X4 (gate-2 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 4,
+  "set": "Z_L^2 + X1 X2 (gate-1 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 5,
+  "set": "Z_L^1 + X2 (persists)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "r": 5,
+  "set": "Z_L^1 + X3 X4 (gate-2 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 16,
+  "F_values": [
+   0.25
+  ],
+  "gap_wrong_dB": [
+   71.4,
+   71.4,
+   71.4
+  ]
+ },
+ {
+  "r": 5,
+  "set": "Z_L^1 + X1 X2 (gate-1 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 0,
+  "ok": 16,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "r": 5,
+  "set": "Z_L^2 + X2 (persists)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 5,
+  "set": "Z_L^2 + X3 X4 (gate-2 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ },
+ {
+  "r": 5,
+  "set": "Z_L^2 + X1 X2 (gate-1 bracket)",
+  "shots": 16,
+  "rows": 16,
+  "ps": 0,
+  "catrule": 0,
+  "lam": 16,
+  "ok": 0,
+  "wrong": 0
+ }
+]

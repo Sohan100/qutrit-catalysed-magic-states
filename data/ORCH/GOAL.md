@@ -252,19 +252,285 @@ R8C s7f p001 x4). Left running (valid SD6): cloud R8C s8f SD6 2e-3 s90802 and s9
 ## Pause and cloud reset (Oct 12 20:05 PDT to Oct 17 00:15 PDT)
 - R10A_si1000g, R8C2_confirm and R9D2_deep all failed at about 20:05 PDT Oct 12 on the weekly usage limit (reset
   Oct 17 00:00 PDT), each after about 30 minutes of work.
-- The cloud container was reset during the pause. Lost: /tmp/claude-0/decstudy (all agent NOTES.md, code, data, ROUND*.md,
-  BRIEF.md, FINAL_STACK.md, VERIFIED.md), /home/claude/work/protosim (cloud builder, engine, runs, report), and
-  /tmp/claude-0/scratch (c25/cult_exact cultivation samples, t60t.py and other shared tools). Rebuilt from the session
+- The cloud container was reset during the pause. Lost: @QCAT_ROOT@/data (all agent NOTES.md, code, data, ROUND*.md,
+  BRIEF.md, FINAL_STACK.md, VERIFIED.md), @QCAT_ROOT@/root/home/claude/work/protosim (cloud builder, engine, runs, report), and
+  @QCAT_ROOT@/root/tmp/claude-0/scratch (c25/cult_exact cultivation samples, t60t.py and other shared tools). Rebuilt from the session
   transcript: this GOAL.md (from 09:40 Oct 12 on) and the final reports of R7D, R7H, R8G, R8S and R9V.
-- Survives on the laptop (C:/qcat, $HOME/mnt/qcat in device_bash): the protosim mirror used by the worker ({PROTOSIM}),
+- Survives on the laptop (@QCAT_ROOT@, $HOME/mnt/qcat in device_bash): the protosim mirror used by the worker ({PROTOSIM}),
   every agent's laptop folder under data/ (code copies, PIRs, outputs, hist summaries), the campaign and cultivation job
   outputs, jobs/ (queue, running, done, failed, hold_*).
 - Laptop not connected at 00:15-00:20 PDT Oct 17.
 RECOVERY PLAN (when the laptop is back):
-  1. Inventory C:/qcat (protosim mirror path, data/ folders, jobs/queue and done since Oct 12, failures).
-  2. Keep all agent notes and reports on the laptop from now on (C:/qcat/data/<agent>/NOTES.md, REPORT.md, and
-     C:/qcat/data/ORCH/GOAL.md), so a cloud reset cannot wipe them. Copy this GOAL.md and the recovered reports there.
+  1. Inventory @QCAT_ROOT@ (protosim mirror path, data/ folders, jobs/queue and done since Oct 12, failures).
+  2. Keep all agent notes and reports on the laptop from now on (@QCAT_ROOT@/data/<agent>/NOTES.md, REPORT.md, and
+     @QCAT_ROOT@/data/ORCH/GOAL.md), so a cloud reset cannot wipe them. Copy this GOAL.md and the recovered reports there.
   3. Restore a cloud workspace from the laptop only where needed (protosim code, rebuild the engine), otherwise work in
      the laptop VM (device_bash) and the Windows worker.
   4. Relaunch R10A (SI1000 compact under GSJ's global rule), R8C2 (SD6 s8f at 5e-4 and 2e-3, cultivation references) and
      R9D2 (deep designs, SD6 first) under the NEW COMPARISON RULES above.
+
+## Recovery done (05:35 PDT Oct 17)
+- Laptop back at 05:22 PDT. The worker was restarted by Sohan at about 03:08 PDT (15 threads), runs CULT jobs, 30 done,
+  0 failed by 05:24. The 15 CULT jobs cut on Oct 13 (1900000450-590) were moved from jobs/running back to jobs/queue.
+- Cloud workspace restored from the laptop: @QCAT_ROOT@/root/home/claude/work/protosim (and thresh) and @QCAT_ROOT@/root/tmp/claude-0/scratch from
+  @QCAT_ROOT@/root (paths rewritten back), engine rebuilt (engine/protosim and engine/protosim_v9, zero mode clean on
+  dev22q), python stim 1.16.0, pymatching 2.4.0, ldpc 2.4.1 (sinter 1.15), highspy, numba. Agent laptop folders
+  (code, R8S data, R10A pir, R8C data, R5C cult sampler) copied to @QCAT_ROOT@/data/<agent>/. Tarballs kept in
+  @QCAT_ROOT@/data/ORCH/restore (root.tgz, code.tgz).
+- GOAL.md and the recovered reports copied to @QCAT_ROOT@/data/ORCH/. From now on agents append their NOTES to the laptop too.
+- 05:40 PDT Oct 17: launched R10A2_si1000g (workflow wiozfdusi, seeds 101001-101999, at most 8 laptop jobs) and
+  R8C3_confirm (workflow ws05bw992, seeds 90001-91999 minus R8C's used ones, at most 6 laptop jobs). R9D2 (deep designs)
+  waits until one of them reports, to keep the weekly usage in check.
+- 05:58 PDT Oct 17: Sohan asked to stop all processes for 15 minutes. Stopped R10A2 (wiozfdusi) and R8C3 (ws05bw992).
+  No agent processes were running in the cloud. The laptop worker can only be stopped at once by Ctrl+C in its window
+  (jobs/STOP waits for the running 55-minute CULT jobs). Resume scheduled for 06:14 PDT.
+- 06:15 PDT Oct 17: pause over. The worker had been stopped (heartbeat 05:59 PDT). Its 15 cut jobs (12 CULT, 3 R8C)
+  went back to jobs/queue. Relaunched R10A2 (workflow wbevl8mnn) and R8C3 (workflow w5p7os8nf), each told to resume from
+  its NOTES.md. Waiting for Sohan to restart the worker.
+- R10A2 first notes (05:50): R10A's s10q (cat_sync, prep_sync, final_merge, soft catalyst preparation, global rule) on
+  1M held-out attempts, per attempt, growth into 11x11: Ymax 0.444, Y@1e-5 0.352 (k4, V/out 5.6k), Y@3e-6 0.189 (a
+  failure near Y 0.19-0.20 caps it). Global twin s7fg 0.275 at 1e-5. Cultivation d1 = 3 SI1000 0.411 / 0.292. Tick
+  profile: s7fg 24 measurement or reset ticks and 1063 resonator-idle locations, s10q 17 and 780.
+
+## 08:20 PDT Oct 17. Cluster batch 1 handed to Sohan
+- Bundle C:\qcat\data\ORCH\cluster\qcat_cluster.tgz (11.3 MB, md5 b107e076bb49e52ba287c19afacd4a78, 1874 entries). 265 jobs:
+  145 CULT (moved on the laptop to jobs/hold_cluster so they never run twice) and 120 CL1 s8f (p=1e-3 x60 seeds 120001+,
+  5e-4 x40 seeds 121001+, 2e-3 x20 seeds 122001+, growth into 11x11). Clean-copy test in /tmp/claude-0/ctest passed for one
+  s8f and one CULT job.
+- Sohan uploads it to ~/LBL on physauth and runs it through his own Claude Code session there with the prompt I gave him.
+  Results come back as results_batch1.tgz into C:\qcat\data\ORCH\cluster\. Then merge CULT .npz into R5C_campaign/cult/out
+  and the CL1 hist/points into the s8f scoreboard.
+- Laptop worker stopped since 05:59 PDT. 14 research jobs wait in jobs/queue (R8C noD, R10A s10q). Asked Sohan to restart it.
+
+## 15:40 UTC (08:40 PDT) Oct 17 check-in
+- Laptop worker still stopped (heartbeat 05:59 PDT). Queue 14 (R8C 6, R10A 8), running 0, no failures today. Cloud disk
+  28 GB free. R8C3 runs s8f 2e-3 chunks on both cloud cores. R10A2 runs s10qc held-out growth with flip1-X.
+- SD6 rows under the new rules (per attempt, tie-safe, R8C3 code/score8c.py, recomputed at this check-in):
+  - 5e-4, s8f 20 chunks (4M attempts) vs cultivation d1=3 uniform (48 files, 82.7M): Y@1e-5 0.6596 (k34) vs 0.7126 (k633),
+    Y@3e-6 0.6561 (k12) vs 0.6752 (k206), Y@1e-6 0.6539 (k4) vs 0.6424 (k68). V/out 2968-2993 vs 7364-8168. At Y 0.6424
+    ours k0 of 2.57M (P90 9.0e-7) vs k68 of 53.1M, p 0.040. At Y 0.6596 ours P 1.06e-5 (k36) vs 2.22e-6 (k153).
+    d1=5: 0.2269/0.2266/0.2264. Cultivation d1=3 wins yield at 1e-5 and 3e-6, ours wins at 1e-6 and on volume (2.7x).
+  - 2e-3, s8f 7 chunks (1.4M) vs cultivation d1=3 uniform (6.21M): ours Y@1e-5 0.0647 (k1 of 90.6k, P90 4.3e-5), 3e-6 and
+    1e-6 at 0.0545 (k0 of 76.3k, P90 3.0e-5), V/out 16.8k-20.0k. Cultivation never reaches 1e-5 (min P 1.47e-5 at Y
+    0.0328, k5). At Y 0.0545 ours k0 vs cult k16 of 340k (P 2.8e-5), p 0.039. d1=5 Ymax 0.0028.
+- SI1000: no new end-to-end rows. R10A2 candidate = s10q pass + flip1-X growth decoder, clean single-fault census and
+  random pair test, held-out runs going. Cultivation SI1000 d3 2e-3 never reaches 1e-5 (min P 1.80e-5, k7, 8.04M).
+- Sent these rows to Sohan at this check-in.
+
+## 18:40 UTC (11:40 PDT) Oct 17 check-in
+- Laptop unreachable (bridge down, agents report since about 09:07-09:25 PDT). Could not check the worker, the queue or
+  results_batch1.tgz, and could not copy GOAL.md there. Cloud disk 27 GB free. Both agents still running.
+- CORRECTION to the 15:40 SD6 2e-3 row (recomputed here with score8c.py): s8f 15 chunks (3.0M) has two confident
+  failures (-71.5 dB s90143, -62.6 dB s90144, the 3-fault catalyst class, x8 from 1e-3). Y@1e-5 0.0527 (k2 of 158k,
+  P 9.5e-6, P90 3.4e-5, V/out 20.6k). 3e-6 and 1e-6 not resolved (only 0.0087, k0 of 26k). Matched yield vs cultivation
+  d1=3 uniform (never below 1.47e-5): 0.0328 1.52e-5 (k2) vs 1.47e-5 (k5), p 0.59. 0.0527 9.5e-6 (k2) vs 2.59e-5 (k15),
+  p 0.051. 0.065 2.0e-5 vs 3.3e-5, p 0.10. Above Y 0.08 cultivation is better (0.10 9.2e-5 vs 4.8e-5).
+- SI1000 1e-3, R10A2 s10q pass + flip1-X growth decoder, fresh held-out 1.2M (101101-4, 101107-8), recomputed here with
+  score10.py: Y@1e-5 0.4012 (k5, P90 1.93e-5, V/out 4920), Y@3e-6 0.3117 (k1, P90 1.04e-5, V/out 6333), Y@1e-6 0.2289
+  (k0, P90 8.38e-6, V/out 8623). Cultivation SI1000 d1=3: 0.411 (k44) / 0.292 (k11) / not reached, V/out 9.3k at 1e-5.
+  Near tie at 1e-5, ours ahead at 3e-6 and 1e-6 (point estimates). Old decoder: 0.352 / 0.189 / 0.189.
+- SI1000 5e-4, R8C3 s10q flip1-X, 4 chunks (800k, preliminary): 0.6711 (k5) / 0.6641 (k2) / 0.6613 (k1), V/out 3.4k,
+  vs cultivation SI1000 d1=3 0.6971 / 0.6710 / 0.6373, V/out 7.3k-8.0k.
+- Sent the correction and the SI1000 rows to Sohan at this check-in.
+
+## ~12:00 PDT Oct 17. R10A2 finished (workflow wbevl8mnn), report saved to R10A_si1000g/REPORT.md
+- Final design for SI1000: s10q pass (R10A, cat_sync, prep_sync, final_merge, cat_prep_info, cat_prep_soft, global rule)
+  + flip1-X growth decoder (stack10/zsplit10.py, STACK_FLIP1=x). Census, random pairs, targeted copy-catalyst pairs clean.
+- Fresh held-out 1.6M (101101-101108), recomputed by me with score10.py: Y@1e-5 0.4016 (k7, P90 1.83e-5, V/out 4916),
+  Y@3e-6 0.3456 (k2, P90 9.6e-6, V/out 5713), Y@1e-6 0.2290 (k0, P90 6.3e-6, V/out 8621). P at Y 0.411 = 1.18e-5 (k9).
+  vs cultivation SI1000 d1=3 0.411 (k44) / 0.292 (k11) / not reached. Lose 1e-5 by 0.009, win 3e-6, 1e-6 unconfirmed.
+  Restart-folded view: cultivation 0.483 at 1e-5 and about 0.34 at 3e-6, so we lose 1e-5 clearly and tie 3e-6 there.
+- Rejected: p1 (extra 7x7 round), fewer catalyst cycles s10e4/s10f4 (2-fault F = 0.5 classes), fin_sync s10f.
+- Open lever per R10A2: about 2.5% more yield at the same failure rate is needed at 1e-5. Copy flags reject 21% of
+  attempts and the catalyst rule 34%. Six of the eight >40 dB failures are pass failures the ideal-round decoder also
+  makes.
+- R10A2's laptop jobs (queue: flip1-X paired re-decodes 101001-5, fresh 101006-8 both ways, census f; hold_R10A: s8f
+  flip1-X re-decodes 88201-3, both-sector flip job) wait for the laptop worker.
+- Launched R11Y_yield (workflow wc9srjf1a, run wf_f347bef2-543, folder R11Y_yield): yield recovery through soft copy
+  flags, the catalyst rule and a combined acceptance score. Primary target SI1000 1e-3 (>= 0.411 at 1e-5, >= 0.292 at
+  3e-6), then SD6 and SI1000 at 5e-4. Seeds: training 103001-103999 / 105001-105499 / 106001-106499, held-out
+  104001-104999 / 105501-105999 / 106501-106999. Cloud only (laptop unreachable), at most 2 heavy processes.
+
+## ~13:00 PDT Oct 17. R8C3 finished (workflow w5p7os8nf), report saved to R8C_confirm/REPORT.md, boards recomputed (code/final.sh)
+- SD6 5e-4 (s8f 4M): 0.6596 (k34) / 0.6561 (k12) / 0.6539 (k4) vs cult d1=3 uniform 0.7126 (k633) / 0.6752 (k206) /
+  0.6424 (k68). Restart-folded: ours 0.699 / 0.696 / 0.693 vs folded 0.786 / 0.745 / 0.709, so folding moves even the
+  1e-6 row to cultivation.
+- SD6 2e-3 (s8f 16 chunks, 3.2M): Y@1e-5 0.0472 (k2, P90 3.5e-5), 3e-6 and 1e-6 unresolved. Cult d1=3 never reaches
+  1e-5 (min P 1.47e-5, k5). Cultivation lower P from Y 0.08 and higher Ymax (0.292 vs 0.180). Floor set by the 3-fault
+  catalyst class (two confident failures, -71.5 and -62.6 dB).
+- SI1000 5e-4 (s10q flip1-X, 13 chunks, 2.6M, seeds 90051-90063): 0.6651 (k21) / 0.6628 (k6) / 0.6388 (k1), V/out 3.4k-3.6k,
+  Ymax 0.685 vs cult SI1000 d1=3 0.697 (k681) / 0.671 (k166) / 0.637 (k88), V/out 7.3k-8.0k. Lose 1e-5, lose 3e-6 by
+  0.008, tie 1e-6. Confident failures at -93.5 and -58.4 dB.
+- SI1000 2e-3 (s10q, 1 chunk 200k, seed 90151): no failure to Y 0.072 (14k kept, P90 1.6e-4), 1.0e-4 (k2) at Y 0.10,
+  Ymax 0.179 vs cult never below 1.8e-5 (k7), 7.1e-5 at 0.10, Ymax 0.272. Unresolved.
+- Verdict: qudits and volume hold everywhere (128 pass, 241-266 end to end vs 453-461, V/out 2.1-2.7x lower). Fidelity
+  and yield together hold only at SD6 1e-3 (near miss at SI1000 1e-3). Limits: Ymax about 0.685 at low p (R11Y works on
+  it) and the 3-fault catalyst class at high p.
+- Unrun: cloud s8f 2e-3 s90135-90138. Laptop queue still holds s8f s90111-90114 and s90011-90012 (R8C), 8 R10A jobs.
+
+## 21:45 UTC (14:45 PDT) Oct 17 check-in
+- Laptop bridge still down (remote-devices tools gone since about 11:40 PDT). Cloud disk 25 GB free. Only R11Y runs
+  (2 growth processes). R10A2 and R8C3 are finished. Their finals went to Sohan at about 12:00 and 13:00 PDT.
+- R11Y (NOTES M0-M7): rejections in s10q at SI1000 1e-3 are copy flags 21.1% and the catalyst rule (early persistent
+  catalyst errors 40% of all rows, fatal without a correction before gate 2). Candidates so far:
+  - PC, a preparation correction (RTDEC LUT3 at t23, no qudits): unflagged production 0.4143 -> 0.4227 on training.
+    Checks clean with SF0 at SI1000 1e-3. Held-out PC chunks 104002+ running (first chunk Ymax 0.4543 vs 0.444).
+  - SF0, keep flagged rows whose catalyst detectors are all silent: on R10A2's spent 1.6M 0.4134 / 0.3559 / 0.2363 (screen
+    only). Clean at SI1000. Rejected at SD6 (held-out confident F = 0 failure at 107.4 dB with two faults, not reproduced
+    by census or pairs).
+  - Rejected: SF1, combined summed-probability score, C with one residual (two confident F = 1/2 failures), three-cycle
+    preparation, PI at SD6 (targeted pairs give F = 0 at 23-32 dB, the cut sits at 25-30 dB).
+  - SD6 5e-4 PC-lite held-out 1.6M: 0.6628 (k13) / 0.6556 (k3) / 0.6548 (k1), a small gain over s8f.
+- No decision-quality scoreboard change yet, so no message to Sohan.
+
+## 00:45 UTC Oct 18 (17:45 PDT Oct 17) check-in. SI1000 1e-3 beats cultivation d1=3 at all three targets (point estimates)
+- Laptop bridge still down. Cloud disk 24 GB free. R11Y runs 2 processes (more 1e-3 PC chunks).
+- R11Y candidate s10qP2 = s10q + PC (preparation correction, RTDEC LUT3 at t23 when both preparation cycles agree)
+  + SF0 (flagged rows kept when every catalyst detector is silent) + flip1-X growth. Checks at SI1000 1e-3 clean: zero
+  mode, census (PC and SF0 rows, full PC census at pass level), random pairs 60k + 600k, targeted pairs 60k + 300k.
+- Held-out SI1000 1e-3, 1.2M (104002, 104003, 104005, 104007, 104009, 104011), recomputed with score10.py on
+  R11Y_yield/data/histSF0_P_1e3.json: Y@1e-5 0.4364 (k6, P90 2.0e-5, V/out 4590), Y@3e-6 0.3660 (k1, P90 8.9e-6, V/out
+  5473), Y@1e-6 0.3577 (k0, P90 5.4e-6, V/out 5601), Ymax 0.4678. At Y 0.411: 6.1e-6 (k4 of 493k). PC alone 0.4239 /
+  0.3553 / 0.3472. vs cultivation SI1000 d1=3 0.411 (k44) / 0.292 (k11) / not reached. Restart-folded: cultivation
+  0.483 at 1e-5, so that row is lost in the folded view.
+- Held-out SI1000 5e-4, 1.2M (106501-106506), recomputed with score8c.py on histSF0_P5.json: 0.6871 (k10) / 0.6824 (k2) /
+  0.6585 (k0, P90 2.9e-6), V/out 3.3k-3.5k vs 0.6971 (k681) / 0.6710 (k166) / 0.6373 (k88). Matched-yield tests not
+  significant (p 0.12-0.40). Folded cultivation 0.755 / 0.727 / 0.691.
+- Caveat: SF0 was rejected at SD6 after a held-out two-fault F = 0 failure (107.4 dB) that census and pairs did not
+  reproduce. Sent all of this to Sohan.
+
+## ~19:40 PDT Oct 17. R11Y finished (workflow wc9srjf1a), report saved to R11Y_yield/REPORT.md
+- Adopted for SI1000: PC (preparation correction, RTDEC at t23 applied in the t25 TZ/TZI tick, negated X-check sign)
+  + SF0 (flagged attempts kept when every catalyst detector is silent) on s10q + flip1-X. Circuit s10qP2 (pir/s10qP2,
+  pir/s10qP2_5). Checks clean: zero mode, full pass census (119,730 rows), growth census of PC rows, random pairs
+  60k + 600k, targeted copy-catalyst pairs 60k + 300k.
+- SI1000 1e-3 held-out 5.0M (25 chunks 104002-104029), recomputed with score10.py: Y@1e-5 0.4300 (k24, P90 1.47e-5,
+  V/out 4661), Y@3e-6 0.3906 (k6, P90 5.39e-6, V/out 5130), Y@1e-6 0.3661 (k2, P90 2.91e-6, V/out 5474), Ymax 0.4682.
+  At cultivation's yields: Y 0.411 P 3.77e-6 (k9 of 2.06M, P90 6.9e-6), Y 0.292 k0 of 1.46M (P90 1.58e-6). Conditional
+  binomial vs cultivation d1=3 (its kept counts taken as k/P, an upper bound, so conservative): p 0.012 at 0.411,
+  0.025 at 0.292. vs the s10q+flip1-X design at Y 0.411: p 0.014. Restart-folded: cultivation 0.483 / 0.342, so we lose
+  1e-5 and win 3e-6 and 1e-6 in that view. One SF0 failure above the 1e-5 cut in 64,277 SF0 rows (42.5 dB).
+- SI1000 5e-4 held-out 1.2M: 0.6871 (k10) / 0.6824 (k2) / 0.6585 (k0) vs 0.6971 / 0.6710 / 0.6373.
+- SD6: no change passed its checks (PI fails targeted pairs, SF0 has a held-out two-fault F = 0 failure). PC-lite at
+  5e-4 0.6628 (k13) / 0.6556 (k3) / 0.6548 (k1), not significant.
+- Rejection classes (SI1000 1e-3): copy flags 21.1%, early persistent catalyst errors 40.0% (Z only 6.4%, X only 5.8%),
+  changed Z checks between preparation cycles 8.4%, C candidates 13.5%. SD6 5e-4: CPREP 5.7%, flags 8.4%, early
+  persistent 14.2%. Open levers: real-time catalyst correction of early persistent errors (Z safe, X needs a posterior,
+  catalyst distance 3), copy flags and resets inside existing MR ticks.
+
+## 07:40 UTC Oct 18 (00:40 PDT). Container restart stopped R12R (workflow wa5kbdi51) at about 00:30 PDT. Files kept.
+- Laptop bridge: MCP back but the device is not connected (one try). Cloud disk 17 GB free.
+- R12R NOTES M0-M8 (19:30 to 00:16 PDT):
+  - SF0 under SI1000 has the SD6 two-fault class (a copy stuck for its last use plus an X^2 on a completing catalyst
+    qutrit), confident F = 0 at 56-102 dB, rate about 1e-8 per attempt. Rule adopted: cap the SF0 rows' growth score at
+    53 dB, so they stay in the 1e-5 and 3e-6 rows and leave the 1e-6 row. SI1000 1e-3 PC + SF0 (cap 53), held-out 5.0M:
+    0.4300 (k24) / 0.3906 (k6) / 0.3555 (k2, P90 3.0e-6).
+  - Real-time catalyst correction: RC-A (every X-check deviation) rejected (two-fault classes at 40-50 dB). X-type
+    correction ruled out (posterior of an X-logical completion 1-3% per row). RC-2 (weight-1 two-check Z syndromes
+    only, RTDEC at the five pass slots, pir/s10qR2, pir/s10qR25, pir/s8fR25) is clean in census and pair tests but its
+    rows fail about 60x more often per row at real noise (three-fault classes): not adopted at 1e-3.
+  - SI1000 5e-4, PC + RC-2 + SF0, held-out 6.0M (108501-108530), recomputed by me with score8c.py and the SF0 cap at
+    53 dB: 0.6998 (k53, P90 1.5e-5) / 0.6939 (k15, P90 5.1e-6) / 0.6530 (k4, P90 2.0e-6), V/out 3.3k-3.5k (uncapped 1e-6
+    row 0.6711 (k5)). vs cultivation SI1000 d1=3 0.6971 (k681) / 0.6710 (k166) / 0.6373 (k88). Matched yield: Y 0.6971
+    5.5e-6 (k29 of 4.18M, P90 8.9e-6) vs 1.0e-5, p 5e-5. Y 0.6710 1.84e-6 (k9) vs 3.18e-6, p 0.028. Y 0.6373 2.0e-7 (k1)
+    vs 1.0e-6, p 0.012. Restart-folded cultivation 0.755 / 0.727 / 0.691, so we lose all three in that view.
+  - Copy flags: per-use flags raise the flag rate. Reading p0 and p2 copies earlier saves about 0.3% per copy. Not built.
+  - Was running at the restart: held-out RC-2 at SI1000 1e-3 (108001-108008) to document it there.
+- SI1000 now beats cultivation d1 = 3 at all three targets at 1e-3 (PC + SF0) and at 5e-4 (PC + RC-2 + SF0), per attempt.
+  The circuit variant depends on p (RC-2 only at 5e-4). SD6 5e-4 is the main remaining gap.
+- Sent the SI1000 5e-4 win, the SF0 cap and the open items to Sohan at 07:45 UTC Oct 18.
+- Relaunched as R12R2_rtcorr (workflow wsecgcwyx, run wf_8e97264e-2dc, same folder R12R_rtcorr): SD6 5e-4 first
+  (PC-lite + RC-2 + SF0 capped on s8f, the s10qP2 family under SD6, the cause of the PI failure), then final capped
+  boards. New seeds if needed: 111001-111999 training, 112001-112999 held-out. Up to about 6 hours.
+
+## 10:40 UTC Oct 18 (03:40 PDT) check-in. SD6 gains from R12R2 (NOTES M9-M20)
+- Container up 3 h (no new restart). Laptop device not connected (one try). Cloud disk 9.1 GB free, falling about
+  2.7 GB per hour (R12R_rtcorr/out/sd6 7.7 GB). If it drops under 4 GB, gzip finished-analysis jsonl (R12R out/t1/*/u,
+  out/ptR/rawfl.jsonl, R11Y out/chkBig/pr/u).
+- SD6 5e-4, adopted PIG0 + PC + RC-2 + SF0 (cap 53) on s8fP2IR2 (fixed before held-out), held-out 6.0M (110001-110030),
+  recomputed with score8c.py: 0.7049 (k54, P90 1.5e-5) / 0.6987 (k14, P90 4.8e-6) / 0.6896 (k5, P90 2.2e-6), V/out 3.0k,
+  vs cultivation uniform d1=3 0.7126 (k633) / 0.6752 (k206) / 0.6424 (k68). Matched yield: 0.6752 8.0e-7 (k4) vs 3.0e-6,
+  p 0.0011. 0.6424 1.9e-7 (k1) vs 8.3e-7, p 0.048. 0.7126 cultivation better. Restart-folded ours 0.7219 / 0.7155 /
+  0.7062 vs 0.7860 / 0.7448 / 0.7086. PIG0 = PI preparation with the Z-change guard, plus Z-change-only rows whose later
+  catalyst detectors are silent. The PI failure at SD6 was a cycle-2 readout error setting a wrong gauge.
+- SD6 1e-3, s8fP2I_0.001 (PI + PC, no RC) with PIG0 + SF0 (cap 53), held-out 3.2M (110501-110516), recomputed with
+  score10.py: 0.4356 (k15) / 0.3499 (k3) / 0.2881 (k1) vs 0.395 / not reached / not reached.
+- Rejected at SD6: RC-A uncapped (about 1e-6 per attempt of confident RC failures), the mixed guard, the s10q family
+  under SD6 (about 0.06 less Ymax). SD6 stuck-copy class of SF0 about 1.7e-7 per attempt at 5e-4 (the 53 dB cap does not
+  remove it at SD6 because the cuts sit at 38-45 dB).
+- Running: round 2 for the SD6 5e-4 1e-5 row, RC-A + PIG0 + SF0 + one-check RC cap at 33 dB (checks passed), held-out
+  110031-110060. Training screen gave Y@1e-5 0.7236 (k3, 400k).
+- Sent the SD6 rows to Sohan at 10:40 UTC.
+
+## 12:30 UTC Oct 18 (05:30 PDT). R12R2 finished (workflow wsecgcwyx). GOAL MET PER ATTEMPT AT 1e-3 AND 5e-4, BOTH NOISE MODELS
+Report saved to R12R_rtcorr/REPORT.md. Every board recomputed by me. SF0 cap 53 dB everywhere. RC only at 5e-4.
+| setting | design, held-out | 1e-5 | 3e-6 | 1e-6 | V/out | cultivation d1=3 |
+| SI1000 1e-3 | PC + SF0, 5.0M (104002-104029) | 0.4300 k24 | 0.3906 k6 | 0.3555 k2 | 4.7k-5.6k | 0.411 / 0.292 / none |
+| SI1000 5e-4 | PC + RC-2 + SF0, 6.0M (108501-108530) | 0.6998 k53 | 0.6939 k15 | 0.6530 k4 | 3.3k-3.5k | 0.6971 / 0.6710 / 0.6373 |
+| SD6 1e-3 | PIG0 + PC + SF0, 3.2M (110501-110516) | 0.4356 k15 | 0.3499 k3 | 0.2881 k1 | 4.1k-6.3k | 0.395 / none / none |
+| SD6 5e-4 | RC-A + one-check cap 33 dB + PIG0 + PC + SF0, 6.0M (110031-110060) | 0.7231 k56 | 0.6853 k11 | 0.6743 k4 | 3.0k-3.2k | 0.7126 / 0.6752 / 0.6424 |
+- SD6 5e-4 matched yield (round 2): 0.7126 4.9e-6 (k26, P90 7.9e-6) vs 1.08e-5, p 5e-7. 0.6752 1.1e-6 (k5, P90 2.3e-6) vs
+  3.0e-6, p 0.004. 0.6424 2.6e-7 (k1, P90 1.0e-6) vs 8.3e-7, p 0.048. Round 1 (RC-2, 110001-110030) 0.7049 / 0.6987 /
+  0.6896 is the other reported board.
+- At cultivation's own yields our 90% limit sits below the target at: SI1000 1e-3 (1e-5 and 3e-6), SI1000 5e-4 (1e-5),
+  SD6 5e-4 (1e-5 and 3e-6). On our own target rows P90 is about 1.5x the target, as for cultivation.
+- Restart-folded view: we lose every 1e-5 row and all three rows at 5e-4. We keep 3e-6 and 1e-6 at 1e-3.
+- Qudits 128 in the pass, 241 or 266 end to end, vs 453 or 461. V/out 2.0-2.6x lower.
+- Open: restart-folded view, 2e-3 (3-fault catalyst class), certification-scale statistics. The cluster batch 1 CL1 jobs
+  run the old s8f and are now obsolete. Its 145 CULT jobs are still useful.
+- No agent running. Asked Sohan what comes next.
+
+## 13:35 UTC Oct 18 (06:35 PDT) check-in
+- Container restarted again (up 0 min at 13:31), files intact. No agent running. Laptop device not connected (one try).
+- Backup for the laptop staged in persistent session storage: /mnt/user-data/outputs/orch/backup_results_2026-10-18.tgz
+  (5.8 MB: GOAL.md, REPORT and NOTES of R10A2, R11Y, R12R, R8C3, their code, final PIRs, LUTs and hist summaries) and
+  /mnt/user-data/outputs/orch/GOAL.md. Commit both to @QCAT_ROOT@/data/ORCH/ when the laptop is back.
+- No new results since the 12:30 UTC message. No further check-ins scheduled. Waiting for Sohan's choice of next step.
+
+## Oct 19 2026, 07:35 PDT. Handoff set up on the physics lab nodes (Claude Code)
+- BASE is `@QCAT_ROOT@` on the physics shared home. The four final boards reproduce exactly.
+- Held-out pools of the four final designs start with SD6 and SI1000 at $5\times10^{-4}$, seeds from 130101, 150 seeds (30M attempts) per design. Seed blocks, settings and the log are in `CC_NOTES.md`.
+- Nodes in use: hertz and glaser (7 cores). Ten more lab nodes refuse our key after a reinstall, and three are down.
+
+## Oct 19 2026, 10:15 PDT. Larger held-out pools at $5\times10^{-4}$, about 50 chunks per design (Claude Code)
+- SD6 (RC-A, one-check cap, PIG0, PC, SF0), pooled 16.6M: 0.7230 (k157) / 0.6850 (k40) / 0.6469 (k10), V/out 2962-3310, against cultivation $d_1=3$ 0.7126 / 0.6752 / 0.6424. At cultivation's yields: $p=9\times10^{-15}$, $5\times10^{-4}$ and 0.09. The $10^{-6}$ row fell from 0.6743 to 0.6469.
+- SI1000 (PC, RC-2, SF0), pooled 16.4M: 0.6999 (k142) / 0.6947 (k41) / 0.6624 (k11), V/out 3301-3488, against 0.6971 / 0.6710 / 0.6373. At cultivation's yields: $p=10^{-13}$, $4\times10^{-7}$ and $10^{-5}$.
+- Restart-folded view: we still lose all three rows at $5\times10^{-4}$. Details in `CC_NOTES.md`. The pools continue to 100 chunks per design.
+
+## Oct 19 2026, 12:45 PDT. Final held-out pools at $5\times10^{-4}$, 100 chunks per design (Claude Code)
+- SD6 (RC-A, one-check cap, PIG0, PC, SF0), pooled 26.0M: 0.7229 (k244) / 0.6847 (k62) / 0.6733 (k21), V/out 2962-3181, against cultivation $d_1=3$ 0.7126 / 0.6752 / 0.6424. At cultivation's yields: $p=7\times10^{-20}$, $1.6\times10^{-6}$ and 0.021. Our pool alone (20.0M) gives 0.7228 / 0.6844 / 0.6468.
+- SI1000 (PC, RC-2, SF0), pooled 26.0M: 0.6999 (k227) / 0.6954 (k66) / 0.6649 (k22), V/out 3301-3475, against 0.6971 / 0.6710 / 0.6373. At cultivation's yields: $p=10^{-21}$, $8\times10^{-10}$ and $10^{-6}$. Our pool alone gives 0.6999 / 0.6955 / 0.6852.
+- The $10^{-6}$ yield rows are sensitive to a few failures, so we read that comparison from the matched-yield test.
+- Restart-folded view: we still lose all three rows at $5\times10^{-4}$ for both noise models.
+- Figures: `cc/figs` (yield against infidelity, its restart-folded view, and a two-point sketch against $p$). Details in `CC_NOTES.md`.
+
+## Oct 20 2026, 02:30 PDT. SD6 at $10^{-3}$, larger held-out pool at 50 chunks (Claude Code)
+- SD6 (PIG0, PC, SF0), pooled 13.2M: 0.4315 (k65) / 0.3372 (k15) / 0.2755 (k4), against cultivation $d_1=3$ 0.395 / none / none. The two lower rows settled from 0.3499 and 0.2881 (k3 and k1 before).
+- At cultivation's yield 0.395 our $P$ is $5.9\times10^{-6}$ with P90 $8.6\times10^{-6}$, below its $10^{-5}$.
+- Restart-folded: we lose $10^{-5}$ (0.4519 against 0.481) and keep the other two. The pool continues to 150 chunks.
+
+## Oct 20 2026, 02:50 PDT. SI1000 at $10^{-3}$, larger held-out pool at 50 chunks (Claude Code)
+- SI1000 (PC, SF0), pooled 15.0M: 0.4285 (k72) / 0.3933 (k21) / 0.3498 (k6), against cultivation $d_1=3$ 0.411 / 0.292 / none. The old rows (0.4300 / 0.3906 / 0.3555) hold.
+- At cultivation's yields our $P$ is $5.3\times10^{-6}$ (P90 $7.5\times10^{-6}$) at 0.411 and $2.3\times10^{-7}$ (P90 $8.9\times10^{-7}$) at 0.292.
+- Restart-folded: we lose $10^{-5}$ (0.4285 against 0.483) and keep the other two. Board script `cc/assemble3_cc.sh`. The pool continues to 150 chunks.
+
+## Oct 20 2026, 10:30 PDT. Final SD6 pool at $10^{-3}$, 150 chunks (Claude Code)
+- SD6 (PIG0, PC, SF0), pooled 33.2M: 0.4344 (k163) / 0.3602 (k41) / 0.2956 (k12), against cultivation $d_1=3$ 0.395 / none / none. The old final rows (0.4356 / 0.3499 / 0.2881) hold. The 50-chunk dip in the lower two rows was noise.
+- At cultivation's yield 0.395 our $P$ is $4.6\times10^{-6}$ with P90 $6.3\times10^{-6}$.
+- Restart-folded: we lose $10^{-5}$ (0.4549 against 0.481) and keep the other two.
+
+## Oct 20 2026, 10:40 PDT. Final SI1000 pool at $10^{-3}$, 150 chunks (Claude Code)
+- SI1000 (PC, SF0), pooled 35.0M: 0.4286 (k171) / 0.3920 (k49) / 0.3441 (k15), against cultivation $d_1=3$ 0.411 / 0.292 / none.
+- At cultivation's yields our $P$ is $5.1\times10^{-6}$ (P90 $6.9\times10^{-6}$) at 0.411 and $6.1\times10^{-7}$ (P90 $1.15\times10^{-6}$) at 0.292.
+- Restart-folded: we lose $10^{-5}$ (0.4286 against 0.483) and keep the other two.
+
+## Oct 20 2026, 12:40 PDT. Final held-out pools at $5\times10^{-4}$ (150 chunks) and $10^{-3}$ (Claude Code)
+- SD6 $5\times10^{-4}$, pooled 36.0M: 0.7229 (k332) / 0.6849 (k85) / 0.6740 (k29) against 0.7126 / 0.6752 / 0.6424. At cultivation's yields $p=2\times10^{-26}$, $4\times10^{-10}$ and $6\times10^{-4}$.
+- SI1000 $5\times10^{-4}$, pooled 36.0M: 0.6999 (k314) / 0.6953 (k91) / 0.6846 (k32) against 0.6971 / 0.6710 / 0.6373. At cultivation's yields $p=10^{-27}$, $5\times10^{-14}$ and $3\times10^{-7}$.
+- SD6 $10^{-3}$, pooled 33.2M: 0.4344 / 0.3602 / 0.2956 against 0.395 / none / none. SI1000 $10^{-3}$, pooled 35.0M: 0.4286 / 0.3920 / 0.3441 against 0.411 / 0.292 / none.
+- We keep all twelve yield rows. Volume per output is 2.2 to 2.6 times lower at $5\times10^{-4}$. In the restart-folded view we lose all three rows at $5\times10^{-4}$ and the $10^{-5}$ row at $10^{-3}$.
+- Graphs: `cc/figs` with every final pool. Next: the sweep in $p$, which waits on the q rule.
+
+## Oct 21 2026, 00:20 PDT. q-rule validation for the sweep in p (Claude Code)
+- Five training chunks per final design at its own $p$, five q each over a factor 16. Yield at $P\le10^{-5}$: sd6RA 0.7207 at every q, siR2 0.7026 at every q, sd6P 0.4349-0.4381, siP 0.4330-0.4334, with 4 to 9 failures at the cut.
+- q does not move the score within a factor 16, so the rule keeps the tuned value everywhere. Suggestion: use $q_0(p)$ scaled linearly with $p$ for the whole sweep and skip the 80 core-hours of tuning. Details in `CC_NOTES.md`.

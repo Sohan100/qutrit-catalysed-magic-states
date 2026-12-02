@@ -13,7 +13,7 @@ import sys
 
 import numpy as np
 
-ACODE = next(p for p in ('/tmp/claude-0/decstudy/A_growth3/code', 'C:/qcat/data/A_growth3/code') if os.path.isdir(p))
+ACODE = next(p for p in ('@QCAT_ROOT@/data/A_growth3/code', '@QCAT_ROOT@/data/A_growth3/code') if os.path.isdir(p))
 if ACODE not in sys.path:
     sys.path.insert(0, ACODE)
 import zsplit_t  # noqa: E402

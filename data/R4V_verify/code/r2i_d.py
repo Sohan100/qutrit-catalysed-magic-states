@@ -25,9 +25,9 @@ def _first(*ps):
 
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROTO = _first('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim')
-DCODE = _first('/tmp/claude-0/decstudy/D_outer/code', os.path.join(HERE, '..', 'dcode'))
-CCODE = _first('/tmp/claude-0/decstudy/C_catrule/code', 'C:/qcat/data/C_catrule/code')
+PROTO = _first('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim')
+DCODE = _first('@QCAT_ROOT@/data/D_outer/code', os.path.join(HERE, '..', 'dcode'))
+CCODE = _first('@QCAT_ROOT@/data/C_catrule/code', '@QCAT_ROOT@/data/C_catrule/code')
 os.environ['PROTOSIM'] = PROTO
 for _p in (PROTO, CCODE, DCODE):
     if _p not in sys.path:

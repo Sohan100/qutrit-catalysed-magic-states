@@ -1,0 +1,2609 @@
+{
+ "format": "protosim-protocol-v1",
+ "set": 4,
+ "variant": "custom",
+ "knobs": {
+  "control": "seq:3",
+  "blocks": "jit",
+  "strip": "unfan:reuse",
+  "outer_ec": "fmid:1",
+  "catalyst": "qr19_steane",
+  "cat_mode": "detect",
+  "outer": "bb72:0",
+  "prep_rounds": 2,
+  "post_rounds": 0,
+  "final_rounds": 0,
+  "cat_prep_cycles": 2,
+  "last_ec": true,
+  "seed": 0,
+  "outer_col": null,
+  "outer_ps": false,
+  "prep_full": true,
+  "cat_ps": "prep",
+  "flag_ps": false,
+  "cat_abs": true,
+  "cat_every": 6,
+  "cat_end": "none",
+  "npool": 12,
+  "cat_anc_sets": 1,
+  "steane_merge": true,
+  "cat_prep_soft": true,
+  "cat_double": true,
+  "pipe": true,
+  "witness": false,
+  "zlocal": false,
+  "tight": true,
+  "col_perm": [
+   0,
+   1,
+   4,
+   2,
+   3,
+   5
+  ],
+  "zevery_full": true,
+  "zskip_end": true,
+  "early_fo": false,
+  "copy_flags": "early",
+  "npool_unfan": null,
+  "alap_resets": true,
+  "keep_copy": false
+ },
+ "noise": "SI1000",
+ "p": 0.001,
+ "deff": 6,
+ "outer": {
+  "name": "bb72c0",
+  "family": "bb",
+  "n": 72,
+  "k": 12,
+  "d": 6,
+  "column": [
+   7,
+   8,
+   27,
+   9,
+   10,
+   29
+  ],
+  "w": 6
+ },
+ "catalyst": {
+  "kind": "qr19_steane",
+  "mode": "detect",
+  "n2": 19,
+  "resources": {
+   "kind": "qr19_steane",
+   "code": "qr_19_1_6",
+   "mode": "detect",
+   "n_data": 19,
+   "ec_ancilla_blocks": 2,
+   "ec_ancilla_qutrits": 38,
+   "factory_qutrits_each": 76,
+   "qutrits_in_circuit": 171,
+   "qutrits_physical_min": 171,
+   "factory_ticks": {
+    "plus": 15,
+    "zero": 15
+   },
+   "factory_twoq_gates": {
+    "plus": 305,
+    "zero": 317
+   },
+   "factory_runs_built": {
+    "plus": 5,
+    "zero": 4
+   },
+   "factory_max_attempts": 50,
+   "ticks_per_round": 4,
+   "data_ticks_per_round": {
+    "twoq": 2,
+    "measurement_idle": 2,
+    "correction": 0
+   },
+   "prepare_ticks": 5,
+   "note": "qutrits_in_circuit: data, A and B output blocks, 3n scratch per factory type (the preparation factory reuses the A scratch). A pipelined machine needs about ceil(factory_ticks / (acceptance * ticks_per_round)) factories of each type to deliver one A and one B block per round; acceptance comes from the engine counters.",
+   "shift_ticks": 1,
+   "final_check_ticks": 1
+  }
+ },
+ "nctrl": 3,
+ "groups": [
+  [
+   0,
+   2,
+   3,
+   4,
+   10,
+   12,
+   14
+  ],
+  [
+   5,
+   7,
+   8,
+   16,
+   17,
+   18
+  ],
+  [
+   1,
+   6,
+   9,
+   11,
+   13,
+   15
+  ]
+ ],
+ "t_ref": {
+  "0": 40,
+  "1": 41,
+  "2": 42,
+  "3": 43,
+  "4": 44,
+  "5": 45
+ },
+ "t_fanout": {
+  "0": 16,
+  "1": 17,
+  "2": 18,
+  "3": 19,
+  "4": 20,
+  "5": 21
+ },
+ "window_start": 16,
+ "chains": {
+  "Z|0": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    36,
+    "OPREP",
+    "diff"
+   ],
+   [
+    162,
+    "PASS",
+    "diff"
+   ],
+   [
+    285,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|1": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    37,
+    "OPREP",
+    "diff"
+   ],
+   [
+    163,
+    "PASS",
+    "diff"
+   ],
+   [
+    286,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|2": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    38,
+    "OPREP",
+    "diff"
+   ],
+   [
+    164,
+    "PASS",
+    "diff"
+   ],
+   [
+    287,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|3": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    39,
+    "OPREP",
+    "diff"
+   ],
+   [
+    165,
+    "PASS",
+    "diff"
+   ],
+   [
+    288,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|4": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    40,
+    "OPREP",
+    "diff"
+   ],
+   [
+    166,
+    "PASS",
+    "diff"
+   ],
+   [
+    289,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|5": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    41,
+    "OPREP",
+    "diff"
+   ],
+   [
+    167,
+    "PASS",
+    "diff"
+   ],
+   [
+    290,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|6": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    42,
+    "OPREP",
+    "diff"
+   ],
+   [
+    168,
+    "PASS",
+    "diff"
+   ],
+   [
+    291,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|7": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    43,
+    "OPREP",
+    "diff"
+   ],
+   [
+    169,
+    "PASS",
+    "diff"
+   ],
+   [
+    292,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|8": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    44,
+    "OPREP",
+    "diff"
+   ],
+   [
+    170,
+    "PASS",
+    "diff"
+   ],
+   [
+    293,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|9": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    45,
+    "OPREP",
+    "diff"
+   ],
+   [
+    171,
+    "PASS",
+    "diff"
+   ],
+   [
+    294,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|10": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    46,
+    "OPREP",
+    "diff"
+   ],
+   [
+    172,
+    "PASS",
+    "diff"
+   ],
+   [
+    295,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|11": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    47,
+    "OPREP",
+    "diff"
+   ],
+   [
+    173,
+    "PASS",
+    "diff"
+   ],
+   [
+    296,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|12": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    48,
+    "OPREP",
+    "diff"
+   ],
+   [
+    174,
+    "PASS",
+    "diff"
+   ],
+   [
+    297,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|13": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    49,
+    "OPREP",
+    "diff"
+   ],
+   [
+    175,
+    "PASS",
+    "diff"
+   ],
+   [
+    298,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|14": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    50,
+    "OPREP",
+    "diff"
+   ],
+   [
+    176,
+    "PASS",
+    "diff"
+   ],
+   [
+    299,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|15": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    51,
+    "OPREP",
+    "diff"
+   ],
+   [
+    177,
+    "PASS",
+    "diff"
+   ],
+   [
+    300,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|16": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    52,
+    "OPREP",
+    "diff"
+   ],
+   [
+    178,
+    "PASS",
+    "diff"
+   ],
+   [
+    301,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|17": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    53,
+    "OPREP",
+    "diff"
+   ],
+   [
+    179,
+    "PASS",
+    "diff"
+   ],
+   [
+    302,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|18": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    54,
+    "OPREP",
+    "diff"
+   ],
+   [
+    180,
+    "PASS",
+    "diff"
+   ],
+   [
+    303,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|19": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    55,
+    "OPREP",
+    "diff"
+   ],
+   [
+    181,
+    "PASS",
+    "diff"
+   ],
+   [
+    304,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|20": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    56,
+    "OPREP",
+    "diff"
+   ],
+   [
+    182,
+    "PASS",
+    "diff"
+   ],
+   [
+    305,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|21": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    57,
+    "OPREP",
+    "diff"
+   ],
+   [
+    183,
+    "PASS",
+    "diff"
+   ],
+   [
+    306,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|22": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    58,
+    "OPREP",
+    "diff"
+   ],
+   [
+    184,
+    "PASS",
+    "diff"
+   ],
+   [
+    307,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|23": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    59,
+    "OPREP",
+    "diff"
+   ],
+   [
+    185,
+    "PASS",
+    "diff"
+   ],
+   [
+    308,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|24": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    60,
+    "OPREP",
+    "diff"
+   ],
+   [
+    186,
+    "PASS",
+    "diff"
+   ],
+   [
+    309,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|25": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    61,
+    "OPREP",
+    "diff"
+   ],
+   [
+    187,
+    "PASS",
+    "diff"
+   ],
+   [
+    310,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|26": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    62,
+    "OPREP",
+    "diff"
+   ],
+   [
+    188,
+    "PASS",
+    "diff"
+   ],
+   [
+    311,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|27": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    63,
+    "OPREP",
+    "diff"
+   ],
+   [
+    189,
+    "PASS",
+    "diff"
+   ],
+   [
+    312,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|28": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    64,
+    "OPREP",
+    "diff"
+   ],
+   [
+    190,
+    "PASS",
+    "diff"
+   ],
+   [
+    313,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|29": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    65,
+    "OPREP",
+    "diff"
+   ],
+   [
+    191,
+    "PASS",
+    "diff"
+   ],
+   [
+    314,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|30": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    66,
+    "OPREP",
+    "diff"
+   ],
+   [
+    192,
+    "PASS",
+    "diff"
+   ],
+   [
+    315,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|31": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    67,
+    "OPREP",
+    "diff"
+   ],
+   [
+    193,
+    "PASS",
+    "diff"
+   ],
+   [
+    316,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|32": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    68,
+    "OPREP",
+    "diff"
+   ],
+   [
+    194,
+    "PASS",
+    "diff"
+   ],
+   [
+    317,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|33": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    69,
+    "OPREP",
+    "diff"
+   ],
+   [
+    195,
+    "PASS",
+    "diff"
+   ],
+   [
+    318,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|34": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    70,
+    "OPREP",
+    "diff"
+   ],
+   [
+    196,
+    "PASS",
+    "diff"
+   ],
+   [
+    319,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "Z|35": [
+   [
+    -1,
+    "OPREP",
+    "gauge"
+   ],
+   [
+    71,
+    "OPREP",
+    "diff"
+   ],
+   [
+    197,
+    "PASS",
+    "diff"
+   ],
+   [
+    320,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|0": [
+   [
+    0,
+    "OPREP",
+    "abs"
+   ],
+   [
+    72,
+    "OPREP",
+    "diff"
+   ],
+   [
+    198,
+    "PASS",
+    "diff"
+   ],
+   [
+    321,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|1": [
+   [
+    1,
+    "OPREP",
+    "abs"
+   ],
+   [
+    73,
+    "OPREP",
+    "diff"
+   ],
+   [
+    199,
+    "PASS",
+    "diff"
+   ],
+   [
+    322,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|2": [
+   [
+    2,
+    "OPREP",
+    "abs"
+   ],
+   [
+    74,
+    "OPREP",
+    "diff"
+   ],
+   [
+    200,
+    "PASS",
+    "diff"
+   ],
+   [
+    323,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|3": [
+   [
+    3,
+    "OPREP",
+    "abs"
+   ],
+   [
+    75,
+    "OPREP",
+    "diff"
+   ],
+   [
+    201,
+    "PASS",
+    "diff"
+   ],
+   [
+    324,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|4": [
+   [
+    4,
+    "OPREP",
+    "abs"
+   ],
+   [
+    76,
+    "OPREP",
+    "diff"
+   ],
+   [
+    202,
+    "PASS",
+    "diff"
+   ],
+   [
+    325,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|5": [
+   [
+    5,
+    "OPREP",
+    "abs"
+   ],
+   [
+    77,
+    "OPREP",
+    "diff"
+   ],
+   [
+    203,
+    "PASS",
+    "diff"
+   ],
+   [
+    326,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|6": [
+   [
+    6,
+    "OPREP",
+    "abs"
+   ],
+   [
+    78,
+    "OPREP",
+    "diff"
+   ],
+   [
+    204,
+    "PASS",
+    "diff"
+   ],
+   [
+    327,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|7": [
+   [
+    7,
+    "OPREP",
+    "abs"
+   ],
+   [
+    79,
+    "OPREP",
+    "diff"
+   ],
+   [
+    205,
+    "PASS",
+    "diff"
+   ],
+   [
+    328,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|8": [
+   [
+    8,
+    "OPREP",
+    "abs"
+   ],
+   [
+    80,
+    "OPREP",
+    "diff"
+   ],
+   [
+    206,
+    "PASS",
+    "diff"
+   ],
+   [
+    329,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|9": [
+   [
+    9,
+    "OPREP",
+    "abs"
+   ],
+   [
+    81,
+    "OPREP",
+    "diff"
+   ],
+   [
+    207,
+    "PASS",
+    "diff"
+   ],
+   [
+    330,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|10": [
+   [
+    10,
+    "OPREP",
+    "abs"
+   ],
+   [
+    82,
+    "OPREP",
+    "diff"
+   ],
+   [
+    208,
+    "PASS",
+    "diff"
+   ],
+   [
+    331,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|11": [
+   [
+    11,
+    "OPREP",
+    "abs"
+   ],
+   [
+    83,
+    "OPREP",
+    "diff"
+   ],
+   [
+    209,
+    "PASS",
+    "diff"
+   ],
+   [
+    332,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|12": [
+   [
+    12,
+    "OPREP",
+    "abs"
+   ],
+   [
+    84,
+    "OPREP",
+    "diff"
+   ],
+   [
+    210,
+    "PASS",
+    "diff"
+   ],
+   [
+    333,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|13": [
+   [
+    13,
+    "OPREP",
+    "abs"
+   ],
+   [
+    85,
+    "OPREP",
+    "diff"
+   ],
+   [
+    211,
+    "PASS",
+    "diff"
+   ],
+   [
+    334,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|14": [
+   [
+    14,
+    "OPREP",
+    "abs"
+   ],
+   [
+    86,
+    "OPREP",
+    "diff"
+   ],
+   [
+    212,
+    "PASS",
+    "diff"
+   ],
+   [
+    335,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|15": [
+   [
+    15,
+    "OPREP",
+    "abs"
+   ],
+   [
+    87,
+    "OPREP",
+    "diff"
+   ],
+   [
+    213,
+    "PASS",
+    "diff"
+   ],
+   [
+    336,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|16": [
+   [
+    16,
+    "OPREP",
+    "abs"
+   ],
+   [
+    88,
+    "OPREP",
+    "diff"
+   ],
+   [
+    214,
+    "PASS",
+    "diff"
+   ],
+   [
+    337,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|17": [
+   [
+    17,
+    "OPREP",
+    "abs"
+   ],
+   [
+    89,
+    "OPREP",
+    "diff"
+   ],
+   [
+    215,
+    "PASS",
+    "diff"
+   ],
+   [
+    338,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|18": [
+   [
+    18,
+    "OPREP",
+    "abs"
+   ],
+   [
+    90,
+    "OPREP",
+    "diff"
+   ],
+   [
+    216,
+    "PASS",
+    "diff"
+   ],
+   [
+    339,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|19": [
+   [
+    19,
+    "OPREP",
+    "abs"
+   ],
+   [
+    91,
+    "OPREP",
+    "diff"
+   ],
+   [
+    217,
+    "PASS",
+    "diff"
+   ],
+   [
+    340,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|20": [
+   [
+    20,
+    "OPREP",
+    "abs"
+   ],
+   [
+    92,
+    "OPREP",
+    "diff"
+   ],
+   [
+    218,
+    "PASS",
+    "diff"
+   ],
+   [
+    341,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|21": [
+   [
+    21,
+    "OPREP",
+    "abs"
+   ],
+   [
+    93,
+    "OPREP",
+    "diff"
+   ],
+   [
+    219,
+    "PASS",
+    "diff"
+   ],
+   [
+    342,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|22": [
+   [
+    22,
+    "OPREP",
+    "abs"
+   ],
+   [
+    94,
+    "OPREP",
+    "diff"
+   ],
+   [
+    220,
+    "PASS",
+    "diff"
+   ],
+   [
+    343,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|23": [
+   [
+    23,
+    "OPREP",
+    "abs"
+   ],
+   [
+    95,
+    "OPREP",
+    "diff"
+   ],
+   [
+    221,
+    "PASS",
+    "diff"
+   ],
+   [
+    344,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|24": [
+   [
+    24,
+    "OPREP",
+    "abs"
+   ],
+   [
+    96,
+    "OPREP",
+    "diff"
+   ],
+   [
+    222,
+    "PASS",
+    "diff"
+   ],
+   [
+    345,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|25": [
+   [
+    25,
+    "OPREP",
+    "abs"
+   ],
+   [
+    97,
+    "OPREP",
+    "diff"
+   ],
+   [
+    223,
+    "PASS",
+    "diff"
+   ],
+   [
+    346,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|26": [
+   [
+    26,
+    "OPREP",
+    "abs"
+   ],
+   [
+    98,
+    "OPREP",
+    "diff"
+   ],
+   [
+    224,
+    "PASS",
+    "diff"
+   ],
+   [
+    347,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|27": [
+   [
+    27,
+    "OPREP",
+    "abs"
+   ],
+   [
+    99,
+    "OPREP",
+    "diff"
+   ],
+   [
+    225,
+    "PASS",
+    "diff"
+   ],
+   [
+    348,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|28": [
+   [
+    28,
+    "OPREP",
+    "abs"
+   ],
+   [
+    100,
+    "OPREP",
+    "diff"
+   ],
+   [
+    226,
+    "PASS",
+    "diff"
+   ],
+   [
+    349,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|29": [
+   [
+    29,
+    "OPREP",
+    "abs"
+   ],
+   [
+    101,
+    "OPREP",
+    "diff"
+   ],
+   [
+    227,
+    "PASS",
+    "diff"
+   ],
+   [
+    350,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|30": [
+   [
+    30,
+    "OPREP",
+    "abs"
+   ],
+   [
+    102,
+    "OPREP",
+    "diff"
+   ],
+   [
+    228,
+    "PASS",
+    "diff"
+   ],
+   [
+    351,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|31": [
+   [
+    31,
+    "OPREP",
+    "abs"
+   ],
+   [
+    103,
+    "OPREP",
+    "diff"
+   ],
+   [
+    229,
+    "PASS",
+    "diff"
+   ],
+   [
+    352,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|32": [
+   [
+    32,
+    "OPREP",
+    "abs"
+   ],
+   [
+    104,
+    "OPREP",
+    "diff"
+   ],
+   [
+    230,
+    "PASS",
+    "diff"
+   ],
+   [
+    353,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|33": [
+   [
+    33,
+    "OPREP",
+    "abs"
+   ],
+   [
+    105,
+    "OPREP",
+    "diff"
+   ],
+   [
+    231,
+    "PASS",
+    "diff"
+   ],
+   [
+    354,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|34": [
+   [
+    34,
+    "OPREP",
+    "abs"
+   ],
+   [
+    106,
+    "OPREP",
+    "diff"
+   ],
+   [
+    232,
+    "PASS",
+    "diff"
+   ],
+   [
+    355,
+    "FINAL",
+    "diff"
+   ]
+  ],
+  "X|35": [
+   [
+    35,
+    "OPREP",
+    "abs"
+   ],
+   [
+    107,
+    "OPREP",
+    "diff"
+   ],
+   [
+    233,
+    "PASS",
+    "diff"
+   ],
+   [
+    356,
+    "FINAL",
+    "diff"
+   ]
+  ]
+ },
+ "blocks_ids": {},
+ "layers": [
+  {
+   "gate": 0,
+   "r": 0,
+   "t0": 18,
+   "t1": 25,
+   "tf": 16
+  },
+  {
+   "gate": 0,
+   "r": 1,
+   "t0": 19,
+   "t1": 26,
+   "tf": 17
+  },
+  {
+   "gate": 0,
+   "r": 2,
+   "t0": 20,
+   "t1": 27,
+   "tf": 18
+  },
+  {
+   "gate": 0,
+   "r": 3,
+   "t0": 21,
+   "t1": 28,
+   "tf": 18
+  },
+  {
+   "gate": 0,
+   "r": 4,
+   "t0": 22,
+   "t1": 29,
+   "tf": 18
+  },
+  {
+   "gate": 0,
+   "r": 5,
+   "t0": 23,
+   "t1": 30,
+   "tf": 18
+  },
+  {
+   "gate": 1,
+   "r": 0,
+   "t0": 42,
+   "t1": 49,
+   "tf": 40
+  },
+  {
+   "gate": 1,
+   "r": 1,
+   "t0": 43,
+   "t1": 50,
+   "tf": 40
+  },
+  {
+   "gate": 1,
+   "r": 2,
+   "t0": 44,
+   "t1": 51,
+   "tf": 40
+  },
+  {
+   "gate": 1,
+   "r": 3,
+   "t0": 45,
+   "t1": 52,
+   "tf": 40
+  },
+  {
+   "gate": 1,
+   "r": 4,
+   "t0": 46,
+   "t1": 53,
+   "tf": 40
+  },
+  {
+   "gate": 1,
+   "r": 5,
+   "t0": 47,
+   "t1": 54,
+   "tf": 40
+  }
+ ],
+ "phases": [
+  {
+   "name": "outer_prep",
+   "t0": 0,
+   "t1": 16,
+   "rounds": 2,
+   "full": true
+  },
+  {
+   "name": "catalyst_prep",
+   "t0": 14,
+   "t1": 18,
+   "kind": "qr19_steane"
+  },
+  {
+   "name": "zmid_rounds",
+   "t0": 32,
+   "t1": 40,
+   "rounds": 1
+  },
+  {
+   "name": "shift",
+   "t0": 36,
+   "t1": 37
+  },
+  {
+   "name": "copy_flags",
+   "t0": 39,
+   "t1": 40,
+   "n": 2,
+   "shared_meas_tick": true
+  },
+  {
+   "name": "copy_flags",
+   "t0": 39,
+   "t1": 40,
+   "n": 2,
+   "shared_meas_tick": true
+  },
+  {
+   "name": "copy_flags",
+   "t0": 39,
+   "t1": 40,
+   "n": 2,
+   "shared_meas_tick": true
+  },
+  {
+   "name": "copy_flags",
+   "t0": 39,
+   "t1": 40,
+   "n": 2,
+   "shared_meas_tick": true
+  },
+  {
+   "name": "copy_flags",
+   "t0": 39,
+   "t1": 40,
+   "n": 2,
+   "shared_meas_tick": true
+  },
+  {
+   "name": "copy_flags",
+   "t0": 39,
+   "t1": 40,
+   "n": 2,
+   "shared_meas_tick": true
+  },
+  {
+   "name": "copy_flags",
+   "t0": 51,
+   "t1": 52,
+   "n": 2,
+   "shared_meas_tick": false
+  },
+  {
+   "name": "copy_flags",
+   "t0": 52,
+   "t1": 53,
+   "n": 2,
+   "shared_meas_tick": false
+  },
+  {
+   "name": "copy_flags",
+   "t0": 53,
+   "t1": 54,
+   "n": 2,
+   "shared_meas_tick": false
+  },
+  {
+   "name": "copy_flags",
+   "t0": 54,
+   "t1": 55,
+   "n": 2,
+   "shared_meas_tick": false
+  },
+  {
+   "name": "copy_flags",
+   "t0": 55,
+   "t1": 56,
+   "n": 2,
+   "shared_meas_tick": false
+  },
+  {
+   "name": "copy_flags",
+   "t0": 56,
+   "t1": 57,
+   "n": 2,
+   "shared_meas_tick": false
+  },
+  {
+   "name": "gates",
+   "t0": 18,
+   "t1": 57,
+   "layers": 12
+  },
+  {
+   "name": "final_check",
+   "t0": 57,
+   "t1": 58
+  },
+  {
+   "name": "outer_ec",
+   "t0": 56,
+   "t1": 56,
+   "rounds": 0
+  },
+  {
+   "name": "ideal_final_round",
+   "t0": 58,
+   "t1": 67
+  }
+ ],
+ "rtdec": [],
+ "rej_windows": {
+  "0": [
+   16,
+   51
+  ],
+  "1": [
+   17,
+   52
+  ],
+  "2": [
+   18,
+   53
+  ],
+  "3": [
+   19,
+   54
+  ],
+  "4": [
+   20,
+   55
+  ],
+  "5": [
+   21,
+   56
+  ]
+ },
+ "detector_stages": {
+  "OPREP": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107
+  ],
+  "CPREP": [
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125
+  ],
+  "PASS": [
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   144,
+   145,
+   146,
+   147,
+   148,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163,
+   164,
+   165,
+   166,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172,
+   173,
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   182,
+   183,
+   184,
+   185,
+   186,
+   187,
+   188,
+   189,
+   190,
+   191,
+   192,
+   193,
+   194,
+   195,
+   196,
+   197,
+   198,
+   199,
+   200,
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207,
+   208,
+   209,
+   210,
+   211,
+   212,
+   213,
+   214,
+   215,
+   216,
+   217,
+   218,
+   219,
+   220,
+   221,
+   222,
+   223,
+   224,
+   225,
+   226,
+   227,
+   228,
+   229,
+   230,
+   231,
+   232,
+   233,
+   234,
+   235,
+   236,
+   237,
+   238,
+   239,
+   240,
+   241,
+   242,
+   243,
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   252,
+   253,
+   254,
+   255,
+   256,
+   257,
+   258,
+   259,
+   260,
+   261,
+   262,
+   263,
+   264,
+   265,
+   266,
+   267,
+   268,
+   269,
+   270,
+   271,
+   272,
+   273,
+   274,
+   275
+  ],
+  "FINAL": [
+   276,
+   277,
+   278,
+   279,
+   280,
+   281,
+   282,
+   283,
+   284,
+   285,
+   286,
+   287,
+   288,
+   289,
+   290,
+   291,
+   292,
+   293,
+   294,
+   295,
+   296,
+   297,
+   298,
+   299,
+   300,
+   301,
+   302,
+   303,
+   304,
+   305,
+   306,
+   307,
+   308,
+   309,
+   310,
+   311,
+   312,
+   313,
+   314,
+   315,
+   316,
+   317,
+   318,
+   319,
+   320,
+   321,
+   322,
+   323,
+   324,
+   325,
+   326,
+   327,
+   328,
+   329,
+   330,
+   331,
+   332,
+   333,
+   334,
+   335,
+   336,
+   337,
+   338,
+   339,
+   340,
+   341,
+   342,
+   343,
+   344,
+   345,
+   346,
+   347,
+   348,
+   349,
+   350,
+   351,
+   352,
+   353,
+   354,
+   355,
+   356
+  ]
+ },
+ "ndet": 357,
+ "nqubits_alloc": 168,
+ "nqutrits_alloc": 171,
+ "ticks_orig": 67,
+ "cat_final": {
+  "kind": "qr19_steane",
+  "code": "qr_19_1_6",
+  "code_path": "@QCAT_ROOT@/data/BB/pass72/code/codes/qr_19_1_6.json",
+  "mode": "detect",
+  "n": 19,
+  "xL": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   2,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   0,
+   1,
+   0
+  ],
+  "HX": [
+   [
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    2,
+    1,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    2,
+    0,
+    0,
+    2,
+    2,
+    0,
+    2,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    0,
+    2,
+    1,
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    2,
+    1,
+    0,
+    2,
+    1,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    2,
+    2,
+    0,
+    0,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    2,
+    2,
+    0,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    2,
+    2,
+    0,
+    2,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "lut_Z": "@QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qr_19_1_6_Z.json",
+  "rule": "lambda = x_L . m mod 3, accept iff lambda = 1 (detect mode: H_X m = 0 enforced by the PS detectors)",
+  "final_detectors": [
+   276,
+   277,
+   278,
+   279,
+   280,
+   281,
+   282,
+   283,
+   284
+  ]
+ },
+ "alap": {
+  "moved": {
+   "Q": 60
+  },
+  "ticks_saved": {
+   "Q": 714
+  }
+ },
+ "written": {
+  "path": "@QCAT_ROOT@/data/BB/pass72/tmp/var/chk_SI1000_0.001.pir",
+  "ntick": 122,
+  "nloc": 26710,
+  "peak_qubits": 162,
+  "peak_qutrits": 57,
+  "qudit_ticks": [
+   13319,
+   2413
+  ]
+ }
+}

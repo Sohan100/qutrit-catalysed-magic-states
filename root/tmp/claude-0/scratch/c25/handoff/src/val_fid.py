@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import hsim
 
 kind, pir = sys.argv[1], sys.argv[2]
-H = hsim.Handoff(pir, os.environ.get('HANDOFF_CIRC', 'C:/qcat/root/tmp/claude-0/scratch/c25/handoff/circ'), verbose=False)
+H = hsim.Handoff(pir, os.environ.get('HANDOFF_CIRC', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/circ'), verbose=False)
 if kind == 'set2':
     lim = int(sys.argv[4]) if len(sys.argv) > 4 else None
     sh = hsim.PassShotsBB(sys.argv[3], limit=lim)

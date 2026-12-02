@@ -3,7 +3,7 @@
 # per shot the slot codes: -1 empty, j >= 0 the fired set equals the support of column j of H, -2 any other set.
 import os, sys
 import numpy as np
-for _p in ('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim'):
+for _p in ('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim'):
     if os.path.isdir(_p) and _p not in sys.path:
         sys.path.insert(0, _p)
 from post.softcat_q import QuditRule

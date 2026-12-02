@@ -1,0 +1,121 @@
+{
+ "name": "o9c33",
+ "noise": "SD6",
+ "p_circuit": 0.001,
+ "nloc": 9893,
+ "nfaults": 77366,
+ "sum_rate_over_p": 9893.0,
+ "B": 1020.6357142857142,
+ "B_stderr": 0.0,
+ "by_role": {
+  "outer_data": 0.0,
+  "outer_anc": 13.4,
+  "column": 61.2,
+  "copy": 135.0,
+  "cc": 154.28571428571428,
+  "cat_data": 536.0875,
+  "cat_anc": 120.6625
+ },
+ "by_stage": {
+  "outer_prep": 0.0,
+  "cat_prep": 143.05,
+  "pass": 868.5857142857143,
+  "final": 9.0
+ },
+ "stage_role": {
+  "outer_prep": {
+   "outer_data": 0.0,
+   "outer_anc": 0.0,
+   "column": 0.0,
+   "copy": 0.0,
+   "cc": 0.0,
+   "cat_data": 0.0,
+   "cat_anc": 0.0
+  },
+  "cat_prep": {
+   "outer_data": 0.0,
+   "outer_anc": 0.0,
+   "column": 0.0,
+   "copy": 0.0,
+   "cc": 0.0,
+   "cat_data": 82.075,
+   "cat_anc": 60.975
+  },
+  "pass": {
+   "outer_data": 0.0,
+   "outer_anc": 13.4,
+   "column": 61.2,
+   "copy": 135.0,
+   "cc": 154.28571428571433,
+   "cat_data": 445.01250000000005,
+   "cat_anc": 59.6875
+  },
+  "final": {
+   "outer_data": 0.0,
+   "outer_anc": 0.0,
+   "column": 0.0,
+   "copy": 0.0,
+   "cc": 0.0,
+   "cat_data": 9.0,
+   "cat_anc": 0.0
+  }
+ },
+ "by_reason_exclusive": {
+  "ps": 356.36428571428564,
+  "pass_rule": 585.0214285714286,
+  "final_syn": 25.65,
+  "lambda": 53.599999999999994,
+  "unsupported": 0.0
+ },
+ "by_reason_any": {
+  "ps": 356.36428571428564,
+  "pass_rule": 850.1166666666666,
+  "final_syn": 679.7083333333334,
+  "lambda": 292.89285714285717
+ },
+ "by_op": {
+  "HDEP2": 154.2857142857143,
+  "QDEP1": 48.0,
+  "QDEP2": 89.60000000000001,
+  "QXERR": 72.0,
+  "QZERR": 0.0,
+  "TDEP1": 434.0,
+  "TDEP2": 172.75000000000003,
+  "TXERR": 16.0,
+  "TZERR": 34.0
+ },
+ "faults_accepted_always": 53014,
+ "faults_rejected_always": 24352,
+ "faults_mixed": 0,
+ "accepted_fault_weight": 8872.364285714288,
+ "stage_bounds": {
+  "outer_prep_t1": 12,
+  "cat_prep_t1": 13,
+  "final_t0": 91
+ },
+ "q": 9e-05,
+ "samples": 8,
+ "engine_seconds": 145.1384961605072,
+ "status_hist": {
+  "accepted": 17904,
+  "completed": 601024
+ },
+ "n_mixed_first": 0,
+ "B_first": 1020.6357142857142,
+ "safety": {
+  "n_acc_shots": 424112,
+  "n_fail": 0,
+  "n_fail_no_transients": 0,
+  "max_infid": 2.220446049250313e-16,
+  "max_infid_no_transients": 2.220446049250313e-16,
+  "fails": [],
+  "n_with_extras": 13584,
+  "f1_floor": 1.3874791419904303e-05,
+  "n_fit": 36036.57776669111,
+  "n_fail_f1x0.1": 0,
+  "n_fail_f1x10": 0,
+  "max_infid_f1x0.1": 2.220446049250313e-16,
+  "max_infid_f1x10": 2.220446049250313e-16,
+  "seconds": 89.99660849571228
+ }
+}

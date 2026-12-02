@@ -22,7 +22,7 @@ sb = np.array([acc[b][2] for b in bins], float)
 N = np.cumsum(n); K = np.cumsum(k); CS = np.cumsum(sb); P = CS / N
 ul = lambda kk: 0.5 * chi2.ppf(0.9, 2 * (kk + 1))
 try:
-    cv = json.load(open('/tmp/claude-0/decstudy/R7V_cultvol/cult_volume.json'))['points']
+    cv = json.load(open('@QCAT_ROOT@/data/R7V_cultvol/cult_volume.json'))['points']
     key = '%s_d%d_p%g' % (meta['noise'], meta['d1'], meta['p'])
     key = [kk for kk in cv if kk.startswith('%s_d%d_p' % (meta['noise'], meta['d1'])) and abs(float(kk.split('_p')[1]) - meta['p']) < 1e-12][0]
     EV = cv[key]['EV_per_attempt']['total']['ours']

@@ -6,7 +6,7 @@ from collections import defaultdict
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-PROTO = os.environ.get('PROTOSIM', '/home/claude/work/protosim')
+PROTO = os.environ.get('PROTOSIM', '@QCAT_ROOT@/root/home/claude/work/protosim')
 if PROTO not in sys.path:
     sys.path.insert(0, PROTO)
 from jmirror import build_mirror as build_jmirror  # noqa: E402

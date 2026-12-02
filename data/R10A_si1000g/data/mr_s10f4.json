@@ -1,0 +1,255 @@
+{
+"pir": "pir/s10f4_SI1000_0.001.pir",
+"ticks": 152,
+"nmr": 14,
+"total": 634,
+"by_class": {
+"od": 525,
+"cd": 75,
+"ca": 2,
+"cp": 32
+},
+"rows": [
+{
+"tick": 0,
+"orig": 0,
+"part": "main",
+"blk": false,
+"meas": {},
+"reset": {
+"oz": 24,
+"ox": 24,
+"od": 49,
+"cd": 9,
+"ca": 8
+},
+"res": {},
+"nres": 0
+},
+{
+"tick": 10,
+"orig": 5,
+"part": "main",
+"blk": false,
+"meas": {
+"oz": 24,
+"ox": 24
+},
+"reset": {},
+"res": {
+"od": 49,
+"cd": 3,
+"ca": 2
+},
+"nres": 54
+},
+{
+"tick": 12,
+"orig": 6,
+"part": "main",
+"blk": false,
+"meas": {
+"ca": 8
+},
+"reset": {
+"oz": 24,
+"ox": 24,
+"cp": 6,
+"cb": 8
+},
+"res": {
+"od": 49,
+"cd": 9
+},
+"nres": 58
+},
+{
+"tick": 22,
+"orig": 11,
+"part": "main",
+"blk": false,
+"meas": {
+"oz": 24,
+"ox": 24,
+"cb": 8
+},
+"reset": {},
+"res": {
+"od": 48,
+"cp": 5,
+"cd": 9
+},
+"nres": 62
+},
+{
+"tick": 42,
+"orig": 21,
+"part": "main",
+"blk": false,
+"meas": {},
+"reset": {
+"oz": 24,
+"ox": 23,
+"ca": 8
+},
+"res": {
+"od": 48,
+"cp": 4,
+"cd": 6
+},
+"nres": 58
+},
+{
+"tick": 58,
+"orig": 29,
+"part": "main",
+"blk": false,
+"meas": {
+"oz": 24,
+"ox": 23,
+"ca": 8
+},
+"reset": {},
+"res": {
+"od": 46,
+"cp": 3,
+"cd": 9
+},
+"nres": 58
+},
+{
+"tick": 72,
+"orig": 37,
+"part": "main",
+"blk": false,
+"meas": {},
+"reset": {
+"oz": 24,
+"ox": 24,
+"cb": 8
+},
+"res": {
+"od": 48,
+"cp": 5,
+"cd": 9
+},
+"nres": 62
+},
+{
+"tick": 82,
+"orig": 42,
+"part": "main",
+"blk": false,
+"meas": {
+"oz": 24,
+"ox": 24,
+"cb": 8
+},
+"reset": {},
+"res": {
+"od": 46,
+"cp": 3,
+"cd": 6
+},
+"nres": 55
+},
+{
+"tick": 99,
+"orig": 52,
+"part": "main",
+"blk": false,
+"meas": {},
+"reset": {
+"oz": 24,
+"ox": 23,
+"ca": 8
+},
+"res": {
+"od": 48,
+"cp": 4,
+"cd": 6
+},
+"nres": 58
+},
+{
+"tick": 115,
+"orig": 60,
+"part": "main",
+"blk": false,
+"meas": {
+"oz": 24,
+"ox": 23,
+"ca": 8
+},
+"reset": {},
+"res": {
+"od": 46,
+"cp": 3,
+"cd": 9
+},
+"nres": 58
+},
+{
+"tick": 129,
+"orig": 68,
+"part": "main",
+"blk": false,
+"meas": {},
+"reset": {
+"oz": 24,
+"ox": 24,
+"cb": 8
+},
+"res": {
+"od": 48,
+"cp": 5,
+"cd": 9
+},
+"nres": 62
+},
+{
+"tick": 140,
+"orig": 73,
+"part": "main",
+"blk": false,
+"meas": {
+"oz": 24,
+"ox": 24,
+"cb": 8,
+"cp": 6,
+"cd": 9
+},
+"reset": {},
+"res": {
+"od": 49
+},
+"nres": 49
+},
+{
+"tick": 141,
+"orig": 74,
+"part": "main",
+"blk": false,
+"meas": {},
+"reset": {
+"oz": 24,
+"ox": 24
+},
+"res": {},
+"nres": 0
+},
+{
+"tick": 151,
+"orig": 79,
+"part": "main",
+"blk": false,
+"meas": {
+"oz": 24,
+"ox": 24
+},
+"reset": {},
+"res": {},
+"nres": 0
+}
+]
+}

@@ -1,15 +1,15 @@
 # protosim: circuit-level simulation of one catalysed pass (spec v1, 2026-10-03)
 
 Single source of truth for every agent of this study. If something here is wrong, ambiguous or impossible, say so in
-your report instead of silently deviating. All work lives under `C:/qcat/root/home/claude/work/protosim/`. Machine: 2 CPUs, 7 GB
+your report instead of silently deviating. All work lives under `@QCAT_ROOT@/root/home/claude/work/protosim/`. Machine: 2 CPUs, 7 GB
 RAM, g++ 13, Python 3.11 with numpy 2.4, scipy 1.17, stim 1.16, pymatching 2.4, ldpc 2.4 (`from ldpc import
 BpOsdDecoder`; sinter was copied in by hand, do not reinstall). Other agents share the two CPUs, so keep any single
 test run under about 10 CPU minutes during development and never run two heavy jobs at once.
 
-Background you must read: the document `C:/qcat/root/home/claude/work/doc3/doc.tex` (sections "The logical controlled charge
-conjugation" and "Code set 1/2/3"), the threshold-study spec `C:/qcat/root/home/claude/work/thresh/thresh_spec.md` (qutrit gate
-and frame conventions, noise models, Steane EC), `C:/qcat/root/home/claude/work/thresh/steane/README.md` and
-`C:/qcat/root/home/claude/work/thresh/circuits/README.md`. We reuse their conventions and code wherever possible.
+Background you must read: the document `@QCAT_ROOT@/root/home/claude/work/doc3/doc.tex` (sections "The logical controlled charge
+conjugation" and "Code set 1/2/3"), the threshold-study spec `@QCAT_ROOT@/root/home/claude/work/thresh/thresh_spec.md` (qutrit gate
+and frame conventions, noise models, Steane EC), `@QCAT_ROOT@/root/home/claude/work/thresh/steane/README.md` and
+`@QCAT_ROOT@/root/home/claude/work/thresh/circuits/README.md`. We reuse their conventions and code wherever possible.
 
 ## 0. Goal
 
@@ -51,7 +51,7 @@ $\hat C=\tfrac13\sum_{a,b\in\mathbb Z_3}\omega^{2ab}\hat X^a\hat Z^b$ ($\hat Z^b
 numerically before relying on it.
 
 **Codes.** A qutrit CSS catalyst $[[n_2,1,d_2]]_3$ has $H_X$ (rows are $\hat X$-type checks $\hat X(h)$), $H_Z$ (rows
-$\hat Z(h)$), $x_L$, $z_L$ with $x_L\cdot z_L=1\pmod 3$, schema of `C:/qcat/root/home/claude/work/thresh/codes/codes.json`.
+$\hat Z(h)$), $x_L$, $z_L$ with $x_L\cdot z_L=1\pmod 3$, schema of `@QCAT_ROOT@/root/home/claude/work/thresh/codes/codes.json`.
 Logical basis $\hat Z_L\ket j_L=\omega^j\ket j_L$, $\hat X_L\ket j_L=\ket{j+1}_L$ with $\hat X_L=\hat X(x_L)$,
 $\hat Z_L=\hat Z(z_L)$, and $\ket j_L\propto\sum_{g\in{\rm row}H_X}\ket{g+jx_L}$. The catalyst starts in
 $\ket{\omega}_L=\sum_j\omega^j\ket j_L/\sqrt3=\hat Z_L\ket+_L$, whose $\hat X_L$ eigenvalue is $\omega^2$. Transversal
@@ -82,7 +82,7 @@ $F=|\langle\omega^2|\psi\rangle|^2$ for the logical qubit state $\psi$ defined i
 * Set 1 outer: Shor $[[49,1,7]]$. Blocks $B_r$, $r=1..7$, qubits $7(r-1)+i$, $i=0..6$. $Z$ checks $Z_iZ_{i+1}$ inside
   blocks (42), $X$ checks $X^{\otimes7}_{B_r}X^{\otimes7}_{B_{r+1}}$ (6). $\bar Z=Z$ on qubit 0 of every block,
   $\bar X=X^{\otimes7}$ on $B_1$. Catalyst `colour_7_1_3` from `thresh/codes/codes.json`.
-* Set 2 outer: `C:/qcat/root/home/claude/work/bb42_data.json` ($H_X=H_Z$, 21 checks of weight 8, rank 18). Logical $\ell=1$ is
+* Set 2 outer: `@QCAT_ROOT@/root/home/claude/work/bb42_data.json` ($H_X=H_Z$, 21 checks of weight 8, rank 18). Logical $\ell=1$ is
   "L row 0" (columns 0,3,...,18): $\bar Z_1=Z$, $\bar X_1=X$ on those 7 qubits. Catalyst `qr_19_1_6`.
 * Set 3 outer: rotated surface $[[25,1,5]]$, the qubit version of `thresh/circuits/surface.py` (data $q=5r+c$, same
   plaquettes, same N-shaped schedules, $Z$ checks without signs). $\bar Z=Z$ on one column, $\bar X=X$ on one row.

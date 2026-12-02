@@ -2,7 +2,7 @@
 
     python cmp11c.py '<s8c stem glob>[;<s8L stem glob>...]' '<s8f stem glob>' [out.json]
 
-A stem is a chunk path without extension, e.g. C:/qcat/data/R11C_catcorr/out/s8c_0.001/s8crx.SD6.0.001.s111001.
+A stem is a chunk path without extension, e.g. @QCAT_ROOT@/data/R11C_catcorr/out/s8c_0.001/s8crx.SD6.0.001.s111001.
 Arms, all per attempt (every engine abort counted, as R9V's rules ask), scored by the decoder's own estimate
 est = 0.75 pwX + pwZ (lower is better), cut only between distinct scores (tie-safe):
   s8c  corr   corrected lambda = 1, Z sector with the catalyst transients (t60c npz: pwZ, F)
@@ -19,7 +19,7 @@ import sys
 import numpy as np
 from scipy.stats import chi2
 
-for _p in ('C:/qcat/data/R7D_design/code/stack7',):
+for _p in ('@QCAT_ROOT@/data/R7D_design/code/stack7',):
     if _p not in sys.path:
         sys.path.insert(0, _p)
 os.environ.setdefault('STACK_GROWTH_D', '11')

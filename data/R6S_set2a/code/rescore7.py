@@ -16,12 +16,12 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-sys.path.insert(0, '/tmp/claude-0/decstudy/R4S_set2a/code')
+sys.path.insert(0, '@QCAT_ROOT@/data/R4S_set2a/code')
 import r4env  # noqa: E402,F401
 from steanepost6 import SteanePost6  # noqa: E402
 
-PIRD = '/home/claude/work/protosim/runs/pir'
-TUNE = '/tmp/claude-0/decstudy/R4S_set2a/code/tune'
+PIRD = '@QCAT_ROOT@/root/home/claude/work/protosim/runs/pir'
+TUNE = '@QCAT_ROOT@/data/R4S_set2a/code/tune'
 VARIANTS = (('pwm', 'perq', True, False), ('pwmb', 'perq', True, True))
 _models = {}
 

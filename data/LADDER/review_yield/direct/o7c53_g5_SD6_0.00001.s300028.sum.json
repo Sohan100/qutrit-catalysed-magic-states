@@ -1,0 +1,31 @@
+{
+ "name": "o7c53_g5",
+ "noise": "SD6",
+ "p": 1e-05,
+ "seed": 300028,
+ "N": 500000,
+ "counts": {
+  "accepted": 465742,
+  "completed": 31266,
+  "aborted": 2992,
+  "unsupported": 0,
+  "offline_fail": 0
+ },
+ "engine_seconds": 44.413756370544434,
+ "analysis_seconds": 38.64829707145691,
+ "q": 9e-07,
+ "nfired_total": 36019,
+ "unsupported": {},
+ "rows": 497008,
+ "rows_loaded": 497008,
+ "kept": 491701,
+ "rej_ps_nonaborted": 0,
+ "rej_pass_rule": 4869,
+ "rej_final_syn": 231,
+ "rej_lambda": 207,
+ "rows_nf0": 465108,
+ "kept_nf0": 465108,
+ "rows_nfpos": 31900,
+ "kept_nfpos": 26593,
+ "not_loaded": 0
+}

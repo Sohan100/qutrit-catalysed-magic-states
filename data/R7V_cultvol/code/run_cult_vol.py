@@ -27,7 +27,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 def find_src(arg):
     for c in (arg, os.environ.get('CULT_SRC'), os.path.join(HERE, '..', '..', 'R5C_campaign', 'cult', 'cult', 'src'),
-              '/tmp/claude-0/scratch/c25/cult_exact/src'):
+              '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/cult_exact/src'):
         if c and os.path.exists(os.path.join(c, 'pipeline.py')):
             return os.path.abspath(c)
     raise SystemExit('cultivation source folder not found')

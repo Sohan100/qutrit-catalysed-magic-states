@@ -4,8 +4,8 @@ Runs R5H's code3 (hsim.Handoff, jointdec.JointModel) exactly as run_r5h.py does,
 before the hand-off jobs of the point start.  Writes <tables_dir>/R5K_tables_ok.json (file names and sizes)."""
 import json, os, sys, time
 HOZ = None
-for c in ('C:/qcat/data/R5H_handoff2/code3/hoz', os.path.expanduser('~/mnt/qcat/data/R5H_handoff2/code3/hoz'),
-          '/tmp/claude-0/decstudy/R5H_handoff2/code/hoz'):
+for c in ('@QCAT_ROOT@/data/R5H_handoff2/code3/hoz', os.path.expanduser('~/mnt/qcat/data/R5H_handoff2/code3/hoz'),
+          '@QCAT_ROOT@/data/R5H_handoff2/code/hoz'):
     if os.path.isdir(c):
         HOZ = c
         break

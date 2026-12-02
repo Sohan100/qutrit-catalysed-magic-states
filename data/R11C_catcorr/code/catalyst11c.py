@@ -42,7 +42,7 @@ import sys
 
 import numpy as np
 
-HERE = 'C:/qcat/root/home/claude/work/protosim/gadgets'   # R11C copy: the shared gadget folder (codes, luts)
+HERE = '@QCAT_ROOT@/root/home/claude/work/protosim/gadgets'   # R11C copy: the shared gadget folder (codes, luts)
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
 sys.path.insert(0, os.path.join(ROOT, 'codes'))
 sys.path.insert(0, HERE)

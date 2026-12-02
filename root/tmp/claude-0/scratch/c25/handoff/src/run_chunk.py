@@ -36,7 +36,7 @@ sys.path.insert(0, HERE)
 import hsim  # noqa: E402
 from post.decoders import fidelity  # noqa: E402
 
-CIRC = os.environ.get('HANDOFF_CIRC', 'C:/qcat/root/tmp/claude-0/scratch/c25/handoff/circ')
+CIRC = os.environ.get('HANDOFF_CIRC', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/circ')
 TPR = {'SI1000': 11.0, 'SD6': 6.0}
 
 
@@ -129,7 +129,7 @@ def process_batch(H, shots, kind, pir, p, seed, redecode, state):
 
 
 def main():
-    if os.path.exists('C:/qcat/root/tmp/claude-0/scratch/c25/handoff/HOLD'):
+    if os.path.exists('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/HOLD'):
         print('hand-off held (HOLD file present)', flush=True)
         sys.exit(3)
     a = sys.argv[1:]

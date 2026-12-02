@@ -24,7 +24,7 @@ import numpy as np
 import stim
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-sys.path.insert(0, 'C:/qcat/root/home/claude/work/protosim')
+sys.path.insert(0, '@QCAT_ROOT@/root/home/claude/work/protosim')
 from core.ir import Circuit, NoiseModel
 from post.pir2stim import pir_to_stim
 import hcat
@@ -41,7 +41,7 @@ def build(design, noise, p=1e-3, wait=3, tmp=None):
     c.op(t_ready + 1, 'I', cat)       # one idle tick after the measurement (keeps the cat live)
     for r in recs:
         c.detector([(1, r)], kind='Q', tags=('VER',))
-    tmp = tmp or 'C:/qcat/root/tmp/claude-0/scratch/c25/handoff/tmp/catcheck_%s_%s.pir' % (design, noise)
+    tmp = tmp or '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/tmp/catcheck_%s_%s.pir' % (design, noise)
     c.write(tmp, NoiseModel(noise, p, merge_1q=(noise == 'SI1000')))
     circ, tags = pir_to_stim(tmp)
     for i in range(1, N):

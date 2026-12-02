@@ -8,7 +8,7 @@ Target: 15 x 15 rotated surface code (gadgets.outer.surface_code(15)), Zbar = Z 
 import json, os, sys
 import numpy as np
 import stim
-PROTOSIM = (os.environ.get('PROTOSIM') or ('/home/claude/work/protosim' if os.path.isdir('/home/claude/work/protosim') else os.getcwd()))
+PROTOSIM = (os.environ.get('PROTOSIM') or ('@QCAT_ROOT@/root/home/claude/work/protosim' if os.path.isdir('@QCAT_ROOT@/root/home/claude/work/protosim') else os.getcwd()))
 if PROTOSIM not in sys.path:
     sys.path.insert(0, PROTOSIM)
 from gadgets import outer as O  # noqa: E402

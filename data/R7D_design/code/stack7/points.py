@@ -17,12 +17,12 @@ import glob, json, os, sys
 import numpy as np
 from scipy.stats import chi2
 
-ROOTS = ('C:/qcat', os.path.expanduser('~/mnt/qcat'))
-QROOT = os.environ.get('QROOT') or next((r for r in ROOTS if os.path.isdir(r + '/data')), 'C:/qcat')
+ROOTS = ('@QCAT_ROOT@', os.path.expanduser('~/mnt/qcat'))
+QROOT = os.environ.get('QROOT') or next((r for r in ROOTS if os.path.isdir(r + '/data')), '@QCAT_ROOT@')
 CODE = {'r2i': QROOT + '/data/R2I_compact/code', 'stack': os.path.dirname(os.path.abspath(__file__)),
         'dmc': QROOT + '/root/tmp/claude-0/scratch/c25/dmc', 'r2j': QROOT + '/data/R2J_steane/code',
         'b': QROOT + '/data/B_handoff2/code', 'pir': QROOT + '/root/home/claude/work/protosim/runs/pir'}
-for _p in ('/tmp/claude-0/decstudy/R2I_compact/code', '/tmp/claude-0/scratch/c25/dmc'):
+for _p in ('@QCAT_ROOT@/data/R2I_compact/code', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc'):
     if os.path.isdir(_p):
         CODE['r2i' if 'R2I' in _p else 'dmc'] = _p
 CODE['r2i'] = CODE['stack']      # R7D: r2i_table from this folder (growth volume follows STACK_GROWTH_D)

@@ -1,0 +1,4 @@
+PIR ../pir/p72b_SI1000_0.001.pir test window shots 2 seed 220024 score wrong
+BY_FAULTS sets, accepted shots, wrong shots: {"3": [150, 0, 0], "4": [472, 0, 0], "5": [312, 0, 0]}
+TOTAL {"sets": 934, "accepted": 0, "wrong": 0, "gaps_dB": []}
+exit 0

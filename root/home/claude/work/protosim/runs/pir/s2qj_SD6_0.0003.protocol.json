@@ -1665,7 +1665,7 @@
  "cat_final": {
   "kind": "qr19_steane",
   "code": "qr_19_1_6",
-  "code_path": "C:/qcat/root/home/claude/work/thresh/codes/codes.json",
+  "code_path": "@QCAT_ROOT@/root/home/claude/work/thresh/codes/codes.json",
   "mode": "detect",
   "n": 19,
   "xL": [
@@ -1880,7 +1880,7 @@
     1
    ]
   ],
-  "lut_Z": "C:/qcat/root/home/claude/work/protosim/gadgets/luts/qr_19_1_6_Z.json",
+  "lut_Z": "@QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qr_19_1_6_Z.json",
   "rule": "lambda = x_L . m mod 3, accept iff lambda = 1 (detect mode: H_X m = 0 enforced by the PS detectors)",
   "final_detectors": [
    351,

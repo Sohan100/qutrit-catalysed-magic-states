@@ -15,8 +15,8 @@ with open(shots) as fh:
         if d.get('st') in ('accepted', 'completed') and 'fin' in d:
             rows.append((d['s'], d.get('fl', []))); raw.append(l)
 if decf == 'acc':
-    PROTOSIM = os.environ.get('PROTOSIM_ROOT', '/home/claude/work/protosim')
-    for cand in (PROTOSIM, 'C:/qcat/root/home/claude/work/protosim'):
+    PROTOSIM = os.environ.get('PROTOSIM_ROOT', '@QCAT_ROOT@/root/home/claude/work/protosim')
+    for cand in (PROTOSIM, '@QCAT_ROOT@/root/home/claude/work/protosim'):
         if os.path.isdir(cand):
             sys.path.insert(0, cand); break
     from post.soft import SoftAnalyzer

@@ -18,7 +18,7 @@ Engine tests (a, b, e, skip-vs-full): `python3 engine/tests/run_engine_tests.py`
 
 ## Builder API
 
-Run Python from `C:/qcat/root/home/claude/work/protosim` (or put it on `sys.path`) and `from core.ir import Circuit, NoiseModel`.
+Run Python from `@QCAT_ROOT@/root/home/claude/work/protosim` (or put it on `sys.path`) and `from core.ir import Circuit, NoiseModel`.
 
 ```python
 from core.ir import Circuit, NoiseModel, load_code

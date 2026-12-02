@@ -1,0 +1,95 @@
+{
+ "name": "o7c53_g5",
+ "noise": "SD6",
+ "shots": 2000000,
+ "seed": 7,
+ "Lambda2_coef": 26176230.0,
+ "Lambda2_at_p": 26.22866109352596,
+ "E_X": 0.0005715,
+ "E_X_err": 2.2340253879901896e-05,
+ "C_pairs": 14959.715445,
+ "C_pairs_err": 584.7836238187044,
+ "C_self": 779.8582284580496,
+ "C": 15739.57367345805,
+ "C_err": 584.7836238187044,
+ "n_new_reject": 1570,
+ "n_rescue": 427,
+ "n_fractional": 0,
+ "by_reason": {
+  "lambda": 17237.047455000073,
+  "accepted": -5588.625104999955,
+  "ps": 1164.842235000001,
+  "pass_rule": 2146.450860000002
+ },
+ "top_mechanisms": [
+  [
+   "column+outer_data | pass+pass",
+   6243.030854999933
+  ],
+  [
+   "outer_data+outer_data | pass+pass",
+   3376.7336700000037
+  ],
+  [
+   "outer_anc+outer_data | pass+pass",
+   3298.2049800000036
+  ],
+  [
+   "cat_data+cat_data | pass+pass",
+   -1989.393480000002
+  ],
+  [
+   "column+outer_anc | pass+pass",
+   1766.8955250000017
+  ],
+  [
+   "cat_anc+cat_anc | pass+pass",
+   1191.018465000001
+  ],
+  [
+   "cat_anc+cat_data | pass+pass",
+   785.2869000000005
+  ],
+  [
+   "column+column | pass+pass",
+   641.3176350000003
+  ],
+  [
+   "outer_anc+outer_anc | pass+pass",
+   536.6127150000002
+  ],
+  [
+   "cat_data+cc | pass+pass",
+   -405.73156500000005
+  ],
+  [
+   "cat_data+cat_data | final+pass",
+   -183.23360999999994
+  ],
+  [
+   "copy+copy | pass+pass",
+   -130.88115
+  ],
+  [
+   "cat_data+cat_data | cat_prep+pass",
+   -65.440575
+  ],
+  [
+   "cat_anc+cc | pass+pass",
+   65.440575
+  ],
+  [
+   "cat_data+cc | cat_prep+pass",
+   -39.264345
+  ]
+ ],
+ "engine_counts": {
+  "accepted": 1421,
+  "completed": 1678899,
+  "aborted": 319680,
+  "unsupported": 0,
+  "offline_fail": 0
+ },
+ "engine_seconds": 178.00995635986328,
+ "seconds": 369.12205696105957
+}

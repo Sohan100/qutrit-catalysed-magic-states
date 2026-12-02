@@ -1,7 +1,7 @@
 # t81b with the catalyst transients of post/transient.py in the Z sector: decode the shots that failed only lambda as
 # if lambda had read 1 (masked readout), gaps, posterior and the fidelity the output would have had
 import sys, json, numpy as np
-sys.path.insert(0, 'C:/qcat/root/home/claude/work/protosim')
+sys.path.insert(0, '@QCAT_ROOT@/root/home/claude/work/protosim')
 from post.soft import SoftAnalyzer
 from post.liftgap import LiftGap2
 from post.liftgap_t import TransientExtras, decode_with_extras, rows_for

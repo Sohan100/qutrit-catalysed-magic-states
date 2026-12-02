@@ -1,0 +1,29 @@
+# Decoder benchmark for BB codes under circuit-level noise
+
+## Answer
+
+For our use, the best decoder we can run on CPUs at Monte Carlo speed is GARI-NMS with 8 ensemble members, which decodes the full detector error model (both detector bases) jointly. For large runs at low $p$, putting Relay-BP-5 in front of it and sending only the least converged 10% of shots to GARI-NMS-8 keeps most of the gain at a third of the cost. For post-selection, the best confidence score is the forced logical gap computed with Tesseract. Joint Tesseract, meaning Tesseract on the full detector error model, is more accurate than GARI-NMS but costs about 50 times more, so we keep it as the accuracy reference.
+
+The evidence, all on shared shots:
+
+- GARI-NMS beats every split decoder wherever failures are not intrinsic. Against Relay-BP-5, the best split decoder, GARI-NMS-8 has 0.23 times the block failures at $[[72,12,6]]$ SD6 $p=10^{-3}$ (8 against 35 on 200,000 shots, $p_{\rm binom}=5\times10^{-7}$), 0.27 times at SD6 $2\times10^{-3}$ (42 against 157 on 60,000), 0.55 times at SI1000 $10^{-3}$ (47 against 85 on 60,000), 0.39 times at SI1000 $2\times10^{-3}$ (209 against 534 on 30,000), and 0.16 times on the gross code at SD6 $4\times10^{-3}$ (9 against 55 on 8,000, $p_{\rm binom}=3\times10^{-10}$). The 24-member version gives 0.32 at SD6 $3\times10^{-3}$, and the X-basis check gives 0.36. Logical-0 failures drop by similar factors.
+- At $p=5\times10^{-4}$ on $[[72,12,6]]$ the decoders stop mattering. Under SI1000, GARI-NMS-8 and Relay-BP-5 fail on the same 7 of 30,000 shots (6 in common), and Relay-BP-5, Relay-BP-1, Tesseract and BP-OSD-CS10 are within noise of each other on 240,000 shots. Under SD6 every decoder except BP-LSD-0 (14) logs at most 8 failures in 300,000 shots, and GARI-NMS-8 none in 30,000. Only BP-LSD-0 is still clearly worse.
+- The gain comes from joint decoding. Relay-BP-5 already sits at the exact most likely error of the split problem (an exact ILP agreed with it on most failure shots it decoded), and Tesseract on the split problem removes at most 17% of its failures, and none at $p=10^{-3}$. Joint decoding uses the other basis' detectors to identify Y and correlated two-qubit faults, and that is where the remaining errors go. At $[[72,12,6]]$ SD6 $p=2\times10^{-3}$, joint Tesseract fails on 14 of the 60,000 shots where Relay-BP-5 fails on 157 and GARI-NMS on 41.
+- Eight members are enough. GARI-NMS-8 matched the 24 and 48 member ensembles within one or two failures at every point where we ran both, at 2.5 to 6.5 times lower cost.
+- GARI-NMS-8 is affordable. It costs 18 ms per shot at $[[72,12,6]]$ SD6 $p=2\times10^{-3}$ against 6 ms for Relay-BP-5, and 0.42 s against 0.23 s on gross at SD6 $4\times10^{-3}$. One GARI call decodes the whole joint problem, while a split decoder needs one call per sector. The Relay-BP-5 first stage with GARI-NMS-8 on the 10% of shots with the most Relay-BP-5 iterations has 10 failures against 8 for GARI-NMS-8 alone at $[[72,12,6]]$ SD6 $p=10^{-3}$, at 4.0 ms per shot instead of 10.6 ms.
+- With post-selection on the Tesseract forced gap, rejecting 1% of shots at $[[72,12,6]]$ SD6 $p=2\times10^{-3}$ leaves 3 to 6 logical-0 failures out of 60,000 for every decoder except BP-LSD-0 (9), down from 82 for Relay-BP-5 and 21 for GARI-NMS. At lower rejection, and at SI1000 $p=2\times10^{-3}$ where logical-0 failures are six times more frequent, the base decoder still matters. There GARI-NMS keeps 68 logical-0 failures at 1% rejection against 157 for Relay-BP-5.
+
+The other decoders rank as follows, by their paired block-failure ratio to Relay-BP-5 at the $[[72,12,6]]$ points with $p \ge 10^{-3}$ and at the gross points with failures.
+
+| Decoder | Ratio on $[[72,12,6]]$ | Ratio on gross |
+|---|---|---|
+| Tesseract, split DEM | 0.83 to 1.08 | 0.58 at SD6 $4\times10^{-3}$ |
+| beam64 | 1.14 to 1.22 | 1.05 |
+| beam8 | 1.18 | not run |
+| Relay-BP-1 | 1.17 to 1.37 | 1.25 |
+| BP-OSD-CS10 | 1.27 to 1.39 | 3.3 to 5.3 |
+| BP-LSD-0 | 2.0 to 2.4 | 10.7 to 21 |
+
+The published Relay-BP interval for $[[72,12,6]]$, $[-0.19, 0.26]$, beat the gross interval on that code by 1.16 to 1.17 times.
+
+Some questions stay open. At $p \le 2\times10^{-3}$ on gross no decoder except BP-OSD-CS10 and BP-LSD-0 logged more than 4 failures, so those rows are bounds, and the gross ranking rests on the $p=4\times10^{-3}$ point. The joint references ran at one point only. The forced gap is too slow to compute on every shot of a $10^6$-shot run.

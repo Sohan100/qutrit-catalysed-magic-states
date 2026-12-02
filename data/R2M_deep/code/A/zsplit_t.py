@@ -27,8 +27,8 @@ import sys
 
 import numpy as np
 
-G3SRC = os.environ.get('G3SRC') or next(p for p in ('/tmp/claude-0/scratch/c25/growth3/src',
-                                                    'C:/qcat/root/tmp/claude-0/scratch/c25/growth3/src') if os.path.isdir(p))
+G3SRC = os.environ.get('G3SRC') or next(p for p in ('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src',
+                                                    '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src') if os.path.isdir(p))
 if G3SRC not in sys.path:
     sys.path.insert(0, G3SRC)
 import xsplit  # noqa: E402

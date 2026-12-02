@@ -1,5 +1,5 @@
 """R5C harvest (laptop: worker job or sandbox): pool every finished chunk per (design, noise, p) into
-C:/qcat/data/R5C_campaign/results/<key>.json.
+@QCAT_ROOT@/data/R5C_campaign/results/<key>.json.
     python harvest.py [all | set3 | set2 | cult] [--p 0.001,0.0005,...] [--only <design>,...]
 Set 3: R4V's points.py family loaders (compact, deep, s3a) on fresh chunks plus reused held-out chunks of the adopted
 circuit; the no-growth pool takes every chunk with the pass stages, the growth pool every chunk with the growth stage.
@@ -10,8 +10,8 @@ cloud merge can add the cloud chunks.  Every P(Y) point uses dmc_lib.Point (fail
 scaled by the mean infidelity of the failures), Y@P is the largest yield whose running mean P is at most P."""
 import glob, json, os, re, subprocess, sys, time
 import numpy as np
-ROOTS = ('C:/qcat', os.path.expanduser('~/mnt/qcat'))
-QROOT = next((r for r in ROOTS if os.path.isdir(r + '/data')), 'C:/qcat')
+ROOTS = ('@QCAT_ROOT@', os.path.expanduser('~/mnt/qcat'))
+QROOT = next((r for r in ROOTS if os.path.isdir(r + '/data')), '@QCAT_ROOT@')
 DATA = QROOT + '/data'
 R5 = DATA + '/R5C_campaign'
 OUT = R5 + '/results'

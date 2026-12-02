@@ -1,0 +1,36 @@
+[
+ {
+  "chunk": 220105,
+  "row": 3615,
+  "chat": 0,
+  "ilp": [
+   {
+    "obj": 466.683831256558,
+    "bound": 91.4064546557646,
+    "status": "Time limit reached",
+    "sec": 140.1
+   },
+   {
+    "obj": 183.31963794823432,
+    "bound": 101.20907300958952,
+    "status": "Time limit reached",
+    "sec": 100.0
+   },
+   {
+    "obj": 523.4464699036331,
+    "bound": 91.78309094663652,
+    "status": "Time limit reached",
+    "sec": 141.8
+   },
+   {
+    "obj": 384.9124762957494,
+    "bound": 101.87847959638952,
+    "status": "Time limit reached",
+    "sec": 100.0
+   }
+  ],
+  "ilp_gap_dB": -1230.635055227713,
+  "ilp_gap_lower_dB": -1628.1732277804288,
+  "ilp_all_optimal": false
+ }
+]

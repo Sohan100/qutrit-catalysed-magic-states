@@ -1,0 +1,79 @@
+PIR ../pir/p72b_SD6_0.001.pir test bracket shots 16 seed 220013 score True
+column r=0 qubit 7: X1 tick 15, X2 tick 24, X3 tick 60, X4 tick 69
+r=0 X12                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=0 X13                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=0 X14                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": [], "gap_all_dB": [0.0, 0.0, 0.0]}
+r=0 X23                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [0.0, 0.0, 0.0], "gap_all_dB": [0.0, 0.0, 0.0]}
+r=0 X24                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=0 X34                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=0 X123                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [62.7, 62.7, 62.7], "gap_all_dB": [62.7, 62.7, 62.7]}
+r=0 X124                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=0 X134                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=0 X234                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [42.7, 42.7, 42.7], "gap_all_dB": [42.7, 42.7, 42.7]}
+r=0 X1234                                      faults 4 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [71.4, 71.4, 71.4], "gap_all_dB": [71.4, 71.4, 71.4]}
+r=0 X1X2 + r=1 X3X4                            faults 4 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [71.4, 71.4, 71.4], "gap_all_dB": [71.4, 71.4, 71.4]}
+column r=1 qubit 8: X1 tick 22, X2 tick 31, X3 tick 67, X4 tick 76
+r=1 X12                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=1 X13                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=1 X14                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": [], "gap_all_dB": [0.0, 0.0, 0.0]}
+r=1 X23                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [0.0, 0.0, 0.0], "gap_all_dB": [0.0, 0.0, 0.0]}
+r=1 X24                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=1 X34                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=1 X123                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [59.7, 59.7, 59.7], "gap_all_dB": [59.7, 59.7, 59.7]}
+r=1 X124                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=1 X134                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=1 X234                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [35.7, 35.7, 35.7], "gap_all_dB": [35.7, 35.7, 35.7]}
+r=1 X1234                                      faults 4 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [71.4, 71.4, 71.4], "gap_all_dB": [71.4, 71.4, 71.4]}
+r=1 X1X2 + r=2 X3X4                            faults 4 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [71.4, 71.4, 71.4], "gap_all_dB": [71.4, 71.4, 71.4]}
+column r=2 qubit 27: X1 tick 23, X2 tick 32, X3 tick 68, X4 tick 77
+r=2 X12                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=2 X13                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=2 X14                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [0.0, 0.0, 0.0], "gap_all_dB": [0.0, 0.0, 0.0]}
+r=2 X23                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": [], "gap_all_dB": [0.0, 0.0, 0.0]}
+r=2 X24                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=2 X34                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=2 X123                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [55.2, 55.2, 55.2], "gap_all_dB": [55.2, 55.2, 55.2]}
+r=2 X124                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=2 X134                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=2 X234                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [35.7, 35.7, 35.7], "gap_all_dB": [35.7, 35.7, 35.7]}
+r=2 X1234                                      faults 4 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [71.4, 71.4, 71.4], "gap_all_dB": [71.4, 71.4, 71.4]}
+r=2 X1X2 + r=3 X3X4                            faults 4 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [71.4, 71.4, 71.4], "gap_all_dB": [71.4, 71.4, 71.4]}
+column r=3 qubit 9: X1 tick 30, X2 tick 39, X3 tick 75, X4 tick 84
+r=3 X12                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=3 X13                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=3 X14                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": [], "gap_all_dB": [0.0, 0.0, 0.0]}
+r=3 X23                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [0.0, 0.0, 0.0], "gap_all_dB": [0.0, 0.0, 0.0]}
+r=3 X24                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=3 X34                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=3 X123                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [59.7, 59.7, 59.7], "gap_all_dB": [59.7, 59.7, 59.7]}
+r=3 X124                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=3 X134                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=3 X234                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [35.7, 35.7, 35.7], "gap_all_dB": [35.7, 35.7, 35.7]}
+r=3 X1234                                      faults 4 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [71.4, 71.4, 71.4], "gap_all_dB": [71.4, 71.4, 71.4]}
+r=3 X1X2 + r=4 X3X4                            faults 4 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [71.4, 71.4, 71.4], "gap_all_dB": [71.4, 71.4, 71.4]}
+column r=4 qubit 10: X1 tick 37, X2 tick 46, X3 tick 82, X4 tick 91
+r=4 X12                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=4 X13                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=4 X14                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [4.3, 4.3, 4.3], "gap_all_dB": [4.3, 4.3, 4.3]}
+r=4 X23                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": [], "gap_all_dB": [4.3, 4.3, 4.3]}
+r=4 X24                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=4 X34                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=4 X123                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [59.7, 59.7, 59.7], "gap_all_dB": [59.7, 59.7, 59.7]}
+r=4 X124                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=4 X134                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=4 X234                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [31.4, 31.4, 31.4], "gap_all_dB": [31.4, 31.4, 31.4]}
+r=4 X1234                                      faults 4 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [71.4, 71.4, 71.4], "gap_all_dB": [71.4, 71.4, 71.4]}
+r=4 X1X2 + r=5 X3X4                            faults 4 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [71.4, 71.4, 71.4], "gap_all_dB": [71.4, 71.4, 71.4]}
+column r=5 qubit 29: X1 tick 44, X2 tick 53, X3 tick 90, X4 tick 99
+r=5 X12                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=5 X13                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=5 X14                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [5.6, 5.6, 5.6], "gap_all_dB": [5.6, 5.6, 5.6]}
+r=5 X23                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 0, "F_values": [1.0], "gap_wrong_dB": [], "gap_all_dB": [5.6, 5.6, 5.6]}
+r=5 X24                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=5 X34                                        faults 2 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=5 X123                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [60.1, 60.1, 60.1], "gap_all_dB": [60.1, 60.1, 60.1]}
+r=5 X124                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=5 X134                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 16, "ok": 0, "wrong": 0}
+r=5 X234                                       faults 3 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [30.0, 30.0, 30.0], "gap_all_dB": [30.0, 30.0, 30.0]}
+r=5 X1234                                      faults 4 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [71.4, 71.4, 71.4], "gap_all_dB": [71.4, 71.4, 71.4]}
+r=5 X1X2 + r=0 X3X4                            faults 4 {"shots": 16, "rows": 16, "ps": 0, "catrule": 0, "lam": 0, "ok": 16, "wrong": 16, "F_values": [0.25], "gap_wrong_dB": [71.4, 71.4, 71.4], "gap_all_dB": [71.4, 71.4, 71.4]}

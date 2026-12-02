@@ -1,0 +1,4 @@
+P5b_si_d8|{"cat_pattern": [0, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3, "cpf_nowait": true, "colz_post_defer": true, "colz_align_wait": 8}|SI1000@0.001
+P5b_si_d6|{"cat_pattern": [0, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3, "cpf_nowait": true, "colz_post_defer": true, "colz_align_wait": 6}|SI1000@0.001
+P5b_si_d10|{"cat_pattern": [0, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3, "cpf_nowait": true, "colz_post_defer": true, "colz_align_wait": 10}|SI1000@0.001
+P5b_si_d8_fc1|{"cat_pattern": [0, 2, 3, 4, 5], "cat_end": "none", "cat_prep_cycles": 1, "npool": 2, "copy_reset": "late", "colz_slack": 3, "cpf_nowait": true, "colz_post_defer": true, "colz_align_wait": 8, "colz_fmid_cols": 1}|SI1000@0.001

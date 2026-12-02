@@ -18,7 +18,7 @@ import math, os, sys, json
 from collections import defaultdict
 import numpy as np
 
-for _p in ('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim', os.getcwd()):
+for _p in ('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim', os.getcwd()):
     if os.path.isdir(_p):
         sys.path.insert(0, _p)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

@@ -4,7 +4,7 @@ cancelled by a readout-type event).  The posterior models this as m_k = mu_k / 2
     python3 maskrate.py <pir> <mu.json> <shots.jsonl> [max_rows]"""
 import json, sys
 import numpy as np
-sys.path.insert(0, '/tmp/claude-0/decstudy/R4S_set2a/code')
+sys.path.insert(0, '@QCAT_ROOT@/data/R4S_set2a/code')
 import r4env  # noqa
 from slots import Slots
 pir, fmu, fj = sys.argv[1:4]

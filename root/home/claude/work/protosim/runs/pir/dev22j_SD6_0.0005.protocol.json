@@ -3992,7 +3992,7 @@
  "cat_final": {
   "kind": "qsurf:5:3",
   "code": "qsurf_5x3",
-  "code_path": "C:/qcat/root/home/claude/work/protosim/codes/qsurf_5x3.json",
+  "code_path": "@QCAT_ROOT@/root/home/claude/work/protosim/codes/qsurf_5x3.json",
   "mode": "detect",
   "n": 15,
   "xL": [
@@ -4116,7 +4116,7 @@
     1
    ]
   ],
-  "lut_Z": "C:/qcat/root/home/claude/work/protosim/gadgets/luts/qsurf_5x3_Z.json",
+  "lut_Z": "@QCAT_ROOT@/root/home/claude/work/protosim/gadgets/luts/qsurf_5x3_Z.json",
   "rule": "lambda = x_L . m mod 3, accept iff lambda = 1 (detect mode: H_X m = 0 enforced by the PS detectors)",
   "final_detectors": [
    610,

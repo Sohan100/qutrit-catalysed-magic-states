@@ -27,9 +27,9 @@ def _first(*ps):
 
 HOME = os.path.expanduser('~')
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROTO = _first('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim', HOME + '/mnt/qcat/root/home/claude/work/protosim')
-DCODE = _first('/tmp/claude-0/decstudy/D_outer/code', 'C:/qcat/data/R4V_verify/dcode', HOME + '/mnt/qcat/data/R4V_verify/dcode')
-R2J = _first('/tmp/claude-0/decstudy/R2J_steane/code', 'C:/qcat/data/R2J_steane/code', HOME + '/mnt/qcat/data/R2J_steane/code')
+PROTO = _first('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim', HOME + '/mnt/qcat/root/home/claude/work/protosim')
+DCODE = _first('@QCAT_ROOT@/data/D_outer/code', '@QCAT_ROOT@/data/R4V_verify/dcode', HOME + '/mnt/qcat/data/R4V_verify/dcode')
+R2J = _first('@QCAT_ROOT@/data/R2J_steane/code', '@QCAT_ROOT@/data/R2J_steane/code', HOME + '/mnt/qcat/data/R2J_steane/code')
 os.environ['PROTOSIM'] = PROTO
 for _p in (PROTO, R2J, DCODE):
     if _p not in sys.path:

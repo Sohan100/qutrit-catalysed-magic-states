@@ -46,7 +46,7 @@ class BBPass:
         wmeta = json.load(open(pir[:-4] + '.meta.json'))
         det_tick = wmeta['det_tick']
         stem = os.path.basename(pir)[:-4]
-        table_dir = table_dir or 'C:/qcat/root/tmp/claude-0/scratch/s2/tables'
+        table_dir = table_dir or '@QCAT_ROOT@/root/tmp/claude-0/scratch/s2/tables'
         os.makedirs(table_dir, exist_ok=True)
         self.sd = {}
         self.bp = {}

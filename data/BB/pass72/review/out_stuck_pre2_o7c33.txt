@@ -1,0 +1,4 @@
+PIR @QCAT_ROOT@/data/LADDER/pir/o7c33/o7c33_SD6_0.001.pir lightest X_L weight 3 per 1024
+  col r=6 group [2, 4, 5] ov 2 stick+unstick+X^1 on [np.int64(3)] acc-and-fail 0.0068  1-F=0.75,g=95.1:7
+  col r=6 group [2, 4, 5] ov 2 stick+unstick+X^2 on [np.int64(3)] acc-and-fail 0.0166  1-F=0.75,g=95.1:17
+  col r=6 stick+unstick only                                 acc-and-fail 0.0000  

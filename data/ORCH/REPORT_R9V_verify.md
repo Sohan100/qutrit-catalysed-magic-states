@@ -1,4 +1,4 @@
-REPORT.md was refused, so this is the full report. Notes, code and data are in /tmp/claude-0/decstudy/R9V_verify.
+REPORT.md was refused, so this is the full report. Notes, code and data are in @QCAT_ROOT@/data/R9V_verify.
 
 We re-derived every row with our own code from chunk summaries, raw cloud chunk outputs and raw exact-T cultivation samples. Every number reproduces. Two accounting choices differ between the sides and change the verdict.
 

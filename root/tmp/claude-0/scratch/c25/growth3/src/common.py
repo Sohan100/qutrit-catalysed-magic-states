@@ -1,7 +1,7 @@
 """Shared helpers for the set-3 growth simulation (agent G3, campaign c25).
 
 Paths, designs, chunk discovery, record loading and the outer-code bookkeeping (FINAL detectors, last noisy record
-of every outer check, data ordering) that the growth needs.  Nothing here modifies C:/qcat/root/home/claude/work/protosim.
+of every outer check, data ordering) that the growth needs.  Nothing here modifies @QCAT_ROOT@/root/home/claude/work/protosim.
 """
 import glob
 import gzip
@@ -13,8 +13,8 @@ import sys
 
 import numpy as np
 
-PROTOSIM = 'C:/qcat/root/home/claude/work/protosim'
-SCR = 'C:/qcat/root/tmp/claude-0/scratch'
+PROTOSIM = '@QCAT_ROOT@/root/home/claude/work/protosim'
+SCR = '@QCAT_ROOT@/root/tmp/claude-0/scratch'
 G3 = SCR + '/c25/growth3'
 TMP = G3 + '/tmp'
 if PROTOSIM not in sys.path:

@@ -1,11 +1,11 @@
 """R5C gate (worker job CMP 45): waits for the template tests, then releases or holds campaign jobs.
     python gate.py [--dry] [--max_hours 6]
-Set-2 production jobs wait in C:/qcat/data/R5C_campaign/hold/set2 and go back to jobs/queue (same names, so the same
+Set-2 production jobs wait in @QCAT_ROOT@/data/R5C_campaign/hold/set2 and go back to jobs/queue (same names, so the same
 priority) when the pass part of their test chunk ran (points or pool file written). A set-3 design whose test at a new
 p failed has that block's jobs moved from jobs/queue to hold/set3_<p>. Any error releases every held job (the campaign
 must not stall), and every decision lands in hold/gate_log.txt."""
 import glob, json, os, re, sys, time
-ROOTS = ('C:/qcat', os.path.expanduser('~/mnt/qcat'))
+ROOTS = ('@QCAT_ROOT@', os.path.expanduser('~/mnt/qcat'))
 H = next(r for r in ROOTS if os.path.isdir(r + '/data'))
 J, R5 = H + '/jobs', H + '/data/R5C_campaign'
 HOLD = R5 + '/hold'

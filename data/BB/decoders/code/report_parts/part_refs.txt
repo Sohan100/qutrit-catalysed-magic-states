@@ -1,0 +1,13 @@
+## Near-optimal references
+
+In the split form, on the memory-basis DEM, Tesseract is fast enough to decode every shot of $[[72,12,6]]$, and it appears in the tables above. To see how far each decoder sits from the best achievable answer, we also ran two joint references, Tesseract on the full DEM and Relay-BP-5 on the full DEM (XYZ Relay-BP), plus the exact most-likely-error ILP on the memory-basis DEM. These are too slow for the whole file, so they decode a case-control set at $[[72,12,6]]$ SD6 $p=2\times10^{-3}$. The set $S$ holds every shot that any of the eight production decoders failed on 60,000 shared shots (the union $U$, 480 shots), plus a uniform random sample $R$ of 2,000 shots. The joint references decoded all of $U$ and 300 shots of $R$. A reference's total failure count is its failures in $U$ plus $(N-|U|)$ times its failure fraction on the sampled shots outside $U$. No reference failed on any of the 300 sampled shots outside $U$, so the totals below are the counts inside $U$.
+
+REFTABLE
+
+GARI-NMS-8 was not one of the eight decoders that define $U$, so its overlap row covers the 39 of its 42 failures that fall in $U$. The ILP column covers only the first 80 shots of $U$, where the ILP itself fails on 20.
+
+Three things follow.
+
+- On the split problem, Relay-BP-5 is already at the exact most likely error. Of 80 failure shots the ILP decoded, the ILP and Relay-BP-5 fail together on 16, the ILP alone fixes 5 and fails alone on 4. Tesseract on the memory-basis DEM removes only 15 to 17% of Relay-BP-5's failures (131 against 157 block failures on these 60,000 shots, 215 against 252 on the full 100,000). Swapping in the lighter logical class found by the forced decoders changes no Tesseract prediction and fixes only 5 of 82 Relay-BP-5 logical-0 failures. Better split decoders cannot beat Relay-BP-5 by much here.
+- Joint decoding is where the remaining errors go. The other basis' detectors tell the decoder which X and Z faults came from the same Y or two-qubit Pauli. Joint Tesseract fails on 14 shots where Relay-BP-5 fails on 157, an 11-fold reduction, and XYZ Relay-BP fails on 29.
+- GARI-NMS takes most of that gain at a fraction of the cost. It fails on 41 shots, 2.9 times joint Tesseract and 1.4 times XYZ Relay-BP, at 45 ms per shot (18 ms with 8 members) against about 0.9 s for joint Tesseract and 0.34 s for XYZ Relay-BP on random shots.

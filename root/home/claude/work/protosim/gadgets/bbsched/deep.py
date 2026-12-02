@@ -1,6 +1,6 @@
 """Deeper bounded stim search on one BB schedule: python3 deep.py <index> <max_event_set_size> <max_degree> <rounds>"""
 import sys, os, time, json
-sys.path.insert(0, 'C:/qcat/root/home/claude/work/protosim')
+sys.path.insert(0, '@QCAT_ROOT@/root/home/claude/work/protosim')
 from gadgets.bbsched.eval_sched import sched_from_line, circuit
 here = os.path.dirname(os.path.abspath(__file__))
 lines = [l for l in open(os.path.join(here, 'all.txt')).read().split('\n') if l.strip()]

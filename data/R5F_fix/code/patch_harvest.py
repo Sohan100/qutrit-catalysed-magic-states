@@ -5,8 +5,8 @@ src, dst = sys.argv[1], sys.argv[2]
 s = open(src).read()
 assert hashlib.md5(s.encode()).hexdigest() == '8434fdfeff39c367991962e313f2a3aa', 'unexpected source version'
 R = [
-('"""R5C harvest (laptop: worker job or sandbox): pool every finished chunk per (design, noise, p) into\nC:/qcat/data/R5C_campaign/results/<key>.json.\n',
- '"""R5F_fix copy of R5C\'s harvest.py: set 3a on R5G\'s stack (r5f3a.py: s3arx with P5X, Gf growth and the D arm, s3as rx\nwith Gf growth, the production-circuit s3a chunks apart as design s3a_prod, set key 3a_prodcircuit). Output in\nC:/qcat/data/R5F_fix/results. Everything else as R5C\'s version:\nR5C harvest (laptop: worker job or sandbox): pool every finished chunk per (design, noise, p) into\nC:/qcat/data/R5C_campaign/results/<key>.json.\n'),
+('"""R5C harvest (laptop: worker job or sandbox): pool every finished chunk per (design, noise, p) into\n@QCAT_ROOT@/data/R5C_campaign/results/<key>.json.\n',
+ '"""R5F_fix copy of R5C\'s harvest.py: set 3a on R5G\'s stack (r5f3a.py: s3arx with P5X, Gf growth and the D arm, s3as rx\nwith Gf growth, the production-circuit s3a chunks apart as design s3a_prod, set key 3a_prodcircuit). Output in\n@QCAT_ROOT@/data/R5F_fix/results. Everything else as R5C\'s version:\nR5C harvest (laptop: worker job or sandbox): pool every finished chunk per (design, noise, p) into\n@QCAT_ROOT@/data/R5C_campaign/results/<key>.json.\n'),
 ("OUT = R5 + '/results'\n", "OUT = DATA + '/R5F_fix/results'\n"),
 ("NOISE = {'dev17l': 'SI1000', 'dev22q': 'SD6', 'dev18j': 'SI1000', 'dev22j': 'SD6', 's3a': 'SI1000', 's3as': 'SD6'}\n",
  "NOISE = {'dev17l': 'SI1000', 'dev22q': 'SD6', 'dev18j': 'SI1000', 'dev22j': 'SD6', 's3a': 'SI1000', 's3as': 'SD6', 's3a_prod': 'SI1000'}\n"),

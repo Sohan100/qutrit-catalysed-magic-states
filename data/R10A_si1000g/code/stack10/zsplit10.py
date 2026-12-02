@@ -27,8 +27,8 @@ import sys
 
 import numpy as np
 
-G3SRC = os.environ.get('G3SRC') or next(p for p in ('/tmp/claude-0/scratch/c25/growth3/src',
-                                                    'C:/qcat/root/tmp/claude-0/scratch/c25/growth3/src') if os.path.isdir(p))
+G3SRC = os.environ.get('G3SRC') or next(p for p in ('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src',
+                                                    '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src') if os.path.isdir(p))
 if G3SRC not in sys.path:
     sys.path.insert(0, G3SRC)
 import xsplit  # noqa: E402
@@ -76,12 +76,18 @@ class ZSplitT(xsplit.XSplit):
         reps = np.zeros(S, dtype=np.int64)
         Rsets = []
         flip1 = bool(getattr(self, 'flip1', False))     # R10A2: also every single flip of u outside R
+        flipD = bool(getattr(self, 'flipD', False))     # R10A2: also u xor (checks of one S data qubit), weight >= 2
+        if flipD and getattr(self, '_dcols', None) is None:
+            H = np.array(self.oi.HZ if self.IM.typ == 'Z' else self.oi.HX, dtype=np.uint8)
+            assert H.shape[0] == K, (H.shape, K)
+            self._dcols = [np.flatnonzero(H[:, q]) for q in range(H.shape[1]) if H[:, q].sum() >= 2]
+        nD = len(self._dcols) if flipD else 0
         for i in range(S):
             R = np.flatnonzero(iv[i] | u[i])
             if len(R) > self.rmax:
                 R = np.zeros(0, dtype=np.int64)
             Rsets.append(R)
-            reps[i] = (1 << len(R)) + (K - len(R) if flip1 else 0)
+            reps[i] = (1 << len(R)) + (K - len(R) if flip1 else 0) + nD
         nv = int(reps.sum())
         shot_of = np.repeat(np.arange(S), reps)
         Jall = np.zeros((nv, K), dtype=np.uint8)
@@ -105,6 +111,12 @@ class ZSplitT(xsplit.XSplit):
                         continue
                     J = base.copy()
                     J[t] ^= 1
+                    Jall[pos] = J
+                    pos += 1
+            if flipD:
+                for cols in self._dcols:
+                    J = base.copy()
+                    J[cols] ^= 1
                     Jall[pos] = J
                     pos += 1
         assert pos == nv, (pos, nv)

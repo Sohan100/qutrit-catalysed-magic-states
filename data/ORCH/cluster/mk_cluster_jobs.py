@@ -1,4 +1,4 @@
-"""Write the job files of the first cluster batch (runs in the laptop sandbox, from C:/qcat).
+"""Write the job files of the first cluster batch (runs in the laptop sandbox, from @QCAT_ROOT@).
 
     python3 mk_cluster_jobs.py OUTDIR
 

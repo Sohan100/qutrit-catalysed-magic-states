@@ -1,0 +1,18 @@
+# PIDs of every background process the pass72b review started (host pid purpose start stop)
+hertz 1438112 sig_SD6_0 2026-10-28_01:51:50
+hertz 1438113 sig_SD6_1 2026-10-28_01:51:50
+hertz 1438114 sig_SI1000_0 2026-10-28_01:51:50
+hertz 1438115 sig_SI1000_1 2026-10-28_01:51:50
+glaser 4080186 repro 2026-10-28_01:54:00
+hertz 1438985 ilptest(foreground via ssh) 2026-10-28_02:07:05
+hertz 1438989 ilptest python child
+hertz 1439537 screen_xmid_SD6 (subshell; python child 1439538) 2026-10-28_02:27
+hertz 1439670 screen_xmid_SI1000 2026-10-28_02:18:11
+glaser 4090504 stagealt_SD6 2026-10-28_02:19:16
+glaser 4090508 stagealt_SI1000 2026-10-28_02:19:16
+stopped hertz 1438989 (ilptest) by PID at 2026-10-28_02:19:39: too slow, restructured
+hertz (foreground, timeout 500) ilptest ILP-only run 02:23-02:32, finished
+hertz 1440068 tess_conf 2026-10-28_02:28:54
+hertz 1440406 tess_good 2026-10-28_02:34:02
+hertz 1439537 screen_xmid_SD6 2026-10-28_03:01:36
+hertz  screen_xmid_SI1000 2026-10-28_03:01:36

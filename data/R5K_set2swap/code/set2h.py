@@ -21,8 +21,8 @@ V/out = V_total / n at each cut; EV_pass from kvol.json (s2k, EV_rounds_prod; B'
 or vol2.npz (s2qj, EV_prod; A3: attempts N P(quiet), volume N P(quiet) EV_A3_prod + V_handoff x quiet fraction)."""
 import glob, json, os, re, sys, time
 import numpy as np
-ROOTS = ('C:/qcat', os.path.expanduser('~/mnt/qcat'))
-QROOT = next((r for r in ROOTS if os.path.isdir(r + '/data')), 'C:/qcat')
+ROOTS = ('@QCAT_ROOT@', os.path.expanduser('~/mnt/qcat'))
+QROOT = next((r for r in ROOTS if os.path.isdir(r + '/data')), '@QCAT_ROOT@')
 DATA = QROOT + '/data'
 R5C = DATA + '/R5C_campaign'
 K = DATA + '/R5K_set2swap'

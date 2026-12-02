@@ -1,0 +1,20 @@
+{
+ "pir": "p72b_SD6_0.001.pir",
+ "q": 9e-05,
+ "copies": 24,
+ "near_locations": 2193,
+ "window": {
+  "lists": 0,
+  "bad": []
+ },
+ "random": {
+  "lists": 20000,
+  "shots": 40000,
+  "rows": 28648,
+  "ok": 2614,
+  "wrong": 0,
+  "bad": [],
+  "pairs_accepted": 1310,
+  "pairs_wrong": 0
+ }
+}

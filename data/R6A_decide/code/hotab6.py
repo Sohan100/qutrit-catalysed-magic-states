@@ -19,10 +19,10 @@ import sys
 import numpy as np
 from scipy.stats import binom
 
-for _p in ('/tmp/claude-0/scratch/c25/dmc', 'C:/qcat/root/tmp/claude-0/scratch/c25/dmc', os.path.expanduser('~/mnt/qcat/root/tmp/claude-0/scratch/c25/dmc')):
+for _p in ('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/dmc', os.path.expanduser('~/mnt/qcat/root/tmp/claude-0/scratch/c25/dmc')):
     if os.path.isdir(_p):
         sys.path.insert(0, _p)
-for _p in ('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim', os.path.expanduser('~/mnt/qcat/root/home/claude/work/protosim')):
+for _p in ('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim', os.path.expanduser('~/mnt/qcat/root/home/claude/work/protosim')):
     if os.path.isdir(_p):
         sys.path.insert(0, _p)
 from dmc_lib import Point  # noqa: E402

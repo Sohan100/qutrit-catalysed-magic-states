@@ -5,7 +5,7 @@ top-up of the queue from the hold_* folders (oldest first) when fewer than MIN j
 
 Moved hold jobs are renamed <epoch>_H<seq>_<original name> so they queue behind the jobs already waiting, in the
 order they were moved (hold_B first: round 1; then hold_R2K and hold_R2M by their epoch prefix).
-State (seen failures, moves) is kept in C:/qcat/data/R3H_harvest/state.json.
+State (seen failures, moves) is kept in @QCAT_ROOT@/data/R3H_harvest/state.json.
 """
 import glob, json, os, re, sys, time
 

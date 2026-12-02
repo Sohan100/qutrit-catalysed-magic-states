@@ -21,7 +21,7 @@ import hbuild, hdecode, hcat, hsim
 def main():
     pir = sys.argv[1]
     rules = sys.argv[2:] or ['simple', 'better']
-    H = hsim.Handoff(pir, os.environ.get('HANDOFF_CIRC', 'C:/qcat/root/tmp/claude-0/scratch/c25/handoff/circ'), verbose=False)
+    H = hsim.Handoff(pir, os.environ.get('HANDOFF_CIRC', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/handoff/circ'), verbose=False)
     m = H.meta; fam = m['family']
     cls = H.cls
     ndet = len(cls)

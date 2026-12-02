@@ -1,0 +1,668 @@
+[
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 0,
+  "set": "stick + unstick",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19972,
+  "lam": 0,
+  "ok": 28,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 0,
+  "set": "stick + unstick + X^1 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19976,
+  "lam": 0,
+  "ok": 24,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 0,
+  "set": "stick + unstick + X^2 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19975,
+  "lam": 0,
+  "ok": 25,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 5,
+  "set": "stick + unstick",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19981,
+  "lam": 0,
+  "ok": 19,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 5,
+  "set": "stick + unstick + X^1 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19972,
+  "lam": 0,
+  "ok": 28,
+  "wrong": 28,
+  "F_values": [
+   0.25
+  ],
+  "gap_wrong_dB": [
+   71.4,
+   71.4,
+   71.4
+  ]
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 5,
+  "set": "stick + unstick + X^2 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19980,
+  "lam": 0,
+  "ok": 20,
+  "wrong": 20,
+  "F_values": [
+   0.25
+  ],
+  "gap_wrong_dB": [
+   71.4,
+   71.4,
+   71.4
+  ]
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 0,
+  "set": "stick + unstick",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19987,
+  "lam": 0,
+  "ok": 13,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 0,
+  "set": "stick + unstick + X^1 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19975,
+  "lam": 0,
+  "ok": 25,
+  "wrong": 19,
+  "F_values": [
+   0.0,
+   1.0
+  ],
+  "gap_wrong_dB": [
+   54.0,
+   54.0,
+   54.0
+  ]
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 0,
+  "set": "stick + unstick + X^2 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19971,
+  "lam": 0,
+  "ok": 29,
+  "wrong": 19,
+  "F_values": [
+   0.0,
+   1.0
+  ],
+  "gap_wrong_dB": [
+   54.0,
+   54.0,
+   54.0
+  ]
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 5,
+  "set": "stick + unstick",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19264,
+  "lam": 0,
+  "ok": 736,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 5,
+  "set": "stick + unstick + X^1 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19264,
+  "lam": 0,
+  "ok": 736,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 5,
+  "set": "stick + unstick + X^2 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19264,
+  "lam": 0,
+  "ok": 736,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 0,
+  "set": "stick + unstick",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19972,
+  "lam": 0,
+  "ok": 28,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 0,
+  "set": "stick + unstick + X^1 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19976,
+  "lam": 0,
+  "ok": 24,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 0,
+  "set": "stick + unstick + X^2 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19975,
+  "lam": 0,
+  "ok": 25,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 5,
+  "set": "stick + unstick",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19981,
+  "lam": 0,
+  "ok": 19,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 5,
+  "set": "stick + unstick + X^1 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19972,
+  "lam": 0,
+  "ok": 28,
+  "wrong": 28,
+  "F_values": [
+   0.25
+  ],
+  "gap_wrong_dB": [
+   71.4,
+   71.4,
+   71.4
+  ]
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 5,
+  "set": "stick + unstick + X^2 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19980,
+  "lam": 0,
+  "ok": 20,
+  "wrong": 20,
+  "F_values": [
+   0.25
+  ],
+  "gap_wrong_dB": [
+   71.4,
+   71.4,
+   71.4
+  ]
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 0,
+  "set": "stick + unstick",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19987,
+  "lam": 0,
+  "ok": 13,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 0,
+  "set": "stick + unstick + X^1 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19975,
+  "lam": 0,
+  "ok": 25,
+  "wrong": 19,
+  "F_values": [
+   0.0,
+   1.0
+  ],
+  "gap_wrong_dB": [
+   54.0,
+   54.0,
+   54.0
+  ]
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 0,
+  "set": "stick + unstick + X^2 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19971,
+  "lam": 0,
+  "ok": 29,
+  "wrong": 19,
+  "F_values": [
+   0.0,
+   1.0
+  ],
+  "gap_wrong_dB": [
+   54.0,
+   54.0,
+   54.0
+  ]
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 5,
+  "set": "stick + unstick",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19264,
+  "lam": 0,
+  "ok": 736,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 5,
+  "set": "stick + unstick + X^1 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19264,
+  "lam": 0,
+  "ok": 736,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 5,
+  "set": "stick + unstick + X^2 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19264,
+  "lam": 0,
+  "ok": 736,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 0,
+  "set": "stick + unstick",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19972,
+  "lam": 0,
+  "ok": 28,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 0,
+  "set": "stick + unstick + X^1 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19976,
+  "lam": 0,
+  "ok": 24,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 0,
+  "set": "stick + unstick + X^2 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19975,
+  "lam": 0,
+  "ok": 25,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 5,
+  "set": "stick + unstick",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19981,
+  "lam": 0,
+  "ok": 19,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 5,
+  "set": "stick + unstick + X^1 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19972,
+  "lam": 0,
+  "ok": 28,
+  "wrong": 28,
+  "F_values": [
+   0.25
+  ],
+  "gap_wrong_dB": [
+   71.4,
+   71.4,
+   71.4
+  ]
+ },
+ {
+  "group": 1,
+  "gate": 0,
+  "r": 5,
+  "set": "stick + unstick + X^2 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19980,
+  "lam": 0,
+  "ok": 20,
+  "wrong": 20,
+  "F_values": [
+   0.25
+  ],
+  "gap_wrong_dB": [
+   71.4,
+   71.4,
+   71.4
+  ]
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 0,
+  "set": "stick + unstick",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19987,
+  "lam": 0,
+  "ok": 13,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 0,
+  "set": "stick + unstick + X^1 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19975,
+  "lam": 0,
+  "ok": 25,
+  "wrong": 19,
+  "F_values": [
+   0.0,
+   1.0
+  ],
+  "gap_wrong_dB": [
+   54.0,
+   54.0,
+   54.0
+  ]
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 0,
+  "set": "stick + unstick + X^2 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19971,
+  "lam": 0,
+  "ok": 29,
+  "wrong": 19,
+  "F_values": [
+   0.0,
+   1.0
+  ],
+  "gap_wrong_dB": [
+   54.0,
+   54.0,
+   54.0
+  ]
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 5,
+  "set": "stick + unstick",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19264,
+  "lam": 0,
+  "ok": 736,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 5,
+  "set": "stick + unstick + X^1 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19264,
+  "lam": 0,
+  "ok": 736,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ },
+ {
+  "group": 1,
+  "gate": 1,
+  "r": 5,
+  "set": "stick + unstick + X^2 completion",
+  "shots": 20000,
+  "rows": 20000,
+  "ps": 0,
+  "catrule": 19264,
+  "lam": 0,
+  "ok": 736,
+  "wrong": 0,
+  "F_values": [
+   1.0
+  ],
+  "gap_wrong_dB": []
+ }
+]

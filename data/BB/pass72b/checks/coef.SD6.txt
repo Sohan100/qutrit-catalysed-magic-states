@@ -1,0 +1,15 @@
+column r=0 gate 0: B ticks [13, 14, 15], A ticks [24], zero-syndrome flip pairs 12, sum r_b r_a / p^2 = 0.053
+column r=0 gate 1: B ticks [58, 59, 60], A ticks [69], zero-syndrome flip pairs 12, sum r_b r_a / p^2 = 0.053
+column r=1 gate 0: B ticks [22], A ticks [31], zero-syndrome flip pairs 4, sum r_b r_a / p^2 = 0.018
+column r=1 gate 1: B ticks [67], A ticks [76], zero-syndrome flip pairs 4, sum r_b r_a / p^2 = 0.018
+column r=2 gate 0: B ticks [23], A ticks [32], zero-syndrome flip pairs 4, sum r_b r_a / p^2 = 0.018
+column r=2 gate 1: B ticks [68], A ticks [77], zero-syndrome flip pairs 4, sum r_b r_a / p^2 = 0.018
+column r=3 gate 0: B ticks [30], A ticks [39], zero-syndrome flip pairs 4, sum r_b r_a / p^2 = 0.018
+column r=3 gate 1: B ticks [75], A ticks [84], zero-syndrome flip pairs 4, sum r_b r_a / p^2 = 0.018
+column r=4 gate 0: B ticks [37], A ticks [46, 47], zero-syndrome flip pairs 6, sum r_b r_a / p^2 = 0.062
+column r=4 gate 1: B ticks [82], A ticks [91], zero-syndrome flip pairs 4, sum r_b r_a / p^2 = 0.018
+column r=5 gate 0: B ticks [44], A ticks [53, 54, 55], zero-syndrome flip pairs 8, sum r_b r_a / p^2 = 0.071
+column r=5 gate 1: B ticks [90], A ticks [99], zero-syndrome flip pairs 4, sum r_b r_a / p^2 = 0.018
+S_gate1 = 0.240  S_gate2 = 0.142  A_4 = S_1 S_2 = 0.034  ->  A_4 p^4 = 3.41e-14 at p = 0.001
+window rates: R_B gate1 4.267 gate2 4.267, R_A gate1 5.067 gate2 3.200; three-fault estimates A_3(X1X2X3) ~ S_1 R_B2 = 1.024, A_3(X2X3X4) ~ R_A1 S_2 = 0.721
+exit 0

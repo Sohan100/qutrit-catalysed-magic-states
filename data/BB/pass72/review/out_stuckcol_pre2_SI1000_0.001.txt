@@ -1,0 +1,5 @@
+lightest X_L weight 6, 42 representatives; largest column-group overlap g_X = 5 -> t = 2 + d_X - g_X = 3
+column r=5 qubit 29 gate 0 group [0, 2, 3, 4, 10, 12, 14] overlap 5, stick at 96, unstick at 133, completion on [np.int64(9)]
+   stick + unstick                      faults 2 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^1 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}
+   stick + unstick + X^2 completion     faults 3 {"shots": 20000, "rows": 20000, "ps": 0, "catrule": 20000, "lam": 0, "ok": 0}

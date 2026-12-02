@@ -1,6 +1,6 @@
 """Laptop sandbox builder: python3 mk8l.py <base design> <noise> <p> <out name> '<json overrides>'
 Builds with build8l (= build8 with the sandbox protosim root), writes $HOME/mnt/qcat/data/R9D_deep/pir/<name>_<noise>_<p>.*
-and rewrites the sandbox prefix in the json files to C:/qcat (paths the Windows worker reads)."""
+and rewrites the sandbox prefix in the json files to @QCAT_ROOT@ (paths the Windows worker reads)."""
 import sys, json, os, glob
 H = os.path.expanduser('~/mnt/qcat')
 ROOT = H + '/root/home/claude/work/protosim'
@@ -19,7 +19,7 @@ os.chdir(cwd)
 w = meta['written']
 for f in glob.glob(out[:-4] + '.*.json') + [out]:
     s = open(f).read()
-    s2 = s.replace(H + '/root/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim').replace(H, 'C:/qcat')
+    s2 = s.replace(H + '/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim').replace(H, '@QCAT_ROOT@')
     if s2 != s:
         open(f, 'w').write(s2)
 print(name, noise, p, 'ticks', w['ntick'], 'nloc', w['nloc'], 'peak', w['peak_qubits'], w['peak_qutrits'])

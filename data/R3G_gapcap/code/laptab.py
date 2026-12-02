@@ -1,5 +1,5 @@
 """R3G_gapcap laptop table: builds the config from every finished wide-enumeration output (XRX: R2I's B1 rx chunks with
-C and ZM; XA: A's B0 held-out chunks, ZM alone) and runs final_tab.py.  Writes C:/qcat/data/R3G_gapcap/tab/final_lap.txt
+C and ZM; XA: A's B0 held-out chunks, ZM alone) and runs final_tab.py.  Writes @QCAT_ROOT@/data/R3G_gapcap/tab/final_lap.txt
 and .json.  Safe to run any number of times (each xf job ends with it; the last one sees every output)."""
 import contextlib
 import glob
@@ -10,7 +10,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-DATA = 'C:/qcat/data' if os.path.isdir('C:/qcat/data') else os.path.expanduser('~/mnt/qcat/data')
+DATA = '@QCAT_ROOT@/data' if os.path.isdir('@QCAT_ROOT@/data') else os.path.expanduser('~/mnt/qcat/data')
 R = DATA + '/R3G_gapcap'
 
 

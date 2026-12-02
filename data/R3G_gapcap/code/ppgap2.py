@@ -36,10 +36,10 @@ def _first(*ps):
     return None
 
 
-G3SRC = _first('/tmp/claude-0/scratch/c25/growth3/src', 'C:/qcat/root/tmp/claude-0/scratch/c25/growth3/src')
-PROTO = _first('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim')
-CCODE = _first('/tmp/claude-0/decstudy/C_catrule/code', 'C:/qcat/data/C_catrule/code')
-ACODE = _first('/tmp/claude-0/decstudy/A_growth3/code', 'C:/qcat/data/A_growth3/code')
+G3SRC = _first('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src')
+PROTO = _first('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim')
+CCODE = _first('@QCAT_ROOT@/data/C_catrule/code', '@QCAT_ROOT@/data/C_catrule/code')
+ACODE = _first('@QCAT_ROOT@/data/A_growth3/code', '@QCAT_ROOT@/data/A_growth3/code')
 for _p in (PROTO, G3SRC, ACODE, CCODE):
     if _p not in sys.path:
         sys.path.insert(0, _p)

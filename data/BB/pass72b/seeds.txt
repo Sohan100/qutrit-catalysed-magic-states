@@ -1,0 +1,48 @@
+# seed ledger of pass72b: seed, use. 220001 onward checked unused in every seeds*.txt under BASE on 2026-10-27.
+220001 screening: engine direct, 6000 attempts per variant, SD6 5e-4 (code/varcmp.py, every variant uses this seed)
+220002 screening: engine direct, 6000 attempts per variant, SD6 1e-3
+220003 screening: engine direct, 6000 attempts per variant, SI1000 5e-4
+220004 screening: engine direct, 6000 attempts per variant, SI1000 1e-3
+220005 screening: engine zero mode, 200 shots per variant (random ideal outcomes only)
+220006 development census (one draw per fault, no decoding) of the screening variant dev2 (cat_every 2), SD6 1e-3
+220007 development census (one draw per fault, no decoding) of the screening variant dev2 (cat_every 2), SI1000 1e-3
+220008 development tests of the class-check scripts (forced faults, trace mode) on screening PIRs
+220010 noiseless check: engine zero mode, 2000 shots per production PIR (code/run_noiseless.sh)
+220011 single-fault test SD6 1e-3: engine single mode, 3 draws per fault (code/run_single.sh, every location chunk restarts from this seed)
+220012 single-fault test SI1000 1e-3: engine single mode, 3 draws per fault
+220013 class check (a) bracket sets SD6 1e-3, forced faults, engine direct on the zero-rate twin (code/run_class.sh bracket)
+220014 class check (a) bracket sets SI1000 1e-3
+220015 class check (a) A_4 SD6 1e-3, brk_coef.py trace seeds 220015 and 220016
+220017 class check (a) A_4 SI1000 1e-3, brk_coef.py trace seeds 220017 and 220018
+220019 class check (b) Z_L sets SD6 1e-3
+220020 class check (b) Z_L sets SI1000 1e-3
+220021 class check (c) half-cancelled windows, two faults, SD6 1e-3
+220022 class check (c) half-cancelled windows, two faults, SI1000 1e-3
+220023 class check (c) windows with masks, SD6 1e-3 (also the one-mask-short runs)
+220024 class check (c) windows with masks, SI1000 1e-3 (also the one-mask-short runs)
+220025 class check (d) stuck control, SD6 1e-3
+220026 class check (d) stuck control, SI1000 1e-3
+220027 class check (e) random pairs SD6 1e-3: numpy seed 220027, engine seed 220028
+220029 class check (e) random pairs SI1000 1e-3: numpy seed 220029, engine seed 220030
+220031 SD6 0.0005 20000 2026-10-27 cal
+220035 quick census of the production PIR SD6 1e-3: engine single mode, one draw, no decoding (out/quickcensus)
+220036 quick census of the production PIR SI1000 1e-3: engine single mode, one draw, no decoding
+220102 SD6 0.0005 50000 2026-10-27 prod
+220101 SD6 0.0005 50000 2026-10-27 prod
+220032 SD6 0.001 40000 2026-10-27 cal
+220103 SD6 0.0005 50000 2026-10-27 prod
+220104 SD6 0.0005 50000 2026-10-27 prod
+220109 SI1000 0.0005 50000 2026-10-27 prod
+220110 SI1000 0.0005 50000 2026-10-27 prod
+220033 SI1000 0.0005 20000 2026-10-27 cal
+220111 SI1000 0.0005 50000 2026-10-27 prod
+220112 SI1000 0.0005 50000 2026-10-27 prod
+220105 SD6 0.001 50000 2026-10-27 prod
+220106 SD6 0.001 50000 2026-10-27 prod
+220107 SD6 0.001 50000 2026-10-27 prod
+220108 SD6 0.001 50000 2026-10-27 prod
+220113 SI1000 0.001 50000 2026-10-27 prod
+220114 SI1000 0.001 50000 2026-10-27 prod
+220115 SI1000 0.001 50000 2026-10-27 prod
+220116 SI1000 0.001 50000 2026-10-27 prod
+220034 SI1000 0.001 40000 2026-10-27 cal

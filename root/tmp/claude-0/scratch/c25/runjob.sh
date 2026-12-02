@@ -2,8 +2,8 @@
 # one direct-MC production chunk (c25): engine in direct mode, then the production decoder of the set.  No masked or
 # volume post-processing (direct counting does not use them).
 #   runjob.sh kind name noise p q shots seed      kind: t60t (set 3b) | t60b (set 3a) | bb (set 2) | set1 (strict)
-cd C:/qcat/root/home/claude/work/protosim
-P=C:/qcat/root/tmp/claude-0/scratch/c25/prod; S=C:/qcat/root/tmp/claude-0/scratch
+cd @QCAT_ROOT@/root/home/claude/work/protosim
+P=@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/prod; S=@QCAT_ROOT@/root/tmp/claude-0/scratch
 kind=$1; name=$2; noise=$3; p=$4; q=$5; n=$6; seed=$7
 pir=runs/pir/${name}_${noise}_${p}.pir
 [ -f $pir ] || { echo "missing $pir"; exit 1; }

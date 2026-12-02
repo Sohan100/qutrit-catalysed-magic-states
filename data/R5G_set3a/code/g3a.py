@@ -38,13 +38,13 @@ def _first(*ps):
 
 HOME = os.path.expanduser('~')
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROTO = _first('/home/claude/work/protosim', 'C:/qcat/root/home/claude/work/protosim',
+PROTO = _first('@QCAT_ROOT@/root/home/claude/work/protosim', '@QCAT_ROOT@/root/home/claude/work/protosim',
                HOME + '/mnt/qcat/root/home/claude/work/protosim')
-G3SRC = _first('/tmp/claude-0/scratch/c25/growth3/src', 'C:/qcat/root/tmp/claude-0/scratch/c25/growth3/src',
+G3SRC = _first('@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src', '@QCAT_ROOT@/root/tmp/claude-0/scratch/c25/growth3/src',
                HOME + '/mnt/qcat/root/tmp/claude-0/scratch/c25/growth3/src')
-ACODE = _first('/tmp/claude-0/decstudy/A_growth3/code', 'C:/qcat/data/A_growth3/code', HOME + '/mnt/qcat/data/A_growth3/code')
-R2J = _first('/tmp/claude-0/decstudy/R2J_steane/code', 'C:/qcat/data/R2J_steane/code', HOME + '/mnt/qcat/data/R2J_steane/code')
-R2L = _first('/tmp/claude-0/decstudy/R2L_growth/code', 'C:/qcat/data/R2L_growth/code', HOME + '/mnt/qcat/data/R2L_growth/code')
+ACODE = _first('@QCAT_ROOT@/data/A_growth3/code', '@QCAT_ROOT@/data/A_growth3/code', HOME + '/mnt/qcat/data/A_growth3/code')
+R2J = _first('@QCAT_ROOT@/data/R2J_steane/code', '@QCAT_ROOT@/data/R2J_steane/code', HOME + '/mnt/qcat/data/R2J_steane/code')
+R2L = _first('@QCAT_ROOT@/data/R2L_growth/code', '@QCAT_ROOT@/data/R2L_growth/code', HOME + '/mnt/qcat/data/R2L_growth/code')
 for _p in (PROTO, G3SRC, ACODE, R2J, HERE):
     if _p and _p in sys.path:
         sys.path.remove(_p)

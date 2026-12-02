@@ -4,14 +4,14 @@
 import sys, os, time, json, math
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-PROTO = os.environ.get('PROTOSIM', '/home/claude/work/protosim')
+PROTO = os.environ.get('PROTOSIM', '@QCAT_ROOT@/root/home/claude/work/protosim')
 if not os.path.isdir(PROTO):
-    PROTO = 'C:/qcat/root/home/claude/work/protosim'
+    PROTO = '@QCAT_ROOT@/root/home/claude/work/protosim'
 sys.path.insert(0, PROTO)
 sys.path.insert(0, os.getcwd())
 sys.path.insert(0, HERE)
 # R7D: catpost.py, shots.py and the rest live in C_catrule/code
-for _c in ('/tmp/claude-0/decstudy/C_catrule/code', 'C:/qcat/data/C_catrule/code'):
+for _c in ('@QCAT_ROOT@/data/C_catrule/code', '@QCAT_ROOT@/data/C_catrule/code'):
     if os.path.isdir(_c) and _c not in sys.path:
         sys.path.insert(1, _c)
 from post.soft import SoftAnalyzer
