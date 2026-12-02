@@ -1,8 +1,0 @@
-PIR @QCAT_ROOT@/data/BB/pass72/pir/p72_SD6_0.001.pir catalyst qr_19_1_6 dZ 6 lightest Z_L weight 6 support [7, 8, 9, 15, 16, 18] exponents [2, 1, 1, 1, 2, 2]
-Traceback (most recent call last):
-  File "@QCAT_ROOT@/data/BB/pass72/review/zl_test.py", line 76, in <module>
-    main()
-  File "@QCAT_ROOT@/data/BB/pass72/review/zl_test.py", line 57, in main
-    x = max(cand)
-        ^^^^^^^^^
-ValueError: max() iterable argument is empty

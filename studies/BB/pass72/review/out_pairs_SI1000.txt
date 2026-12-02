@@ -1,0 +1,11 @@
+PIR @QCAT_ROOT@/studies/BB/pass72/pir/p72_SI1000_0.001.pir
+ pairD                        completed lam=1 ndet=9 flips=27 F=0.25: 8 | dets of last seed [83, 97, 190, 193, 199, 222, 610, 619, 625]
+       loc=4039 line=135 target=25 op=QDEP1 tick=24 paulis=1 1
+       loc=66571 line=2487 target=10 op=QDEP1 tick=245 paulis=1 0
+ pairE                        completed lam=1 ndet=6 flips=15 F=1.0: 8 | dets of last seed [310, 319, 325, 439, 442, 448]
+       loc=35016 line=1303 target=10 op=QDEP1 tick=132 paulis=1 0
+       loc=40388 line=1486 target=7 op=QDEP1 tick=150 paulis=0 1
+ E_Xonly                      completed lam=2 ndet=3 flips=9 F=0.25: 8 | dets of last seed [310, 319, 325]
+       loc=35016 line=1303 target=10 op=QDEP1 tick=132 paulis=1 0
+ E_Zonly                      completed lam=2 ndet=3 flips=6 F=0.25: 8 | dets of last seed [439, 442, 448]
+       loc=40388 line=1486 target=7 op=QDEP1 tick=150 paulis=0 1

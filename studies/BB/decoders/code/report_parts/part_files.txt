@@ -1,0 +1,14 @@
+## Files
+
+Everything lives in studies/BB/decoders.
+
+- LITERATURE.md is the literature review and benchmark plan this run started from.
+- results.csv has one row per point and decoder over every block that decoder finished: shots, block and logical-0 failures, per-round rates with 95% Wilson intervals, CPU time statistics and convergence.
+- paired.csv has one row per point and decoder against Relay-BP-5 on shared blocks, with discordant counts and exact binomial p-values.
+- soft_free.csv holds the free-score post-selection curves on all shots, and soft_gap.csv the forced-gap, cascade and exact-gap curves on the case-control sets with the case-control weights.
+- reference_audit.csv compares every decoder with the joint references and the ILP on the case-control shots. hybrid.csv and hybrid_ref.csv hold the escalation hybrids (cheap first decoder, GARI-NMS or a joint reference on the least confident shots). swap.csv counts failures where the forced decoders found a lighter solution in the other logical-0 class.
+- fig_ler.png, fig_time.png and fig_soft.png are the figures.
+- out/POINT/DECODER/bNNNN.npz hold per-shot predictions, failure flags, solution weight, iterations, convergence and CPU time. shots/POINT/bNNNN.npz hold the shared bit-packed shots and their seeds. cc/ holds the case-control selections, forced decodes and reference decodes. circuits/ and dem/ hold the stim circuits and DEMs.
+- code/ holds the harness. points.py builds circuits and DEMs and samples shots, decoders2.py wraps every decoder, gari_adapter.py rebuilds the GARI matrices for our DEMs, run_block.py is the work-queue worker, make_tasks.py writes the task list, casecontrol.py runs the forced gap and the references, and analyze.py, analyze_cc.py, report_tables.py, plots.py and assemble.py produce the outputs. logs/pids.txt lists every process we started and stopped.
+
+To reproduce a point, run code/make_tasks.py --gen, start workers with code/start_workers.sh N on a node, and run analyze.py and analyze_cc.py once the tasks finish.

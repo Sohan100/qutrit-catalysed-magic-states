@@ -1,0 +1,78 @@
+PIR @QCAT_ROOT@/studies/LADDER/pir/o7c53/o7c53_SD6_0.001.pir
+column r=0 qubit 3: gate-1 layer ticks (11, 19), Xb (10, 'QDEP2'), Xa (19, 'QDEP2') | gate-2 layer ticks (53, 61), Xb (52, 'QDEP2'), Xa (61, 'QDEP2')
+   ops on c between Xb and Xa, gate 1: [(11, 'CXc', 97, 'p0_c1'), (12, 'CXc', 98, 'p0_c2'), (13, 'CC', 0, 'o_d0'), (14, 'CC', 2, 'o_d2'), (15, 'CC', 3, 'o_d3'), (16, 'CC', 10, 'o_d10'), (17, 'CC', 11, 'o_d11'), (18, 'CXc', 98, 'p0_c2'), (19, 'CXc', 97, 'p0_c1')]
+   ops on c between Xb and Xa, gate 2: [(53, 'CXc', 99, 'p1_c1'), (54, 'CXc', 100, 'p1_c2'), (55, 'CC', 0, 'o_d0'), (56, 'CC', 2, 'o_d2'), (57, 'CC', 3, 'o_d3'), (58, 'CC', 10, 'o_d10'), (59, 'CC', 11, 'o_d11'), (60, 'CXc', 100, 'p1_c2'), (61, 'CXc', 99, 'p1_c1')]
+  none                               accepted lam=1 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 4
+  X1 X2 (gate-1 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X3 X4 (gate-2 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 16
+  X2 X3 (X between the gates)        completed lam=1 dets=4 flips=6 rtcorr=0 F=1.0 off=0: 16
+  X1 X4 (X across both layers)       completed lam=1 dets=4 flips=6 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3 X4 (both brackets)        accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3                           completed lam=1 dets=2 flips=6 rtcorr=0 F=1.0 off=0: 16
+  X1 X2 on r=0, X3 X4 on r=3         accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+column r=1 qubit 10: gate-1 layer ticks (12, 20), Xb (11, 'QDEP1'), Xa (20, 'QDEP2') | gate-2 layer ticks (54, 62), Xb (53, 'QDEP1'), Xa (62, 'QDEP2')
+   ops on c between Xb and Xa, gate 1: [(12, 'CXc', 99, 'p1_c1'), (13, 'CXc', 100, 'p1_c2'), (14, 'CC', 0, 'o_d0'), (15, 'CC', 2, 'o_d2'), (16, 'CC', 3, 'o_d3'), (17, 'CC', 10, 'o_d10'), (18, 'CC', 11, 'o_d11'), (19, 'CXc', 100, 'p1_c2'), (20, 'CXc', 99, 'p1_c1')]
+   ops on c between Xb and Xa, gate 2: [(54, 'CXc', 101, 'p2_c1'), (55, 'CXc', 102, 'p2_c2'), (56, 'CC', 0, 'o_d0'), (57, 'CC', 2, 'o_d2'), (58, 'CC', 3, 'o_d3'), (59, 'CC', 10, 'o_d10'), (60, 'CC', 11, 'o_d11'), (61, 'CXc', 102, 'p2_c2'), (62, 'CXc', 101, 'p2_c1')]
+  none                               accepted lam=1 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 4
+  X1 X2 (gate-1 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X3 X4 (gate-2 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 16
+  X2 X3 (X between the gates)        completed lam=1 dets=4 flips=6 rtcorr=0 F=1.0 off=0: 16
+  X1 X4 (X across both layers)       completed lam=1 dets=4 flips=6 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3 X4 (both brackets)        accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3                           completed lam=1 dets=2 flips=6 rtcorr=0 F=1.0 off=0: 16
+  X1 X2 on r=1, X3 X4 on r=3         accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+column r=2 qubit 17: gate-1 layer ticks (13, 21), Xb (12, 'QDEP1'), Xa (21, 'QDEP2') | gate-2 layer ticks (55, 63), Xb (54, 'QDEP1'), Xa (63, 'QDEP2')
+   ops on c between Xb and Xa, gate 1: [(13, 'CXc', 101, 'p2_c1'), (14, 'CXc', 102, 'p2_c2'), (15, 'CC', 0, 'o_d0'), (16, 'CC', 2, 'o_d2'), (17, 'CC', 3, 'o_d3'), (18, 'CC', 10, 'o_d10'), (19, 'CC', 11, 'o_d11'), (20, 'CXc', 102, 'p2_c2'), (21, 'CXc', 101, 'p2_c1')]
+   ops on c between Xb and Xa, gate 2: [(55, 'CXc', 97, 'p0_c1'), (56, 'CXc', 98, 'p0_c2'), (57, 'CC', 0, 'o_d0'), (58, 'CC', 2, 'o_d2'), (59, 'CC', 3, 'o_d3'), (60, 'CC', 10, 'o_d10'), (61, 'CC', 11, 'o_d11'), (62, 'CXc', 98, 'p0_c2'), (63, 'CXc', 97, 'p0_c1')]
+  none                               accepted lam=1 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 4
+  X1 X2 (gate-1 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X3 X4 (gate-2 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 16
+  X2 X3 (X between the gates)        completed lam=1 dets=4 flips=6 rtcorr=0 F=1.0 off=0: 16
+  X1 X4 (X across both layers)       completed lam=1 dets=4 flips=6 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3 X4 (both brackets)        accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3                           completed lam=1 dets=2 flips=6 rtcorr=0 F=1.0 off=0: 16
+  X1 X2 on r=2, X3 X4 on r=3         accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+column r=3 qubit 24: gate-1 layer ticks (25, 33), Xb (24, 'QDEP2'), Xa (33, 'QDEP2') | gate-2 layer ticks (67, 75), Xb (66, 'QDEP2'), Xa (75, 'QDEP2')
+   ops on c between Xb and Xa, gate 1: [(25, 'CXc', 97, 'p0_c1'), (26, 'CXc', 98, 'p0_c2'), (27, 'CC', 0, 'o_d0'), (28, 'CC', 2, 'o_d2'), (29, 'CC', 3, 'o_d3'), (30, 'CC', 10, 'o_d10'), (31, 'CC', 11, 'o_d11'), (32, 'CXc', 98, 'p0_c2'), (33, 'CXc', 97, 'p0_c1')]
+   ops on c between Xb and Xa, gate 2: [(67, 'CXc', 99, 'p1_c1'), (68, 'CXc', 100, 'p1_c2'), (69, 'CC', 0, 'o_d0'), (70, 'CC', 2, 'o_d2'), (71, 'CC', 3, 'o_d3'), (72, 'CC', 10, 'o_d10'), (73, 'CC', 11, 'o_d11'), (74, 'CXc', 100, 'p1_c2'), (75, 'CXc', 99, 'p1_c1')]
+  none                               accepted lam=1 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 4
+  X1 X2 (gate-1 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X3 X4 (gate-2 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 16
+  X2 X3 (X between the gates)        completed lam=1 dets=4 flips=6 rtcorr=0 F=1.0 off=0: 16
+  X1 X4 (X across both layers)       completed lam=1 dets=4 flips=6 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3 X4 (both brackets)        accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3                           completed lam=1 dets=2 flips=4 rtcorr=0 F=1.0 off=0: 16
+  X1 X2 on r=3, X3 X4 on r=3         accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+column r=4 qubit 31: gate-1 layer ticks (26, 34), Xb (25, 'QDEP2'), Xa (34, 'QDEP2') | gate-2 layer ticks (68, 76), Xb (67, 'QDEP2'), Xa (76, 'QDEP2')
+   ops on c between Xb and Xa, gate 1: [(26, 'CXc', 99, 'p1_c1'), (27, 'CXc', 100, 'p1_c2'), (28, 'CC', 0, 'o_d0'), (29, 'CC', 2, 'o_d2'), (30, 'CC', 3, 'o_d3'), (31, 'CC', 10, 'o_d10'), (32, 'CC', 11, 'o_d11'), (33, 'CXc', 100, 'p1_c2'), (34, 'CXc', 99, 'p1_c1')]
+   ops on c between Xb and Xa, gate 2: [(68, 'CXc', 101, 'p2_c1'), (69, 'CXc', 102, 'p2_c2'), (70, 'CC', 0, 'o_d0'), (71, 'CC', 2, 'o_d2'), (72, 'CC', 3, 'o_d3'), (73, 'CC', 10, 'o_d10'), (74, 'CC', 11, 'o_d11'), (75, 'CXc', 102, 'p2_c2'), (76, 'CXc', 101, 'p2_c1')]
+  none                               accepted lam=1 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 4
+  X1 X2 (gate-1 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X3 X4 (gate-2 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 16
+  X2 X3 (X between the gates)        completed lam=1 dets=4 flips=6 rtcorr=0 F=1.0 off=0: 16
+  X1 X4 (X across both layers)       completed lam=1 dets=4 flips=6 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3 X4 (both brackets)        accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3                           completed lam=1 dets=2 flips=4 rtcorr=0 F=1.0 off=0: 16
+  X1 X2 on r=4, X3 X4 on r=3         accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+column r=5 qubit 38: gate-1 layer ticks (27, 35), Xb (26, 'QDEP1'), Xa (35, 'QDEP2') | gate-2 layer ticks (69, 77), Xb (68, 'QDEP1'), Xa (77, 'QDEP2')
+   ops on c between Xb and Xa, gate 1: [(27, 'CXc', 101, 'p2_c1'), (28, 'CXc', 102, 'p2_c2'), (29, 'CC', 0, 'o_d0'), (30, 'CC', 2, 'o_d2'), (31, 'CC', 3, 'o_d3'), (32, 'CC', 10, 'o_d10'), (33, 'CC', 11, 'o_d11'), (34, 'CXc', 102, 'p2_c2'), (35, 'CXc', 101, 'p2_c1')]
+   ops on c between Xb and Xa, gate 2: [(69, 'CXc', 97, 'p0_c1'), (70, 'CXc', 98, 'p0_c2'), (71, 'CC', 0, 'o_d0'), (72, 'CC', 2, 'o_d2'), (73, 'CC', 3, 'o_d3'), (74, 'CC', 10, 'o_d10'), (75, 'CC', 11, 'o_d11'), (76, 'CXc', 98, 'p0_c2'), (77, 'CXc', 97, 'p0_c1')]
+  none                               accepted lam=1 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 4
+  X1 X2 (gate-1 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X3 X4 (gate-2 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 16
+  X2 X3 (X between the gates)        completed lam=1 dets=4 flips=6 rtcorr=0 F=1.0 off=0: 16
+  X1 X4 (X across both layers)       completed lam=1 dets=4 flips=6 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3 X4 (both brackets)        accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3                           completed lam=1 dets=2 flips=4 rtcorr=0 F=1.0 off=0: 16
+  X1 X2 on r=5, X3 X4 on r=3         accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+column r=6 qubit 45: gate-1 layer ticks (40, 48), Xb (39, 'QDEP2'), Xa (48, 'QDEP2') | gate-2 layer ticks (82, 90), Xb (81, 'QDEP2'), Xa (90, 'QDEP2')
+   ops on c between Xb and Xa, gate 1: [(40, 'CXc', 97, 'p0_c1'), (41, 'CXc', 98, 'p0_c2'), (42, 'CC', 0, 'o_d0'), (43, 'CC', 2, 'o_d2'), (44, 'CC', 3, 'o_d3'), (45, 'CC', 10, 'o_d10'), (46, 'CC', 11, 'o_d11'), (47, 'CXc', 98, 'p0_c2'), (48, 'CXc', 97, 'p0_c1')]
+   ops on c between Xb and Xa, gate 2: [(82, 'CXc', 99, 'p1_c1'), (83, 'CXc', 100, 'p1_c2'), (84, 'CC', 0, 'o_d0'), (85, 'CC', 2, 'o_d2'), (86, 'CC', 3, 'o_d3'), (87, 'CC', 10, 'o_d10'), (88, 'CC', 11, 'o_d11'), (89, 'CXc', 100, 'p1_c2'), (90, 'CXc', 99, 'p1_c1')]
+  none                               accepted lam=1 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 4
+  X1 X2 (gate-1 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X3 X4 (gate-2 flip)                completed lam=2 dets=0 flips=0 rtcorr=0 F=1.0 off=0: 16
+  X2 X3 (X between the gates)        completed lam=1 dets=4 flips=6 rtcorr=0 F=1.0 off=0: 16
+  X1 X4 (X across both layers)       completed lam=1 dets=4 flips=6 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3 X4 (both brackets)        accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16
+  X1 X2 X3                           completed lam=1 dets=2 flips=2 rtcorr=0 F=1.0 off=0: 16
+  X1 X2 on r=6, X3 X4 on r=3         accepted lam=1 dets=0 flips=0 rtcorr=0 F=0.25 off=0: 16

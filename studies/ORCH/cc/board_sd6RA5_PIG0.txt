@@ -1,0 +1,56 @@
+== hist_sd6RA5_PIG0.json
+ours: chunks 1, attempts 30M, f_cprep 0.0218, Ymax 0.7365, k_all 6379, min P 3.31e-19 at Y 0.4035 (k0)
+   Y@1e-05  0.7041 (k268 of 21123661, P 9.99e-06, P90 1.4e-05, V/out 3008) restart 0.7198 (V/out 3015)
+   Y@3e-06  0.6662 (k69 of 19986707, P 2.99e-06, P90 4.0e-06, V/out 3179) restart 0.6811 (V/out 3186)
+   Y@1e-06  0.6629 (k24 of 19887406, P 9.81e-07, P90 1.6e-06, V/out 3195) restart 0.6777 (V/out 3202)
+cult d1=3: files 48, attempts 82.7M, Ymax 0.7336, k_all 36911, EV 5247, min P 4.65e-07 at Y 0.4943 (k33)
+   Y@1e-05  0.7126 (k633 of 58935154, P 8.35e-06, P90 1.1e-05, V/out 7364) folded 0.7860
+   Y@3e-06  0.6752 (k206 of 55846398, P 2.97e-06, P90 4.0e-06, V/out 7771) folded 0.7448
+   Y@1e-06  0.6424 (k68 of 53133720, P 8.28e-07, P90 1.5e-06, V/out 8168) folded 0.7086
+   at Y 0.4943: ours P 1.01e-07 (k2 of 14830168, P90 3.6e-07) | cult P 4.65e-07 (k33 of 40882759, P90 1.0e-06) | p(ours<=) 0.00182
+   at Y 0.6424: ours P 4.02e-07 (k10 of 19272242, P90 8.0e-07) | cult P 8.28e-07 (k68 of 53131111, P90 1.5e-06) | p(ours<=) 0.00261
+   at Y 0.6539: ours P 5.73e-07 (k14 of 19617795, P90 1.0e-06) | cult P 2.09e-06 (k141 of 54132792, P90 2.9e-06) | p(ours<=) 4.04e-08
+   at Y 0.6561: ours P 7.49e-07 (k18 of 19685083, P90 1.3e-06) | cult P 2.14e-06 (k147 of 54341365, P90 3.0e-06) | p(ours<=) 5.91e-07
+added 568874 failures among added 296 top [53.0, 53.0, 53.0, 53.0, 53.0]
+== hist_sd6RA5_PIG0_SF0c53.json
+ours: chunks 1, attempts 30M, f_cprep 0.0218, Ymax 0.7555, k_all 6675, min P 3.31e-19 at Y 0.4035 (k0)
+   Y@1e-05  0.7229 (k275 of 21686992, P 9.99e-06, P90 1.4e-05, V/out 2962) restart 0.7390 (V/out 2968)
+   Y@3e-06  0.6847 (k71 of 20541906, P 2.99e-06, P90 4.0e-06, V/out 3127) restart 0.7000 (V/out 3134)
+   Y@1e-06  0.6739 (k24 of 20216439, P 9.65e-07, P90 1.6e-06, V/out 3178) restart 0.6889 (V/out 3184)
+cult d1=3: files 48, attempts 82.7M, Ymax 0.7336, k_all 36911, EV 5247, min P 4.65e-07 at Y 0.4943 (k33)
+   Y@1e-05  0.7126 (k633 of 58935154, P 8.35e-06, P90 1.1e-05, V/out 7364) folded 0.7860
+   Y@3e-06  0.6752 (k206 of 55846398, P 2.97e-06, P90 4.0e-06, V/out 7771) folded 0.7448
+   Y@1e-06  0.6424 (k68 of 53133720, P 8.28e-07, P90 1.5e-06, V/out 8168) folded 0.7086
+   at Y 0.4943: ours P 1.01e-07 (k2 of 14830168, P90 3.6e-07) | cult P 4.65e-07 (k33 of 40882759, P90 1.0e-06) | p(ours<=) 0.00182
+   at Y 0.6424: ours P 4.02e-07 (k10 of 19272242, P90 8.0e-07) | cult P 8.28e-07 (k68 of 53131111, P90 1.5e-06) | p(ours<=) 0.00261
+   at Y 0.6539: ours P 8.02e-07 (k20 of 19956038, P90 1.4e-06) | cult P 2.09e-06 (k141 of 54132792, P90 2.9e-06) | p(ours<=) 6.39e-06
+   at Y 0.6561: ours P 8.02e-07 (k20 of 19956038, P90 1.4e-06) | cult P 2.14e-06 (k147 of 54341365, P90 3.0e-06) | p(ours<=) 2.28e-06
+== pooled with @QCAT_ROOT@/studies/R12R_rtcorr/data/sd6/hist_hoRAc33_PIG0_SF0c53.json
+ours: chunks 2, attempts 36M, f_cprep 0.0217, Ymax 0.7555, k_all 7980, min P 3.34e-19 at Y 0.4036 (k0)
+   Y@1e-05  0.7229 (k332 of 26025637, P 1.00e-05, P90 1.4e-05, V/out 2962) restart 0.7390 (V/out 2968)
+   Y@3e-06  0.6849 (k85 of 24656001, P 2.97e-06, P90 4.0e-06, V/out 3127) restart 0.7001 (V/out 3133)
+   Y@1e-06  0.6740 (k29 of 24264385, P 9.79e-07, P90 1.5e-06, V/out 3177) restart 0.6890 (V/out 3184)
+cult d1=3: files 48, attempts 82.7M, Ymax 0.7336, k_all 36911, EV 5247, min P 4.65e-07 at Y 0.4943 (k33)
+   Y@1e-05  0.7126 (k633 of 58935154, P 8.35e-06, P90 1.1e-05, V/out 7364) folded 0.7860
+   Y@3e-06  0.6752 (k206 of 55846398, P 2.97e-06, P90 4.0e-06, V/out 7771) folded 0.7448
+   Y@1e-06  0.6424 (k68 of 53133720, P 8.28e-07, P90 1.5e-06, V/out 8168) folded 0.7086
+   at Y 0.4943: ours P 8.43e-08 (k2 of 17796973, P90 3.0e-07) | cult P 4.65e-07 (k33 of 40882759, P90 1.0e-06) | p(ours<=) 0.000414
+   at Y 0.6424: ours P 3.78e-07 (k11 of 23127023, P90 7.2e-07) | cult P 8.28e-07 (k68 of 53131111, P90 1.5e-06) | p(ours<=) 0.000589
+   at Y 0.6539: ours P 7.72e-07 (k23 of 23948707, P90 1.3e-06) | cult P 2.09e-06 (k141 of 54132792, P90 2.9e-06) | p(ours<=) 6.04e-07
+   at Y 0.6561: ours P 7.72e-07 (k23 of 23948707, P90 1.3e-06) | cult P 2.14e-06 (k147 of 54341365, P90 3.0e-06) | p(ours<=) 1.78e-07
+   at Y 0.6596: ours P 7.72e-07 (k23 of 23948707, P90 1.3e-06) | cult P 2.22e-06 (k153 of 54613507, P90 3.1e-06) | p(ours<=) 5.37e-08
+   at Y 0.6740: ours P 9.79e-07 (k29 of 24264385, P90 1.5e-06) | cult P 2.91e-06 (k202 of 55746727, P90 4.0e-06) | p(ours<=) 1.75e-10
+   at Y 0.6752: ours P 1.06e-06 (k31 of 24307421, P90 1.6e-06) | cult P 2.97e-06 (k206 of 55845364, P90 4.0e-06) | p(ours<=) 3.97e-10
+   at Y 0.6849: ours P 3.00e-06 (k86 of 24656423, P90 4.0e-06) | cult P 3.20e-06 (k227 of 56646132, P90 4.4e-06) | p(ours<=) 0.15
+   at Y 0.6900: ours P 5.20e-06 (k160 of 25840977, P90 6.9e-06) | cult P 4.60e-06 (k314 of 57100344, P90 5.9e-06) | p(ours<=) 0.898
+   at Y 0.7000: ours P 5.20e-06 (k160 of 25840977, P90 6.9e-06) | cult P 6.04e-06 (k422 of 58115474, P90 7.7e-06) | p(ours<=) 0.046
+   at Y 0.7126: ours P 5.20e-06 (k160 of 25840977, P90 6.9e-06) | cult P 1.08e-05 (k846 of 59189452, P90 1.5e-05) | p(ours<=) 2.07e-26
+   at Y 0.7229: ours P 9.89e-06 (k328 of 26024498, P90 1.4e-05) | cult P 1.85e-05 (k1632 of 59874650, P90 2.8e-05) | p(ours<=) 1.57e-43
+cult d1=5: files 6, attempts 10.4M, Ymax 0.2270, k_all 137, EV 2602, min P 0.00e+00 at Y 0.0797 (k0)
+   Y@1e-05  0.2269 (k32 of 2349101, P 9.58e-06, P90 1.7e-05, V/out 11472) folded 0.2503
+   Y@3e-06  0.2266 (k11 of 2346582, P 2.98e-06, P90 7.1e-06, V/out 11484) folded 0.2500
+   Y@1e-06  0.2264 (k2 of 2344660, P 6.40e-07, P90 2.3e-06, V/out 11493) folded 0.2498
+   at Y 0.0797: ours P 3.49e-19 (k0 of 11733097, P90 2.0e-07) | cult P 0.00e+00 (k0 of 825325, P90 2.8e-06) | p(ours<=) 1
+   at Y 0.2264: ours P 3.49e-19 (k0 of 11733097, P90 2.0e-07) | cult P 6.40e-07 (k2 of 2344304, P90 2.3e-06) | p(ours<=) 0.0277
+   at Y 0.2266: ours P 3.49e-19 (k0 of 11733097, P90 2.0e-07) | cult P 2.98e-06 (k11 of 2346377, P90 7.1e-06) | p(ours<=) 2.75e-09
+   at Y 0.2269: ours P 3.49e-19 (k0 of 11733097, P90 2.0e-07) | cult P 1.11e-05 (k38 of 2349479, P90 2.0e-05) | p(ours<=) 2.8e-30

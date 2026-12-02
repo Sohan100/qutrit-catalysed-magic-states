@@ -1,0 +1,26 @@
+siP p=0.03: 31 s for 2000 attempts, exit 0
+@QCAT_ROOT@/studies/R12R_rtcorr/out/sw/timetest/siP_0.03:
+s10qrx.SI1000.0.03.s1.all.engine.json
+s10qrx.SI1000.0.03.s1.engine.json
+s10qrx.SI1000.0.03.s1.flag.jsonl
+s10qrx.SI1000.0.03.s1.jsonl
+s10qrx.SI1000.0.03.s1.pass.err
+s10qrx.SI1000.0.03.s1.r2iC.log
+s10qrx.SI1000.0.03.s1.split.log
+s10qrx.SI1000.0.03.s1.t60t.log
+
+@QCAT_ROOT@/studies/R12R_rtcorr/out/sw/timetest/siP_0.03f:
+s10qrx.SI1000.0.03.s1.growth.err
+siP p=0.1: 29 s for 2000 attempts, exit 0
+@QCAT_ROOT@/studies/R12R_rtcorr/out/sw/timetest/siP_0.1:
+s10qrx.SI1000.0.1.s1.all.engine.json
+s10qrx.SI1000.0.1.s1.engine.json
+s10qrx.SI1000.0.1.s1.flag.jsonl
+s10qrx.SI1000.0.1.s1.jsonl
+s10qrx.SI1000.0.1.s1.pass.err
+s10qrx.SI1000.0.1.s1.r2iC.log
+s10qrx.SI1000.0.1.s1.split.log
+s10qrx.SI1000.0.1.s1.t60t.log
+
+@QCAT_ROOT@/studies/R12R_rtcorr/out/sw/timetest/siP_0.1f:
+s10qrx.SI1000.0.1.s1.growth.err

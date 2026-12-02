@@ -1,0 +1,169 @@
+--- build8.py
++++ build10.py
+@@ -29,7 +29,8 @@
+ from core.ir import Circuit, NoiseModel  # noqa: E402
+ from gadgets import outer as O  # noqa: E402
+ from gadgets import blocks as B  # noqa: E402
+-from gadgets.catalyst import Catalyst  # noqa: E402
++sys.path.insert(0, '@QCAT_ROOT@/studies/R10A_si1000g/code')
++from catalyst10 import Catalyst  # noqa: E402  (R10A copy with cat_sync support)
+ 
+ TABLES = os.path.join(HERE, 'tables')
+ 
+@@ -111,6 +112,20 @@
+                             # the round's measurement tick); its CC layer still starts after the round's measurement tick
+     shift_meas=False,       # R8S: the shift (TX/TXI on supp x_L) goes into the measurement tick of the cycle before it
+                             # (the data are idle there; X_L commutes with every check) instead of a tick of its own
++    cat_sync=False,         # R10A: catalyst cycles in lockstep with the outer rounds: the cycle's ancillas are reset in the
++                            # outer round's reset tick and measured in its measurement tick (gates in the 4 ticks before), the
++                            # preparation cycles run beside the two outer preparation rounds, and the cycle after the last
++                            # layer of gate 1 runs beside the mid round.  Under SI1000 no tick holds a catalyst measurement or
++                            # reset alone, and the catalyst ancillas never wait through a collapse tick.
++    prep_sync='A',          # R10A, with cat_sync: 'A' preparation cycle j beside outer prep round j (reset, gates, measurement
++                            # with the round); 'B' cycle 1 reset in tick 0 with gates in ticks 2-5 and its measurement in the
++                            # reset tick of outer round 1, cycle 2 measured with outer round 1 (s7f's timing minus its own
++                            # reset tick)
++    final_merge=False,      # R10A: the final TMX of the catalyst data goes into the measurement tick of the last cycle (the
++                            # data's last gate is in the tick before), with the copy flags: one collapse tick at the end.
++    cat_prep_info=False,    # R10A: R7D's info-only catalyst preparation (mkinfo.py) inside the builder: with cat_prep_soft,
++                            # the CPREP detectors lose PS and SOFT and CPREP becomes CPI (recorded, not post-selected, not in
++                            # the TL2 series)
+     keep_copy=False,        # main session (strip='unfan:reuse', seq:3): copy 1 of column r is fanned out at its gate-1
+                             # layer and kept until its gate-2 layer, where it controls the same catalyst group again.
+                             # A change of the column value between the gates then makes the gate-2 controls disagree
+@@ -352,15 +367,29 @@
+         # catalyst preparation, aligned to end when the first layer may start
+         dprep = self.cat_prep_duration()
+         t_cp = max(0, t_gate - dprep)
++        if k.get('cat_sync') and getattr(self, 'prep_rm', None) and len(self.prep_rm) >= k['cat_prep_cycles'] \
++                and self.family == 'surface' and cat.family == 'qsurf':
++            # R10A: preparation cycle j runs beside outer preparation round j (same reset and measurement ticks)
++            t_cp = self.prep_rm[0][0]
++            cat.prep_sync = self.prep_rm[:k['cat_prep_cycles']]
++            cat.prep_mode = k.get('prep_sync') or 'A'
+         t_cat = cat.prepare(t_cp)
++        cat.prep_sync = None
++        assert t_cat <= max(t_gate, t_cp + dprep) + 1, (t_cat, t_gate)
+         self.ph('catalyst_prep', t_cp, t_cat, kind=k['catalyst'])
+         t_ready = max(t_cat, t_gate)
+         # the two gates
+         t_ready, t_last_cc = self.gates(t_ready)
+         # catalyst final check first. No outer X check may be open on a column qubit at QLINK_FINAL (validator
+         # entry FINALX), so the outer rounds after the strip start only once the final check is done.
+-        t_fc = cat.final_check(t_ready)
+-        self.ph('final_check', t_ready, t_fc)
++        if k.get('final_merge') and getattr(cat, 'last_mtick', None) is not None and cat.last_mtick == t_ready - 1 \
++                and self._cat_data_free_at(cat.last_mtick):
++            # R10A: final TMX in the measurement tick of the last cycle (the data's last gate is in the tick before)
++            t_fc = cat.final_check(cat.last_mtick)
++            self.ph('final_check', cat.last_mtick, t_fc, merged=True)
++        else:
++            t_fc = cat.final_check(t_ready)
++            self.ph('final_check', t_ready, t_fc)
+         # strip upfront blocks and outer EC
+         t_q = self.finish_qubits(t_last_cc, t_fc)
+         # ideal final round (noiseless)
+@@ -391,9 +420,22 @@
+                     drop = True
+                 if drop and 'PS' in tg:
+                     d['tags'] = tuple(x for x in tg if x != 'PS') + ('SOFT',)
++            if k.get('cat_prep_info'):
++                assert k.get('cat_prep_soft'), 'cat_prep_info needs cat_prep_soft'
++                for d in c._dets:
++                    if 'CPREP' in d['tags']:
++                        d['tags'] = tuple('CPI' if x == 'CPREP' else x for x in d['tags'] if x not in ('SOFT', 'PS'))
+         self.finish_meta()
+         return c
+ 
++    def _cat_data_free_at(self, t):
++        d = set(self.cat.data)
++        for o in self.c._ticks.get(t, []):
++            for m_, a in o.qudits():
++                if m_ == 'T' and a in d:
++                    return False
++        return True
++
+     def cat_prep_duration(self):
+         cc = Circuit()
+         cat2 = Catalyst(cc, self.k['catalyst'], self.k['cat_mode'], self.noise,
+@@ -441,9 +483,12 @@
+             zc = O.zchecks_of(oc, which='full')
+             xidx = list(range(len(oc['HX'])))
+             xc = O.xchecks_of(oc, subset=xidx)
++            self.prep_rm = []
+             for rnd in range(k['prep_rounds']):
++                t_r0 = t
+                 zr, xr, t = O.emit_round(c, t, zchecks=zc, xchecks=xc, nslots=oc['sched']['nfull'],
+                                          data_reset=('RX', data) if rnd == 0 else None)
++                self.prep_rm.append((t_r0, t - 1))
+                 for a, r in enumerate(zr):
+                     self.tr.update(('Z', a), r, self.tags('ZS', 'OPREP'), mode='diff')
+                     recs[a].append(r)
+@@ -646,9 +691,27 @@
+                     cyc = ((r + 1) % every == 0) or (r == w - 1)
+                 else:
+                     cyc = (L % every == 0)
++                rounds_done = False
+                 if is_last:
+                     t_ready = cat.ec_round(t_cat_free) if k['last_ec'] else t_cat_free
+                     t_cat_free = t_ready
++                elif cyc and k.get('cat_sync') and not double:
++                    # R10A: emit the outer round first, then the cycle in lockstep with it (reset in the round's reset
++                    # tick, gates in the 4 ticks before the round's measurement tick, measurement in that tick)
++                    rinfo = self.between_layers(g, r, t_after, jit)
++                    rounds_done = True
++                    if rinfo is None and g == 0 and r == w - 1 and self.oec.get('zmid'):
++                        rinfo = self.zmid_rounds(last_cc + 1, jit)
++                        self._zmid_done = True
++                    lm = cat.last_mtick if cat.last_mtick is not None else -1
++                    if rinfo is not None and rinfo[1] - 4 >= t_cat_free and lm <= rinfo[0] < rinfo[1] - 4:
++                        cat.sync_reset = rinfo[0]
++                        t_ready = cat.ec_round(rinfo[1] - 4)
++                        self.ph('cat_sync', rinfo[0], rinfo[1] + 1, gate=g, after_layer=r)
++                    else:
++                        t_ready = cat.ec_round(t_cat_free)
++                        self.ph('cat_sync_miss', t_cat_free, t_ready, gate=g, after_layer=r)
++                    t_cat_free = t_ready
+                 elif cyc:
+                     t_ready = cat.ec_round(t_cat_free)
+                     if double:
+@@ -656,10 +719,10 @@
+                     t_cat_free = t_ready
+                 else:
+                     t_ready = (t_cc + 1) if pipe else t_after
+-                if not is_last:
++                if not is_last and not rounds_done:
+                     self.between_layers(g, r, t_after, jit)
+             if g == 0:
+-                if self.oec.get('zmid'):
++                if self.oec.get('zmid') and not getattr(self, '_zmid_done', False):
+                     self.zmid_rounds(last_cc + 1, jit)
+                 t0s = max(t_ready, t_cat_free)
+                 if k.get('shift_meas') and getattr(cat, 'last_mtick', None) is not None and cat.last_mtick == t0s - 1:
+@@ -826,12 +889,16 @@
+             self._round_done(t - 1 if tight else t, jit)
+             self._note_col_fo(tq0, t)
+             self.ph('zevery_round', tq0, t, gate=g, after_layer=r, reset_tick=rt)
++            return (rt if rt is not None else tq0, t - 1)
++        return None
+ 
+     def zmid_rounds(self, t0, jit):
+         t = max(self._round_start(t0, jit) - (1 if self.k.get('round_early') else 0), getattr(self, '_last_round_end', 0))
+         t_start = t
+         tight = bool(self.k.get('tight')) and jit
++        t_r0 = t
+         for _ in range(self.oec['zmid']):
++            t_r0 = t
+             if self.oec.get('fmid'):
+                 if getattr(self, 'wit', None) is not None or getattr(self, 'keep', None) is not None:
+                     raise ValueError('fmid rounds need disentangled column qubits (no witness or kept copy)')
+@@ -844,7 +911,8 @@
+         self._round_done(t - 1 if tight else t, jit)
+         self._note_col_fo(t_start, t)
+         self.ph('zmid_rounds', t_start, t, rounds=self.oec['zmid'])
+-        return t
++        self._zmid_rm = (t_r0, t - 1)       # R10A: reset and measurement tick of the last mid round
++        return self._zmid_rm
+ 
+     def _note_col_fo(self, t0, t1):
+         """R8S fo_early: first tick after the last CX of each column qubit in the round ticks [t0, t1)."""

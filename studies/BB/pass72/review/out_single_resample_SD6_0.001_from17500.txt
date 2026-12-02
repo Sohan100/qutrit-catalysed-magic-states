@@ -1,0 +1,5 @@
+locs 17500-20000 done, 593s, totals {"rows": 125940, "strict": 83271, "strict_bad": 0, "aborted": 1431, "completed": 41238, "catrule": 13878, "lam": 1704, "decoded": 25656, "wrong": 0}
+locs 20000-22500 done, 795s, totals {"rows": 335577, "strict": 262383, "strict_bad": 0, "aborted": 3117, "completed": 70077, "catrule": 35112, "lam": 1890, "decoded": 33075, "wrong": 0}
+locs 22500-25000 done, 945s, totals {"rows": 576090, "strict": 480210, "strict_bad": 0, "aborted": 4626, "completed": 91254, "catrule": 50160, "lam": 1998, "decoded": 39096, "wrong": 0}
+locs 25000-26250 done, 1268s, totals {"rows": 623676, "strict": 496728, "strict_bad": 0, "aborted": 4788, "completed": 122160, "catrule": 60192, "lam": 2562, "decoded": 59406, "wrong": 0}
+FINAL {"pir": "@QCAT_ROOT@/studies/BB/pass72/pir/p72_SD6_0.001.pir", "samples": 3, "seed": 777, "rows": 623676, "strict": 496728, "strict_bad": 0, "aborted": 4788, "completed": 122160, "catrule": 60192, "lam": 2562, "decoded": 59406, "wrong": 0}
