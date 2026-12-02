@@ -19,8 +19,17 @@ already there stay.
 engine's zero mode on them, reproduces the four final boards of [`../notes/HANDOFF.md`](../notes/HANDOFF.md) to the
 last digit and, with `--strat-smoke`, runs one fault-order chunk through the whole pipeline.
 
-On Perlmutter, put the run tree on `$PSCRATCH`, which is fast but purges files left unused for eight weeks, or on the
-project's community file system, which keeps them. The archive belongs on the community file system.
+On Perlmutter, load Python 3.12 before installing, because the system `python3` is 3.6:
+
+```bash
+module load cray-python/3.12.12
+Q=/global/cfs/cdirs/m4980/qcat
+PY=python3 bash scripts/install.sh $Q/run --archive $Q/archive
+```
+
+The run tree and the archive live on project m4980's community file system, which keeps files and has room for
+millions of them. `$PSCRATCH` is faster but purges files left unused for eight weeks, and a run tree with its outputs
+needs hundreds of thousands of inodes.
 
 ## The pipeline of one chunk
 
