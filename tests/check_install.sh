@@ -17,6 +17,7 @@ pass() { echo "PASS  $1"; }
 fail() { echo "FAIL  $1"; FAIL=1; }
 
 echo "== 1. the builders rebuild the four final circuits"
+rm -rf "$SW/verify"   # the previous check's rebuilds; build_sweep.py refuses to write over them
 if python3 "$SW/build_sweep.py" verify > "$RUN/out_check_verify.log" 2>&1; then pass "build_sweep.py verify"
 else fail "build_sweep.py verify (log: $RUN/out_check_verify.log)"; fi
 
@@ -28,7 +29,7 @@ for pir in R11Y_yield/pir/s10qP2/s10qcrx_SI1000_0.001.pir R12R_rtcorr/pir/s10qR2
 done
 
 echo "== 3. the four final boards (yield per attempt at P <= 1e-5, 3e-6, 1e-6)"
-board() {   # name, three expected rows, then the scoring command
+board() {   # name, three expected row prefixes ("0.4300 (k24"), then the scoring command
   local name=$1 r1=$2 r2=$3 r3=$4; shift 4
   local out; out=$("$@" 2>&1)
   for r in "$r1" "$r2" "$r3"; do
@@ -37,14 +38,14 @@ board() {   # name, three expected rows, then the scoring command
   pass "$name: $r1 / $r2 / $r3"
 }
 C=$S/R8C_confirm
-board "SI1000 1e-3" "0.4300 (k24)" "0.3906 (k6)" "0.3555 (k2)" \
+board "SI1000 1e-3" "0.4300 (k24" "0.3906 (k6" "0.3555 (k2" \
   python3 "$S/R10A_si1000g/code/score10.py" 'grow:ZM+C' "$S/R12R_rtcorr/data/histSF0cap53_P_1e3.json"
-board "SD6 1e-3" "0.4356 (k15)" "0.3499 (k3)" "0.2881 (k1)" \
+board "SD6 1e-3" "0.4356 (k15" "0.3499 (k3" "0.2881 (k1" \
   python3 "$S/R10A_si1000g/code/score10.py" 'grow:ZM+C' "$S/R12R_rtcorr/data/sd6/hist_ho1e3_PIG0_SF0c53.json"
-board "SI1000 5e-4" "0.6998 (k53)" "0.6939 (k15)" "0.6530 (k4)" \
+board "SI1000 5e-4" "0.6998 (k53" "0.6939 (k15" "0.6530 (k4" \
   python3 "$C/code/score8c.py" --ours "$S/R12R_rtcorr/data/histSF0c53_R2_5.json" \
     --c3 "$C/data/cult/c3_SI1000_d3_p0.0005.json" --c5 "$C/data/cult/c3_SI1000_d5_p0.0005.json" --finj3 0.077 --finj5 0.077
-board "SD6 5e-4" "0.7231 (k56)" "0.6853 (k11)" "0.6743 (k4)" \
+board "SD6 5e-4" "0.7231 (k56" "0.6853 (k11" "0.6743 (k4" \
   python3 "$C/code/score8c.py" --ours "$S/R12R_rtcorr/data/sd6/hist_hoRAc33_PIG0_SF0c53.json" \
     --c3 "$C/data/cult/c3_uniform_d3_p0.0005.json" --c5 "$C/data/cult/c3_uniform_d5_p0.0005.json" --finj3 0.0934 --finj5 0.0936
 

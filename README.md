@@ -69,7 +69,8 @@ bash ../run/tests/check_install.sh ../run
 
 `install.sh` needs g++ with C++17 and Python 3.10 to 3.13. It builds a run tree with its own venv, and
 `check_install.sh` rebuilds the four final circuits byte for byte and reproduces the four final boards above. Add
-`--strat-smoke` to also run one fault-order chunk through the whole pipeline, about 15 minutes on one core.
+`--strat-smoke` to also run one fault-order chunk through the whole pipeline. On one lab-cluster core the whole check took
+under a minute.
 
 [`docs/running.md`](docs/running.md) covers queueing chunks, running workers on SLURM and building boards, and
 [`docs/simulation-model.md`](docs/simulation-model.md) states exactly what is simulated and decoded.

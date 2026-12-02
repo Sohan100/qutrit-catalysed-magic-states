@@ -136,7 +136,7 @@ def verify():
         fam = {'SD6': ('sd6P', 'sd6RA'), 'SI1000': ('siP', 'siR2')}[noise][which]
         n, bad, extra = compare('%s/%s%s/%s_%s' % (out, noise, p, fam, p), ref)
         ok = ok and not bad
-        print('verify %-6s %-6s %-5s vs %s: %d files, %s%s' % (noise, p, fam, ref.split('/data/')[1], n,
+        print('verify %-6s %-6s %-5s vs %s: %d files, %s%s' % (noise, p, fam, ref.split('/studies/')[1], n,
               'all identical' if not bad else 'DIFFERENT: ' + ', '.join(bad[:5]), (' (extra here: %s)' % ', '.join(extra[:5])) if extra else ''))
     print('VERIFY', 'PASSED' if ok else 'FAILED')
     sys.exit(0 if ok else 1)
