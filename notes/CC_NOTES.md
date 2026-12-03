@@ -695,3 +695,69 @@ What the pilot shows, as follows:
 Workers: one per node, as agreed (labrun 20261117-131957 on glaser and 20261117-132040 on hertz, idle exit 900 s).
 Next: about $2\times10^6$ attempts at $k=2$ for each noise model, $k=4$ to 6 at every $p$, then $10^{-7}$ to $10^{-4}$
 and the $2\times10^{-4}$ cross-check against the direct sweep.
+
+## Dec 2 2026, 19:45 PST. Move to NERSC, and the strat campaign from $10^{-7}$ to $2\times10^{-4}$
+
+Sohan moved the work to NERSC Perlmutter (project m4980) on Dec 1. The code is the public repo
+github.com/Sohan100/qutrit-catalysed-magic-states. `scripts/install.sh` built the run tree at
+`/global/cfs/cdirs/m4980/qcat/run`, and `tests/check_install.sh` passed there, with all four final boards matching to
+the digit. The lab tree (`~/LBL`, `phys-lab-jobs`, `bin`; 137,994 files, 39.7 GB) and the laptop's `cc_pools` (11
+tarballs) are in `/global/cfs/cdirs/m4980/qcat/archive`. A second rsync pass with checksums found no difference in the
+lab copy, and every tarball matches its md5. One raw pool is gone: `sd6I3.tar.zst` (SD6 $10^{-3}$ held-out, seeds
+130401 to 130550) was deleted from the cluster on Oct 21 and never reached the laptop. Its boards survive, and
+`docs/data.md` says how to regenerate the chunks.
+
+Campaign. 268 chunks on seeds 600011 to 600278, at $p\in\{10^{-7},10^{-6},10^{-5},3\times10^{-5},10^{-4},2\times10^{-4}\}$
+for both families. Per $p$, as follows:
+- $k=0$ gets 20,000 attempts and $k=1$ gets 200,000.
+- $k=2$ gets $2\times10^6$ (SD6) or $4\times10^6$ (SI1000, because the pilot saw no SI1000 pair failure).
+- $k=3$ gets 400,000, and $k=4$ to 6 get 100,000 each, with $k=7$ and 8 added at $2\times10^{-4}$.
+
+Debug job 62468292 ran them on 3 nodes at 90 threads each in 12 minutes (0.75 node-hours), with no failed chunk.
+`slurm/worker.sbatch` first started a worker on one node only, because `srun` got no task count. Workers on the other
+two nodes went in as a second step of the same job two minutes later, and the script now passes
+`--nodes`/`--ntasks` (commit fca4331). `strat/stratboards.sbatch` built the 74 boards in 1 minute 22 seconds.
+
+`stratscore.py` changes. The weight of the strata not run came from $1-\sum_{k\le K}P(k)$, whose roundoff (about
+$10^{-12}$) went negative at $10^{-7}$. It now sums $P(k>K)$ directly. The script also prints $P_{\rm hi}(k\ge2)$, the
+sum of per-stratum 90% limits over $k\ge2$ plus the tail, and writes `hist/strat/score_<family>_<p>.json`.
+
+Results, no extra cut. Strat $A$ and $P$, the $k\ge2$ limit, and the direct sweep (1M attempts) at the same $p$:
+
+| family | $p$ | $A$ strat | $A$ direct | $P$ strat | $P_{\rm hi}(k\ge2)$ | $P$ direct (failures) |
+|---|---|---|---|---|---|---|
+| SD6 | $10^{-7}$ | 0.99994 | 0.99994 | $6.70\times10^{-12}$ | $8.76\times10^{-12}$ | $<2.3\times10^{-6}$ (0) |
+| SD6 | $10^{-6}$ | 0.99940 | 0.99940 | $4.69\times10^{-10}$ | $6.63\times10^{-10}$ | $<2.3\times10^{-6}$ (0) |
+| SD6 | $10^{-5}$ | 0.99396 | 0.99405 | $3.24\times10^{-8}$ | $5.12\times10^{-8}$ | $<2.3\times10^{-6}$ (0) |
+| SD6 | $3\times10^{-5}$ | 0.98218 | 0.98203 | $2.59\times10^{-7}$ | $4.16\times10^{-7}$ | $1.02\times10^{-6}$ (1) |
+| SD6 | $10^{-4}$ | 0.94119 | 0.94063 | $3.63\times10^{-6}$ | $8.42\times10^{-6}$ | $3.19\times10^{-6}$ (3) |
+| SD6 | $2\times10^{-4}$ | 0.88373 | 0.88423 | $1.47\times10^{-5}$ | $2.79\times10^{-5}$ | $1.61\times10^{-5}$ (17) |
+| SI1000 | $10^{-7}$ | 0.99994 | 0.99993 | $2.87\times10^{-12}$ | $3.89\times10^{-12}$ | $<2.3\times10^{-6}$ (0) |
+| SI1000 | $10^{-6}$ | 0.99936 | 0.99939 | $2.68\times10^{-10}$ | $3.61\times10^{-10}$ | $<2.3\times10^{-6}$ (0) |
+| SI1000 | $10^{-5}$ | 0.99356 | 0.99355 | $1.39\times10^{-8}$ | $2.18\times10^{-8}$ | $<2.3\times10^{-6}$ (0) |
+| SI1000 | $3\times10^{-5}$ | 0.98077 | 0.98103 | $1.36\times10^{-7}$ | $2.24\times10^{-7}$ | $<2.4\times10^{-6}$ (0) |
+| SI1000 | $10^{-4}$ | 0.93741 | 0.93709 | $1.51\times10^{-6}$ | $1.45\times10^{-5}$ | $2.40\times10^{-6}$ (3) |
+| SI1000 | $2\times10^{-4}$ | 0.87569 | 0.87590 | $7.10\times10^{-6}$ | $3.78\times10^{-5}$ | $5.99\times10^{-6}$ (6) |
+
+What the campaign shows, as follows:
+1. Strat and direct agree. The yields differ by at most $5.6\times10^{-4}$ (SD6 at $10^{-4}$, about 1.7 standard
+   errors combined). Where the direct sweep has failures, its $P$ falls within the Poisson spread of the strat value.
+2. Below $10^{-5}$, $P$ is the $k=2$ stratum and goes as $p^2$ to within a factor 2. Figure `figs/vs_p_strat.png`
+   draws it down to $10^{-7}$.
+3. The $k=2$ failure rate is not flat in $p$. SD6 counted 92, 68, 50, 40, 50 and 57 failures in $2\times10^6$
+   attempts from $10^{-7}$ to $2\times10^{-4}$. SI1000 counted 49, 45, 23, 29, 18 and 26 in $4\times10^6$. So $s_2$ at
+   $10^{-7}$ and $10^{-6}$ is about twice its value at $10^{-5}$ and above, which puts the low-$p$ points a factor 1.9
+   above the $p^2$ line through $10^{-4}$. Inside a stratum the pass faults are drawn the same way at every $p$, so
+   something $p$-dependent downstream changes the outcome. The likeliest candidate is decoding at $q_0$, which scales
+   with $p$ (t60t, the pass stage and growth all take $q$). Growth noise at $p$ is the other one. Not traced yet.
+4. $P_{\rm hi}(k\ge2)$ is within a factor 1.7 of $P$ at $p\le3\times10^{-5}$. For SI1000 at $10^{-4}$ and
+   $2\times10^{-4}$ it is 10 and 5 times $P$, because the strata above $k=6$ and $k=8$ (weight $1.1\times10^{-5}$ and
+   $2.1\times10^{-5}$) count as failing with $1-F=1$. More strata there would tighten it.
+5. The limit over all strata stays near $10^{-4}$ at every $p$. Zero mode and the census make the pass exact for
+   $k\le1$, but those strata carry growth noise at $p$. One pass fault plus one growth fault is second order in $p$,
+   the same as $k=2$, and nothing here bounds it. So $P_{\rm hi}(k\ge2)$ is a limit only if growth faults never
+   complete a failure with at most one pass fault. Ways to close it: stratify the growth faults as well, or run a
+   targeted census of (pass fault, growth fault) pairs.
+6. The pilot underestimated SD6 at $10^{-5}$ ($1.6\times10^{-8}$ from two $k=2$ failures, against $3.2\times10^{-8}$
+   now). Its boards are kept in `hist/strat_pilot_20261117` and are not in the campaign boards, since the pilot's run
+   folders stayed in the lab archive.

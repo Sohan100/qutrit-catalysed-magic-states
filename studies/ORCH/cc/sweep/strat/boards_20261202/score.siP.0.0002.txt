@@ -1,0 +1,14 @@
+siP p=0.0002 q0=2.8e-06  expected pass faults per attempt 1.45
+ k   P(k;p)      attempts   kept share  failures  sum(1-F)/attempt  90% limit/attempt
+ 0  2.346e-01      20000   1.00000        0   0.000e+00        1.151e-04
+ 1  3.402e-01     200000   0.91094        0   7.294e-19        1.151e-05
+ 2  2.466e-01    4000000   0.82682       26   5.063e-06        8.459e-06
+ 3  1.191e-01     400000   0.74652        5   9.375e-06        2.319e-05
+ 4  4.315e-02     100000   0.66902        5   4.250e-05        9.275e-05
+ 5  1.250e-02     100000   0.60016       11   1.050e-04        1.660e-04
+ 6  3.016e-03     100000   0.53360       16   1.400e-04        2.245e-04
+ 7  6.236e-04     100000   0.47677       40   3.800e-04        4.939e-04
+ 8  1.128e-04     100000   0.42368       46   4.225e-04        5.597e-04
+strata not run: k in - and k > 8, weight 2.114e-05 (bounds the numerator)
+stratified, no extra cut: yield A = 0.87569, P = 7.101e-06, P_hi = 7.313e-05, P_hi(k>=2) = 3.781e-05
+direct sweep (1000000 attempts): yield 0.87590, failures 6, P 5.994e-06

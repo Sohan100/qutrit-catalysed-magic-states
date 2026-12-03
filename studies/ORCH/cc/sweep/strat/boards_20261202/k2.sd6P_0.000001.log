@@ -1,0 +1,3 @@
+chunks: 10
+PIG0 onecap 0.0 0 guard  0 chunks 10 attempts 2000000 prep rows kept 44901 aborted 32860 patterns {'X2': 15443, 'X1': 97
+added 36287 failures among added 7 top [53.0, 9.8, 5.9, 5.4, 3.2]

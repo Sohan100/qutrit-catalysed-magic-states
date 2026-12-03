@@ -1,0 +1,3 @@
+chunks: 1
+chunks 1 attempts 100000 cprep 0 {'pass:C': (41092, 43), 'grow:ZM+C': (41092, 45)}
+added 1276 failures among added 1 top [3.5]
