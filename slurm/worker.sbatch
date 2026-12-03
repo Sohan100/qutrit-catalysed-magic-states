@@ -16,5 +16,7 @@ THREADS=${2:-100}
 IDLE=${3:-600}
 source "$RUN/venv/bin/activate"
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMBA_NUM_THREADS=1
-srun --ntasks-per-node=1 --cpus-per-task=256 --cpu-bind=none \
+# Without an explicit task count srun starts one task on one node of a multi-node allocation.
+N=$SLURM_JOB_NUM_NODES
+srun --nodes=$N --ntasks=$N --ntasks-per-node=1 --cpus-per-task=256 --cpu-bind=none \
   python "$RUN/scripts/worker.py" run --home "$RUN" --code "$RUN" --threads "$THREADS" --idle-exit "$IDLE"
